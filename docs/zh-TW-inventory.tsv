@@ -6,7 +6,7 @@ dd673e24ec	AutoRetainer/AutoRetainer.cs	92	preserve	-	/cs.json
 52e416a57b	AutoRetainer/AutoRetainer.cs	98	log	-	FFXIV instances: {0}			
 ecf31d26d4	AutoRetainer/AutoRetainer.cs	114	log	-	"AutoRetainer's loading was skipped because it's second instance of the game and you have ""Do not warn about second game instance running from same directory"" option enabled."			
 cd25f71d84	AutoRetainer/AutoRetainer.cs	158	preserve	-	/autoretainer			
-f568be7325	AutoRetainer/AutoRetainer.cs	158	translate	P0	Open plugin interface\n/ays - alias for /autoretainer\n/autoretainer e|enable → Enable plugin\n/autoretainer d|disable - Disable plugin\n/autoretainer t|toggle - toggle plugin\n/autoretainer m|multi - toggle MultiMode\n/autoretainer relog Character Name@WorldName - relog to the targeted character if configured\n/autoretainer b|browser - open venture browser\n/autoretainer expert - toggle expert settings\n/autoretainer debug - toggle debug menu and verbose output\n/autoretainer shutdown <hours> [minutes] [seconds] - schedule a game shutdown in this amount of time\n/autoretainer itemsell - begin selling items to NPC or retainer if possible\n/autoretainer het - enter nearby own house or apartment if possible\n/autoretainer reset - reset all pending tasks\n/autoretainer deliver - deliver expert delivery items	plugin=插件#glossary;!Character Name=角色名#Addon:14055:0;!Character Name=姓名#Lobby:2038:3;NPC=NPC#glossary;Expert Delivery=籌備稀有品#Addon:4574:0	開啟插件介面\n/ays - /autoretainer 的別名\n/autoretainer e|enable → 啟用插件\n/autoretainer d|disable - 停用插件\n/autoretainer t|toggle - 切換插件\n/autoretainer m|multi - 切換 MultiMode\n/autoretainer relog Character Name@WorldName - 若已設定，重新登入至指定角色\n/autoretainer b|browser - 開啟探險瀏覽器\n/autoretainer expert - 切換專家設定\n/autoretainer debug - 切換除錯選單與詳細輸出\n/autoretainer shutdown <hours> [minutes] [seconds] - 排定在這段時間後關閉遊戲\n/autoretainer itemsell - 若可行，開始將物品賣給 NPC 或僱員\n/autoretainer het - 若可行，進入附近自己的房屋或公寓\n/autoretainer reset - 重設所有待處理的工作\n/autoretainer deliver - 遞交籌備稀有品物品	rejected Character Name: command argument placeholder
+f568be7325	AutoRetainer/AutoRetainer.cs	158	translate	P0	Open plugin interface\n/ays - alias for /autoretainer\n/autoretainer e|enable → Enable plugin\n/autoretainer d|disable - Disable plugin\n/autoretainer t|toggle - toggle plugin\n/autoretainer m|multi - toggle MultiMode\n/autoretainer relog Character Name@WorldName - relog to the targeted character if configured\n/autoretainer b|browser - open venture browser\n/autoretainer expert - toggle expert settings\n/autoretainer debug - toggle debug menu and verbose output\n/autoretainer shutdown <hours> [minutes] [seconds] - schedule a game shutdown in this amount of time\n/autoretainer itemsell - begin selling items to NPC or retainer if possible\n/autoretainer het - enter nearby own house or apartment if possible\n/autoretainer reset - reset all pending tasks\n/autoretainer deliver - deliver expert delivery items	plugin=插件#glossary;!Character Name=角色名#Addon:14055:0;!Character Name=姓名#Lobby:2038:3;NPC=NPC#glossary;Expert Delivery=籌備稀有品#Addon:4574:0	開啟插件介面\n/ays - /autoretainer 的別名\n/autoretainer e|enable → 啟用插件\n/autoretainer d|disable - 停用插件\n/autoretainer t|toggle - 切換插件\n/autoretainer m|multi - 切換 MultiMode\n/autoretainer relog Character Name@WorldName - 若已設定，重新登入至指定角色\n/autoretainer b|browser - 開啟探險瀏覽器\n/autoretainer expert - 切換專家設定\n/autoretainer debug - 切換除錯選單與詳細輸出\n/autoretainer shutdown <hours> [minutes] [seconds] - 排定在這段時間後關閉遊戲\n/autoretainer itemsell - 若可行，開始將物品賣給 NPC 或僱員\n/autoretainer het - 若可行，進入附近自己的房屋或公寓\n/autoretainer reset - 重設所有待處理的工作\n/autoretainer deliver - 遞交可用於「籌備稀有品」的物品	rejected Character Name: command argument placeholder
 a5e8d3c62d	AutoRetainer/AutoRetainer.cs	175	preserve	-	/ays			
 435078ec12	AutoRetainer/AutoRetainer.cs	197	preserve	-	AutoRetainer.Started			
 882c7ac471	AutoRetainer/AutoRetainer.cs	200	log	-	AutoRetainer v{0} is ready.			
@@ -111,7 +111,7 @@ d438dc48df	AutoRetainer/AutoRetainer.cs	588	preserve	-	CheckHTweaks
 73ebbcd734	AutoRetainer/AutoRetainer.cs	634	preserve	-	Trade	Trade=申請交易#Addon:53:0;Trade=交易#Addon:95:0;Trade=提出條件#Addon:203:0;Trade=交換#Addon:3411:0;Trade=遞交道具#Addon:8890:0;Trade=交換貨幣#Addon:11423:0		
 5e8ab08eb7	AutoRetainer/AutoRetainer.cs	741	log	-	Writing logout offline data...			
 4e18bf53ad	AutoRetainer/AutoRetainer.cs	751	log	-	ConditionWasEnabled = false;			
-54e202bdf2	AutoRetainer/AutoRetainer.cs	774	translate	P0	Open bell action cancelled		已取消開啟傳喚鈴的動作	
+54e202bdf2	AutoRetainer/AutoRetainer.cs	774	translate	P0	Open bell action cancelled		已取消使用傳喚鈴	
 4f5d949491	AutoRetainer/AutoRetainer.cs	806	log	-	Enabling plugin because WasEnabled is true	plugin=插件#glossary		
 7ae6786511	AutoRetainer/AutoRetainer.cs	812	log	-	Disabling plugin because AutoDisable is on	plugin=插件#glossary		
 74063f0cc2	AutoRetainer/AutoRetainer.json	5	hardcoded	P0	Collect and assign ventures to your retainers from the comfort of your bed.	Collect=收藏品採集#Addon:1459:0;Collect=領取#Addon:14337:0	在舒適的床上為你的僱員領取與指派探險。	
@@ -2911,7 +2911,7 @@ ef88eeafad	AutoRetainer/Helpers/Censor.cs	77	preserve	-	{0}
 08db1898d3	AutoRetainer/Helpers/Utils.cs	121	preserve	-	ClickExit			
 a8adfa7f52	AutoRetainer/Helpers/Utils.cs	149	parser	-	Lifestream			
 5a4b8657f1	AutoRetainer/Helpers/Utils.cs	149	preserve	-	2.5.3.0			
-e0aa12c1b9	AutoRetainer/Helpers/Utils.cs	161	translate	P1	Lifestream plugin is not installed or not enabled. You have to install and enable it in order for {0} to work. Click here if you would like to open an instruction on how to do so.	plugin=插件#glossary	Lifestream 插件未安裝或未啟用。必須安裝並啟用它，{0} 才能運作。若想開啟安裝說明，請點擊此處。	
+e0aa12c1b9	AutoRetainer/Helpers/Utils.cs	161	translate	P1	Lifestream plugin is not installed or not enabled. You have to install and enable it in order for {0} to work. Click here if you would like to open an instruction on how to do so.	plugin=插件#glossary	Lifestream 插件未安裝或未啟用。必須安裝並啟用它，{0} 才能運作。若要查看安裝與啟用說明，請點擊此處。	
 bc17c94030	AutoRetainer/Helpers/Utils.cs	164	preserve	-	https://github.com/NightmareXIV/Lifestream/?tab=readme-ov-file#installation			
 143b777434	AutoRetainer/Helpers/Utils.cs	169	preserve	-	this function			default parameter value of a composed notification; cannot be wrapped
 1c0c86ecf6	AutoRetainer/Helpers/Utils.cs	171	preserve	-	Notification			
@@ -3629,7 +3629,7 @@ a5ef5dbcd1	AutoRetainer/Modules/Multi/MultiMode.cs	281	log	-	Added interaction b
 c094658d9e	AutoRetainer/Modules/Multi/MultiMode.cs	313	preserve	-	ExpertDeliver_{0}			
 178697857a	AutoRetainer/Modules/Multi/MultiMode.cs	314	log	-	Enqueueing interaction with bell			
 03efa367a4	AutoRetainer/Modules/Multi/MultiMode.cs	319	log	-	Added interaction because of interacting (state: {0})			
-efb3d0d624	AutoRetainer/Modules/Multi/MultiMode.cs	348	translate	P0	Due to absence of retainer bell and failure to find workshop, character is excluded from processing retainers	retainer bell=傳喚鈴#glossary	由於沒有傳喚鈴且找不到公會工坊，已將此角色排除在僱員處理之外	
+efb3d0d624	AutoRetainer/Modules/Multi/MultiMode.cs	348	translate	P0	Due to absence of retainer bell and failure to find workshop, character is excluded from processing retainers	retainer bell=傳喚鈴#glossary	因為找不到傳喚鈴，也找不到公會工坊，已略過此角色的僱員作業	
 fe8c15da4d	AutoRetainer/Modules/Multi/MultiMode.cs	423	translate	P0	Preferred character has been reset		已重設偏好角色	
 6c289d2cc4	AutoRetainer/Modules/Multi/MultiMode.cs	429	translate	P1	AutoRetainer is processing tasks		AutoRetainer 正在處理工作	
 eba0a823a3	AutoRetainer/Modules/Multi/MultiMode.cs	433	translate	P1	Currently in post-processing of character		目前正在進行角色的後續處理	
@@ -4104,7 +4104,7 @@ ed5cbb015a	AutoRetainer/Scheduler/Tasks/TaskAssignHuntingVenture.cs	28	preserve	
 3f4cad015d	AutoRetainer/Scheduler/Tasks/TaskAssignHuntingVenture.cs	62	preserve	-	OpenAssignVentureWindow			
 e979255d03	AutoRetainer/Scheduler/Tasks/TaskCollectVenture.cs	16	preserve	-	EnforceSelectString/SelectViewVentureReport			
 b5f66f0083	AutoRetainer/Scheduler/Tasks/TaskDeliverItems.cs	25	translate	P0	Not employed by a Grand Company	Grand Company=軍隊#Addon:337:0;Grand Company=大國防聯軍#ContentType:11:0;Grand Company=參加軍隊#CustomTalk:720942:64	未加入大國防聯軍	
-5e62c6abbe	AutoRetainer/Scheduler/Tasks/TaskDeliverItems.cs	30	translate	P0	Can not enqueue GC delivery as it is disabled for current character	GC=軍隊#Addon:295:0	目前角色已停用軍隊籌備，無法排入軍隊遞交	
+5e62c6abbe	AutoRetainer/Scheduler/Tasks/TaskDeliverItems.cs	30	translate	P0	Can not enqueue GC delivery as it is disabled for current character	GC=軍隊#Addon:295:0	目前角色已停用軍隊籌備，無法將遞交作業加入佇列	
 58ca48bf95	AutoRetainer/Scheduler/Tasks/TaskDeliverItems.cs	35	translate	P0	Lifestream is busy		Lifestream 忙碌中	
 f23dc15dee	AutoRetainer/Scheduler/Tasks/TaskDeliverItems.cs	40	translate	P0	AutoRetainer is busy		AutoRetainer 忙碌中	
 dc5943a03f	AutoRetainer/Scheduler/Tasks/TaskDeliverItems.cs	54	preserve	-	UseFCBuffItem			
@@ -4252,7 +4252,7 @@ ee6d067977	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	144	translate	P1	Dep
 f83723a174	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	167	preserve	-	Night			
 1a48a54a7a	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	176	internal-id	-				
 9f8d7aec2b	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	181	translate	P1	Reset counters		重設計數器	
-3e8537db42	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	191	translate	P1	Plugin operation is suppressed by other plugin.	plugin=插件#glossary	插件運作被其他插件暫停。	
+3e8537db42	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	191	translate	P1	Plugin operation is suppressed by other plugin.	plugin=插件#glossary	其他插件已阻止此插件運作。	
 14325b79cc	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	193	translate	P1	Cancel		取消	
 000ba74d51	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	202	translate	P1	Abort {0} tasks		中止 {0} 項工作	
 88d8111de2	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	209	internal-id	-	tabbar			
@@ -4392,7 +4392,7 @@ d89c84b80f	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	33	translate	P1	DontL
 5095db4802	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	48	parser	-	Lifestream			
 6344939257	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	50	translate	P1	"""Teleportation is enabled but Lifestream plugin is not installed/loaded. AutoRetainer can not function in this configuration. Either disable teleportation or install Lifestream plugin."	!Teleportation=好友進行房屋傳送#Addon:6878:0;plugin=插件#glossary	"""已啟用傳送，但 Lifestream 插件未安裝/載入。AutoRetainer 無法在此設定下運作。請停用傳送或安裝 Lifestream 插件。"	rejected Teleportation: plain teleport, not housing teleport for friends
 fda2174814	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	57	translate	P1	Submarine unlock plan {0} is set as enforced and will override any submarine settings if there is anything to unlock.		潛水艇解鎖計畫 {0} 設為強制，若有任何可解鎖項目，將覆寫所有潛水艇設定。	
-ea3d57a2c7	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	65	translate	P1	Submarine unlock plan {0} is set to deploy on single point in Deep sea site, and it will ignore unlock behavior that is manually set.	!Deep Sea=近海#Addon:3836:0	潛水艇解鎖計畫 {0} 設為在深海地點單點派遣，將忽略手動設定的解鎖行為。	rejected Deep Sea: submarine Deep-sea Site, not the fishing Deep Sea
+ea3d57a2c7	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	65	translate	P1	Submarine unlock plan {0} is set to deploy on single point in Deep sea site, and it will ignore unlock behavior that is manually set.	!Deep Sea=近海#Addon:3836:0	潛水艇解鎖計畫 {0} 設為只派遣到溺沒海的一個地點，將忽略手動設定的解鎖行為。	rejected Deep Sea: submarine Deep-sea Site, not the fishing Deep Sea
 df903b175f	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	73	translate	P1	"Non-release Dalamud branch detected. This may cause issues. If possible, please open branch switcher by typing /xlbranch, change to ""release"" and restart your game."	Dalamud=Dalamud#glossary	偵測到非 release 的 Dalamud 分支。這可能造成問題。若可以，請輸入 /xlbranch 開啟分支切換器，切換至「release」並重新啟動遊戲。	
 2819fdb27a	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	84	translate	P1	You are visiting another world. You must return to your home world before AutoRetainer can continue working on this character.	!Another World=封閉任務中#OnlineStatus:40:6;Home World=原始 World#Addon:4728:0;Home World=按原始 World排序#Addon:10954:0	你正在拜訪其他 World。必須返回原始 World，AutoRetainer 才能繼續處理此角色。	rejected Another World: visiting another World, not a solo duty status
 0457e294c7	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	88	translate	P1	Your current character is excluded from AutoRetainer completely, prevenging it from being processed in any way. Go to settings - exclusions to change it.		你目前的角色已完全被 AutoRetainer 排除，無法以任何方式處理。請前往設定 - 排除項目進行變更。	
@@ -4408,7 +4408,7 @@ ff9f4e5fac	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	122	translate	P1	Entr
 629cf8cae7	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	132	translate	P1	Time Desynchronization Compensation is set too high (>-5). This may cause issues.		時間不同步補償設得過高（>-5）。這可能造成問題。	
 af8bfbaa7e	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	137	translate	P1	Your target frame rate when idling is set too low (<10). This may cause issues.	!Frame Rate=幀數限制#Addon:4032:0	你的閒置時目標幀數設得過低（<10）。這可能造成問題。	rejected Frame Rate: target frame rate, not the frame rate limit option
 442bb3c368	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	142	translate	P1	Your target frame rate when operating is set too low (<20). This may cause issues.	!Frame Rate=幀數限制#Addon:4032:0	你的運作時目標幀數設得過低（<20）。這可能造成問題。	rejected Frame Rate: target frame rate, not the frame rate limit option
-87b6aff5bc	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	147	translate	P1	Allow selling items from Armory Chest is enabled. Make sure to add your savage gear and ultimate weapons to protection list.	!Chest=儲物櫃#Addon:776:0	已啟用允許出售兵裝庫的物品。請務必將你的零式裝備與絕境武器加入保護清單。	rejected Chest: part of Armory Chest (兵裝庫)
+87b6aff5bc	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	147	translate	P1	Allow selling items from Armory Chest is enabled. Make sure to add your savage gear and ultimate weapons to protection list.	!Chest=儲物櫃#Addon:776:0	已開放出售兵裝庫內的物品。請務必將你的零式裝備與絕殲滅戰武器加入保護清單。	rejected Chest: part of Armory Chest (兵裝庫)
 96f81bed4e	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	154	translate	P1	Some of your characters are not enabled for Retainer Multi Mode even though they have retainers. Hover to see list.	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0	你部分角色有僱員，但未啟用僱員 Multi Mode。將游標移到上方查看清單。	
 9a8e5b6b55	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	154	preserve	-	\n			
 66df269a19	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	161	translate	P1	Some of your characters have not all retainers enabled for processing. Hover to see list.		你部分角色並未啟用所有僱員的處理。將游標移到上方查看清單。	
@@ -4421,7 +4421,7 @@ fdb7c9d897	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	182	translate	P1	Your
 35bb888a95	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	187	translate	P1	"Some characters have ""Wait For All Pending Deployables"" option enabled. This means that for these characters AutoRetainer will wait for all deployables to return before processing them. Hover to see complete list of characters with enabled option."		部分角色啟用了「等待所有待返回的飛空艇/潛水艇」選項。這表示對這些角色，AutoRetainer 會等所有飛空艇/潛水艇返回後才處理。將游標移到上方查看啟用此選項的完整角色清單。	glossary: deployables=飛空艇/潛水艇
 05cc1cb9ef	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	187	preserve	-	{0}@{1}			
 a126b60d0b	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	187	preserve	-	\n			
-3ef7810229	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	192	translate	P1	"Global option ""Wait For Venture Completion"" is enabled. This means that for all characters AutoRetainer will wait for all deployables to return before processing them, even for these whose per-character option is disabled."	Venture=探險#Addon:2322:0	全域選項「等待探險完成」已啟用。這表示對所有角色，AutoRetainer 都會等所有飛空艇/潛水艇返回後才處理，即使是個別角色選項已停用的角色。	glossary: deployables=飛空艇/潛水艇
+3ef7810229	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	192	translate	P1	"Global option ""Wait For Venture Completion"" is enabled. This means that for all characters AutoRetainer will wait for all deployables to return before processing them, even for these whose per-character option is disabled."	!Venture=探險#Addon:2322:0	全域選項「等待探索完成」已啟用。這表示對所有角色，AutoRetainer 都會等所有飛空艇/潛水艇返回後才處理，即使是個別角色選項已停用的角色。	glossary: deployables=飛空艇/潛水艇
 e41065eef0	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	197	translate	P1	"Option ""Wait even when already logged in"" is enabled for deployables. This means that AutoRetainer will wait for all deployables on a character to be completed before processing them even when you are logged in."		飛空艇/潛水艇的「已登入時也等待」選項已啟用。這表示即使你已登入，AutoRetainer 也會等角色的所有飛空艇/潛水艇完成後才處理。	glossary: deployables=飛空艇/潛水艇
 c0de4fe76a	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	204	translate	P1	"Option ""Retainer venture processing cutoff"" is set to abnormally high value. You may experience significant delays with resending retainers when deployables are soon to be available."	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0	「僱員探險處理截止時間」選項設為異常高的值。在飛空艇/潛水艇即將可用時，重新派遣僱員可能會有明顯延遲。	glossary: deployables=飛空艇/潛水艇
 be897216d6	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	208	translate	P1	"Option ""Retainer venture processing cutoff"" is enabled. You may experience delays with resending retainers when deployables are soon to be available."	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0	「僱員探險處理截止時間」選項已啟用。在飛空艇/潛水艇即將可用時，重新派遣僱員可能會有延遲。	glossary: deployables=飛空艇/潛水艇
@@ -4444,7 +4444,7 @@ bc0d23afad	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	262	translate	P1	Auto
 b943b7128d	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	267	translate	P1	RotationSolver plugin detected. Automatic use of actions while AutoRetainer is enabled may affect AutoRetainer functions negatively. Please ensure that RotationSolver is configured in a way to not automatically use actions while AutoRetainer is active.	plugin=插件#glossary	偵測到 RotationSolver 插件。在 AutoRetainer 啟用時自動使用技能，可能對 AutoRetainer 的功能造成負面影響。請確保 RotationSolver 的設定在 AutoRetainer 運作時不會自動使用技能。	
 3efba4978e	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	270	parser	-	BossMod			
 e0b472ca3d	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	272	translate	P1	BossMod plugin detected. Automatic use of actions while AutoRetainer is enabled may affect AutoRetainer functions negatively. Please ensure that BossMod is configured in a way to not automatically use actions while AutoRetainer is active.	plugin=插件#glossary	偵測到 BossMod 插件。在 AutoRetainer 啟用時自動使用技能，可能對 AutoRetainer 的功能造成負面影響。請確保 BossMod 的設定在 AutoRetainer 運作時不會自動使用技能。	
-199b4daef9	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	276	translate	P1	Expert settings alter behavior that was intended by developer. Please check that your issue is not related to incorrectly configured expert settings.		專家設定會改變開發者原本設計的行為。請確認你的問題不是因專家設定設定錯誤所致。	
+199b4daef9	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	276	translate	P1	Expert settings alter behavior that was intended by developer. Please check that your issue is not related to incorrectly configured expert settings.		專家設定會改變開發者原本設計的行為。請確認問題並非由專家設定中的錯誤設定值造成。	
 2165a41c4f	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	277	translate	P1	Action on accessing retainer bell if no ventures available	retainer bell=傳喚鈴#glossary	使用傳喚鈴時若沒有可用探險的動作	
 021e01c73e	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	278	translate	P1	Action on accessing retainer bell if any ventures available	retainer bell=傳喚鈴#glossary	使用傳喚鈴時若有任何可用探險的動作	
 3a5b300ea6	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	279	translate	P1	Task completion behavior after accessing bell		使用傳喚鈴後的工作完成行為	
@@ -4455,7 +4455,7 @@ a8ce338e9f	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	283	translate	P1	Do n
 638e01a71e	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	284	translate	P1	Display multi mode type selector		顯示 Multi Mode 類型選擇器	
 227efad04a	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	285	translate	P1	Display deployables checkbox in workshop		在公會工坊中顯示飛空艇/潛水艇勾選框	glossary: deployables=飛空艇/潛水艇
 0806543968	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	286	translate	P1	Enable bailout module		啟用脫困模組	glossary: bailout=脫困
-0a9381bf09	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	287	translate	P1	Timeout before AutoRetainer will attempt to unstuck, seconds		AutoRetainer 嘗試脫困前的逾時，秒	
+0a9381bf09	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	287	translate	P1	Timeout before AutoRetainer will attempt to unstuck, seconds		AutoRetainer 嘗試脫困前的等待時間（秒）	
 57dd0c3372	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	288	translate	P1	Disable sorting and collapsing/expanding		停用排序與摺疊/展開	
 21015b4b3d	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	289	translate	P1	Show MultiMode checkbox on plugin UI bar	plugin=插件#glossary	在插件介面列上顯示 MultiMode 勾選框	
 65286f08fc	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	290	translate	P1	Retainer menu delay, seconds	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0	僱員選單延遲，秒	
@@ -4503,7 +4503,7 @@ d0761d592b	AutoRetainer/UI/MainWindow/WorkshopUI.cs	196	translate	P1	Open Voyage
 a91b420646	AutoRetainer/UI/MainWindow/WorkshopUI.cs	201	translate	P1	Open Voyage Unlockable Planner		開啟探索解鎖規劃器	
 4e5ba4a621	AutoRetainer/UI/MainWindow/WorkshopUI.cs	209	translate	P2	Public debug			
 451d661362	AutoRetainer/UI/MainWindow/WorkshopUI.cs	219	translate	P1	Select best path		選擇最佳路線	
-7b599ca15e	AutoRetainer/UI/MainWindow/WorkshopUI.cs	223	translate	P1	Select best path with 1 unlock included		選擇包含 1 個解鎖的最佳路線	
+7b599ca15e	AutoRetainer/UI/MainWindow/WorkshopUI.cs	223	translate	P1	Select best path with 1 unlock included		選擇包含 1 個可解鎖地點的最佳路線	
 27e6276b0f	AutoRetainer/UI/MainWindow/WorkshopUI.cs	227	translate	P1	Select unlock path (up to 5)		選擇解鎖路線（最多 5 個）	
 b2412ec479	AutoRetainer/UI/MainWindow/WorkshopUI.cs	231	translate	P1	Select unlock path (only 1)		選擇解鎖路線（僅 1 個）	
 2c5322f37f	AutoRetainer/UI/MainWindow/WorkshopUI.cs	235	translate	P1	Select point planner path		選擇地點規劃器路線	
@@ -4557,7 +4557,7 @@ caf01b2b34	AutoRetainer/UI/MainWindow/WorkshopUI.cs	538	preserve	-	{0}
 531521f62d	AutoRetainer/UI/MainWindow/WorkshopUI.cs	548	translate	P1	Index override		索引覆寫	
 d6a82de570	AutoRetainer/UI/MainWindow/WorkshopUI.cs	548	translate	P1	Disabled		停用	
 88af4a3f0a	AutoRetainer/UI/MainWindow/WorkshopUI.cs	548	preserve	-	{0}			
-078571fa9b	AutoRetainer/UI/MainWindow/WorkshopUI.cs	549	translate	P1	If your vessel order in AutoRetainer is different than in voyage panel menu, you must use this feature to set correct index to incorrectly ordered vessels. Make sure that index is matching order in control panel.	!control panel=電梯控制盤#EObjName:2007580:0;!control panel=控制台#EObjName:2011492:0;vessel=艦艇#glossary	若 AutoRetainer 中的艦艇順序與航行面板選單中的不同，你必須使用此功能為順序錯誤的艦艇設定正確索引。請確保索引與控制面板中的順序相符。	rejected control panel: voyage control panel menu, not an elevator; glossary: vessel=艦艇
+078571fa9b	AutoRetainer/UI/MainWindow/WorkshopUI.cs	549	translate	P1	If your vessel order in AutoRetainer is different than in voyage panel menu, you must use this feature to set correct index to incorrectly ordered vessels. Make sure that index is matching order in control panel.	!control panel=電梯控制盤#EObjName:2007580:0;!control panel=控制台#EObjName:2011492:0;vessel=艦艇#glossary	若 AutoRetainer 中的艦艇順序與航行管制視窗選單中的順序不同，請用此功能為順序有誤的艦艇設定正確的索引。請確保索引符合航行管制視窗中的順序。	rejected control panel: voyage control panel menu, not an elevator; glossary: vessel=艦艇
 551b083c63	AutoRetainer/UI/MainWindow/WorkshopUI.cs	550	translate	P1	I have recently renamed this vessel	vessel=艦艇#glossary	我最近重新命名了此艦艇	glossary: vessel=艦艇
 91631b85a7	AutoRetainer/UI/MainWindow/WorkshopUI.cs	552	internal-id	-				
 edd9eea4e2	AutoRetainer/UI/MainWindow/WorkshopUI.cs	552	translate	P1	Select previous vessel name	vessel=艦艇#glossary	選擇艦艇的舊名稱	glossary: vessel=艦艇
@@ -5066,7 +5066,7 @@ fde3212cde	AutoRetainer/UI/NeoUI/AdvancedEntries/ExpertTab.cs	19	translate	P1	Do
 3888d4075d	AutoRetainer/UI/NeoUI/AdvancedEntries/ExpertTab.cs	20	translate	P1	Display multi mode type selector		顯示 Multi Mode 類型選擇器	
 d057d97410	AutoRetainer/UI/NeoUI/AdvancedEntries/ExpertTab.cs	21	translate	P1	Display deployables checkbox in workshop		在公會工坊中顯示飛空艇/潛水艇勾選框	glossary: deployables=飛空艇/潛水艇
 59977eb0d7	AutoRetainer/UI/NeoUI/AdvancedEntries/ExpertTab.cs	22	translate	P1	Enable bailout module		啟用脫困模組	glossary: bailout=脫困
-8394628827	AutoRetainer/UI/NeoUI/AdvancedEntries/ExpertTab.cs	23	translate	P1	Timeout before AutoRetainer will attempt to unstuck, seconds		AutoRetainer 嘗試脫困前的逾時，秒	
+8394628827	AutoRetainer/UI/NeoUI/AdvancedEntries/ExpertTab.cs	23	translate	P1	Timeout before AutoRetainer will attempt to unstuck, seconds		AutoRetainer 嘗試脫困前的等待時間（秒）	
 0c6490e8d4	AutoRetainer/UI/NeoUI/AdvancedEntries/ExpertTab.cs	25	translate	P1	Settings		設定	
 c0b97152cc	AutoRetainer/UI/NeoUI/AdvancedEntries/ExpertTab.cs	26	translate	P1	Disable sorting and collapsing/expanding		停用排序與摺疊/展開	
 0209cedc52	AutoRetainer/UI/NeoUI/AdvancedEntries/ExpertTab.cs	27	translate	P1	Show MultiMode checkbox on plugin UI bar	plugin=插件#glossary	在插件介面列上顯示 MultiMode 勾選框	
@@ -5075,7 +5075,7 @@ c0b97152cc	AutoRetainer/UI/NeoUI/AdvancedEntries/ExpertTab.cs	26	translate	P1	Di
 05755af13e	AutoRetainer/UI/NeoUI/AdvancedEntries/ExpertTab.cs	30	translate	P1	Do not error check venture planner		不檢查探險規劃器的錯誤	
 d5b6ce45b9	AutoRetainer/UI/NeoUI/AdvancedEntries/ExpertTab.cs	31	translate	P1	Enable Manual relogs character postprocess		啟用手動重新登入的角色後續處理	
 143f2eb375	AutoRetainer/UI/NeoUI/AdvancedEntries/ExpertTab.cs	31	translate	P1	Allow manual command invocation while AutoRetainer locked in postprocess. 		允許在 AutoRetainer 鎖定於後續處理時手動呼叫指令。 	
-9fbe0d3943	AutoRetainer/UI/NeoUI/AdvancedEntries/ExpertTab.cs	32	translate	P1	Market Cooldown Overlay	Market=市場#Addon:6556:0;overlay=覆蓋層#glossary	市場冷卻覆蓋層	
+9fbe0d3943	AutoRetainer/UI/NeoUI/AdvancedEntries/ExpertTab.cs	32	translate	P1	Market Cooldown Overlay	Market=市場#Addon:6556:0;overlay=覆蓋層#glossary	市場價格查詢冷卻時間覆蓋層	
 47afd5dc56	AutoRetainer/UI/NeoUI/AdvancedEntries/ExpertTab.cs	47	translate	P1	Integrations		整合	
 b7efba6a6f	AutoRetainer/UI/NeoUI/AdvancedEntries/ExpertTab.cs	48	translate	P1	Artisan integration		Artisan 整合	
 9613acb260	AutoRetainer/UI/NeoUI/AdvancedEntries/ExpertTab.cs	48	translate	P1	Automatically enables AutoRetainer while Artisan is Pauses Artisan operation when ventures are ready to be collected and a retainer bell is within range. Once ventures have been dealt with Artisan will be enabled and resume whatever it was doing.	retainer bell=傳喚鈴#glossary	Artisan 運作時自動啟用 AutoRetainer。當探險可以領取且傳喚鈴在範圍內時，會暫停 Artisan 的運作。處理完探險後，Artisan 會重新啟用並繼續原本的工作。	
@@ -5102,11 +5102,11 @@ e32770c5b2	AutoRetainer/UI/NeoUI/DeployablesTab.cs	46	translate	P1	Alert Setting
 5a00aab984	AutoRetainer/UI/NeoUI/DeployablesTab.cs	47	translate	P1	Less than possible vessels enabled		啟用的艦艇少於可用數量	glossary: vessel=艦艇
 e6351e5654	AutoRetainer/UI/NeoUI/DeployablesTab.cs	48	translate	P1	Enabled vessel isn't deployed	vessel=艦艇#glossary	已啟用的艦艇未派遣	glossary: vessel=艦艇
 99b5c117ad	AutoRetainer/UI/NeoUI/DeployablesTab.cs	49	translate	P1	Unoptimal submersible configuration alerts:		潛水艇配置不理想警示：	
-36dcde3545	AutoRetainer/UI/NeoUI/DeployablesTab.cs	53	translate	P1	Rank {0}-{1}, {2} {3}		階級 {0}-{1}，{2} {3}	
+36dcde3545	AutoRetainer/UI/NeoUI/DeployablesTab.cs	53	translate	P1	Rank {0}-{1}, {2} {3}		航行器等級 {0}-{1}，{2} {3}	
 fcc0f152f8	AutoRetainer/UI/NeoUI/DeployablesTab.cs	53	translate	P1	NOT 		並非 	
 943594c7dc	AutoRetainer/UI/NeoUI/DeployablesTab.cs	53	preserve	-				
 0ff550944a	AutoRetainer/UI/NeoUI/DeployablesTab.cs	54	translate	P1	Ctrl+click to delete		Ctrl+點擊以刪除	
-28d3674b0c	AutoRetainer/UI/NeoUI/DeployablesTab.cs	61	translate	P1	Rank:		階級：	
+28d3674b0c	AutoRetainer/UI/NeoUI/DeployablesTab.cs	61	translate	P1	Rank:		航行器等級：	
 60cd182ee4	AutoRetainer/UI/NeoUI/DeployablesTab.cs	64	internal-id	-				
 ed2b3ac004	AutoRetainer/UI/NeoUI/DeployablesTab.cs	66	preserve	-	-			
 73fca524ff	AutoRetainer/UI/NeoUI/DeployablesTab.cs	69	internal-id	-				
@@ -5332,8 +5332,8 @@ f129331b03	AutoRetainer/UI/NeoUI/InventoryManagementEntries/GCDeliveryEntries/Ex
 9c2901e30d	AutoRetainer/UI/NeoUI/InventoryManagementEntries/GCDeliveryEntries/ExchangeLists.cs	205	translate	P1	Category	Category=種類#Addon:612:0;Category=索引#Addon:5490:0;Category=全部條目#Addon:5495:0;Category=範圍#Addon:6624:0;Category=分類#Addon:9075:0;Category=主分類#Addon:13502:0;Category=類別#Addon:14644:0;Category=海島產品分類#Addon:15167:0	分類	
 005854a597	AutoRetainer/UI/NeoUI/InventoryManagementEntries/GCDeliveryEntries/ExchangeLists.cs	221	internal-id	-				
 30ec456458	AutoRetainer/UI/NeoUI/InventoryManagementEntries/GCDeliveryEntries/ExchangeLists.cs	228	internal-id	-	Ex			
-11c57beb0f	AutoRetainer/UI/NeoUI/InventoryManagementEntries/GCDeliveryEntries/ExchangeLists.cs	230	translate	P1	Fill weapons and armor purchases optimally for extra FC points		以最佳方式填入武器與防具購買，以獲得額外公會點數	
-4ec7d08a15	AutoRetainer/UI/NeoUI/InventoryManagementEntries/GCDeliveryEntries/ExchangeLists.cs	246	translate	P1	Select this option to fill in your plan with all purchaseable weapons and gear items. By doing so, weapons and items will be purchased and handed right back to the Grand Company, maximizing amount of generated Free Company points. All these items will be placed at the end of the list and only purchased if nothing else is available.	Grand Company=軍隊#Addon:337:0;Grand Company=大國防聯軍#ContentType:11:0;Grand Company=參加軍隊#CustomTalk:720942:64;Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0	選擇此選項會將所有可購買的武器與裝備物品填入你的計畫。這樣一來，武器與物品會被購買後立即交回大國防聯軍，以最大化產生的公會點數。這些物品都會放在清單末端，只在沒有其他可購買項目時才購買。	
+11c57beb0f	AutoRetainer/UI/NeoUI/InventoryManagementEntries/GCDeliveryEntries/ExchangeLists.cs	230	translate	P1	Fill weapons and armor purchases optimally for extra FC points		以最佳方式將武器與防具加入購買清單，以獲得更多公會戰績	
+4ec7d08a15	AutoRetainer/UI/NeoUI/InventoryManagementEntries/GCDeliveryEntries/ExchangeLists.cs	246	translate	P1	Select this option to fill in your plan with all purchaseable weapons and gear items. By doing so, weapons and items will be purchased and handed right back to the Grand Company, maximizing amount of generated Free Company points. All these items will be placed at the end of the list and only purchased if nothing else is available.	Grand Company=軍隊#Addon:337:0;Grand Company=大國防聯軍#ContentType:11:0;Grand Company=參加軍隊#CustomTalk:720942:64;Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0	選擇此選項會將所有可購買的武器與裝備加入你的計畫。購買後會立即將這些物品遞交給大國防聯軍，以獲得最多的公會戰績。這些物品都會排在清單末端，只有在沒有其他可購買的物品時才會購買。	
 568d213549	AutoRetainer/UI/NeoUI/InventoryManagementEntries/GCDeliveryEntries/ExchangeLists.cs	247	translate	P1	Add all missing items		新增所有缺少的物品	
 2a0eb62cb6	AutoRetainer/UI/NeoUI/InventoryManagementEntries/GCDeliveryEntries/ExchangeLists.cs	257	translate	P1	Reset quantities to 0		將數量重設為 0	
 76c49d2574	AutoRetainer/UI/NeoUI/InventoryManagementEntries/GCDeliveryEntries/ExchangeLists.cs	262	translate	P1	Remove 0-quantity items		移除數量為 0 的物品	
@@ -5365,7 +5365,7 @@ c2b402091e	AutoRetainer/UI/NeoUI/InventoryManagementEntries/GCDeliveryEntries/Ex
 93bedf7640	AutoRetainer/UI/NeoUI/InventoryManagementEntries/GCDeliveryEntries/ExchangeLists.cs	342	preserve	-	{0}			
 2933735991	AutoRetainer/UI/NeoUI/InventoryManagementEntries/GCDeliveryEntries/ExchangeLists.cs	352	preserve	-	{0}			
 6a3718e80e	AutoRetainer/UI/NeoUI/InventoryManagementEntries/GCDeliveryEntries/ExchangeLists.cs	354	preserve	-	{0}			
-da1e49e3cd	AutoRetainer/UI/NeoUI/InventoryManagementEntries/GCDeliveryEntries/ExchangeLists.cs	359	translate	P1	Unique		獨特	
+da1e49e3cd	AutoRetainer/UI/NeoUI/InventoryManagementEntries/GCDeliveryEntries/ExchangeLists.cs	359	translate	P1	Unique		珍稀	
 23be40d769	AutoRetainer/UI/NeoUI/InventoryManagementEntries/GCDeliveryEntries/ExchangeLists.cs	364	internal-id	-				
 af74119b18	AutoRetainer/UI/NeoUI/InventoryManagementEntries/GCDeliveryEntries/ExchangeLists.cs	366	translate	P1	Select amount of items to keep in your inventory		選擇要在背包中保留的物品數量	
 797433ba86	AutoRetainer/UI/NeoUI/InventoryManagementEntries/GCDeliveryEntries/ExchangeLists.cs	369	internal-id	-				
@@ -5392,7 +5392,7 @@ d6ab3f6a54	AutoRetainer/UI/NeoUI/InventoryManagementEntries/GCDeliveryEntries/GC
 0dc8c89a21	AutoRetainer/UI/NeoUI/InventoryManagementEntries/GCDeliveryEntries/GeneralSettings.cs	14	translate	P1	Enable Expert Delivery continuation	Expert Delivery=籌備稀有品#Addon:4574:0	啟用籌備稀有品接續	
 130b8d2720	AutoRetainer/UI/NeoUI/InventoryManagementEntries/GCDeliveryEntries/GeneralSettings.cs	15	translate	P1	"When Expert Delivery Continuation is enabled:\n- The plugin will automatically spend available Grand Company Seals to purchase items from the configured Exchange List.\n- If the Exchange List is empty, only Ventures will be purchased.\n- Make sure that ""Delivery Mode"" is not set to ""Disabled"" in ""Character Configuration"" section\n\nAfter seals have been spent:\n- Expert Delivery will resume automatically.\n- The process will repeat until there are no eligible items left to deliver or no seals remaining."	Expert Delivery=籌備稀有品#Addon:4574:0;plugin=插件#glossary;!Grand Company=軍隊#Addon:337:0;!Grand Company=大國防聯軍#ContentType:11:0;!Grand Company=參加軍隊#CustomTalk:720942:64;Seals=軍票#Addon:3284:0;Seals=軍票報酬#Addon:4579:0;!Exchange List=交換品一覽#Addon:10377:0;Ventures=僱員探險#Addon:2330:0;Ventures=探險詳情#Addon:2343:0;Ventures=探險幣#Addon:5755:0;Character Configuration=角色設定#Addon:7500:0	啟用籌備稀有品接續時：\n- 插件會自動花費可用的軍票，從設定的交換清單購買物品。\n- 若交換清單為空，只會購買探險幣。\n- 請確保「角色設定」區段中的「遞交模式」未設為「停用」\n\n花完軍票後：\n- 籌備稀有品會自動繼續。\n- 此流程會重複，直到沒有可遞交的物品或沒有剩餘的軍票為止。	rejected Grand Company: part of Grand Company Seals (軍票); rejected Exchange List: the plugin exchange list, not the shop list window
 88c25de999	AutoRetainer/UI/NeoUI/InventoryManagementEntries/GCDeliveryEntries/GeneralSettings.cs	26	translate	P1	Multi Mode Expert Delivery	Expert Delivery=籌備稀有品#Addon:4574:0	Multi Mode 籌備稀有品	
-45d30dea2d	AutoRetainer/UI/NeoUI/InventoryManagementEntries/GCDeliveryEntries/GeneralSettings.cs	27	translate	P1	When enabled:\n- Characters with teleportation enabled will automatically deliver items for expert delivery and buy items according to exchange plan, if their rank is sufficient, during multi mode.	Characters=角色#Addon:9874:0;Expert Delivery=籌備稀有品#Addon:4574:0	啟用時：\n- 在 Multi Mode 期間，已啟用傳送且軍銜足夠的角色會自動遞交籌備稀有品物品，並依交換計畫購買物品。	
+45d30dea2d	AutoRetainer/UI/NeoUI/InventoryManagementEntries/GCDeliveryEntries/GeneralSettings.cs	27	translate	P1	When enabled:\n- Characters with teleportation enabled will automatically deliver items for expert delivery and buy items according to exchange plan, if their rank is sufficient, during multi mode.	Characters=角色#Addon:9874:0;Expert Delivery=籌備稀有品#Addon:4574:0	啟用時：\n- 在 Multi Mode 期間，已啟用傳送且軍銜足夠的角色會自動遞交可用於「籌備稀有品」的物品，並依交換計畫購買物品。	
 41a49b853c	AutoRetainer/UI/NeoUI/InventoryManagementEntries/GCDeliveryEntries/GeneralSettings.cs	31	translate	P1	Enable Multi Mode Expert Delivery	Expert Delivery=籌備稀有品#Addon:4574:0	啟用 Multi Mode 籌備稀有品	
 5c8a9b794f	AutoRetainer/UI/NeoUI/InventoryManagementEntries/GCDeliveryEntries/GeneralSettings.cs	32	translate	P1	Only when workstation is not locked		僅在工作站未鎖定時	
 2cf4483848	AutoRetainer/UI/NeoUI/InventoryManagementEntries/GCDeliveryEntries/GeneralSettings.cs	33	translate	P1	Inventory slots remaining to trigger delivery, less or equal	Inventory=物品#Addon:520:0;Inventory=打開物品欄#Addon:1386:0;Inventory=所持數量#Addon:3472:0;Inventory=背包#Addon:12209:0;Inventory=持有數量#Addon:12564:0;Inventory=道具#Addon:12584:0	觸發遞交的剩餘背包格數，小於或等於	
@@ -5400,8 +5400,8 @@ ce508f5095	AutoRetainer/UI/NeoUI/InventoryManagementEntries/GCDeliveryEntries/Ge
 0b766432dd	AutoRetainer/UI/NeoUI/InventoryManagementEntries/GCDeliveryEntries/GeneralSettings.cs	34	translate	P1	Trigger on venture exhaustion		探險幣用完時觸發	
 7ab3f97fc6	AutoRetainer/UI/NeoUI/InventoryManagementEntries/GCDeliveryEntries/GeneralSettings.cs	34	translate	P1	This may cause situation where you will just go to GC exchange every login. Make sure you have a purchase plan to buy enough ventures set. 	GC=軍隊#Addon:295:0	這可能導致你每次登入都前往軍隊交換。請確保你設定的購買計畫會購買足夠的探險幣。 	
 0a70f0297a	AutoRetainer/UI/NeoUI/InventoryManagementEntries/GCDeliveryEntries/GeneralSettings.cs	36	translate	P1	Ventures remaining to trigger delivery, less or equal	Ventures=僱員探險#Addon:2330:0;Ventures=探險詳情#Addon:2343:0;Ventures=探險幣#Addon:5755:0	觸發遞交的剩餘探險幣數量，小於或等於	
-43f73bfce5	AutoRetainer/UI/NeoUI/InventoryManagementEntries/GCDeliveryEntries/GeneralSettings.cs	38	translate	P1	Use Priority seal allowance, if possible	priority seal allowance=軍票預支單#Item:14946:0;priority seal allowance=軍票提高#Status:1078:0	若可能，使用軍票提高	
-0c48c5c867	AutoRetainer/UI/NeoUI/InventoryManagementEntries/GCDeliveryEntries/GeneralSettings.cs	39	translate	P1	Use Free Company seal buff, if possible	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0	若可能，使用公會軍票提高效果	
+43f73bfce5	AutoRetainer/UI/NeoUI/InventoryManagementEntries/GCDeliveryEntries/GeneralSettings.cs	38	translate	P1	Use Priority seal allowance, if possible	priority seal allowance=軍票預支單#Item:14946:0;priority seal allowance=軍票提高#Status:1078:0	可用時使用軍票預支單	
+0c48c5c867	AutoRetainer/UI/NeoUI/InventoryManagementEntries/GCDeliveryEntries/GeneralSettings.cs	39	translate	P1	Use Free Company seal buff, if possible	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0	可用時啟用公會特效「軍票提高」	
 e8ecb43f76	AutoRetainer/UI/NeoUI/InventoryManagementEntries/GCDeliveryEntries/GeneralSettings.cs	40	translate	P1	Teleport back to house/inn after delivery	Teleport=傳送#Addon:186:0	遞交後傳送回房屋/旅店	
 295c67ffab	AutoRetainer/UI/NeoUI/InventoryManagementEntries/InventoryCleanupEntries/CleanupCharacterConfiguration.cs	10	translate	P1	Inventory Cleanup/Character Configuration	Inventory=物品#Addon:520:0;Inventory=打開物品欄#Addon:1386:0;Inventory=所持數量#Addon:3472:0;Inventory=背包#Addon:12209:0;Inventory=持有數量#Addon:12564:0;Inventory=道具#Addon:12584:0;Character Configuration=角色設定#Addon:7500:0	背包清理/角色設定	
 8611abc5c2	AutoRetainer/UI/NeoUI/InventoryManagementEntries/InventoryCleanupEntries/CleanupCharacterConfiguration.cs	16	translate	P1	Here you can assign preconfigured inventory cleanup lists to your registered characters.		你可以在此為已登錄的角色指派預先設定的背包清理清單。	
@@ -5456,7 +5456,7 @@ c63671f8a8	AutoRetainer/UI/NeoUI/InventoryManagementEntries/InventoryCleanupEntr
 1d674f00b3	AutoRetainer/UI/NeoUI/InventoryManagementEntries/InventoryCleanupEntries/GeneralSettings.cs	39	translate	P1	Enable context menu integration		啟用右鍵選單整合	
 66d8ea9cae	AutoRetainer/UI/NeoUI/InventoryManagementEntries/InventoryCleanupEntries/GeneralSettings.cs	40	translate	P1	Allow selling/discarding items from Armory Chest	!Chest=儲物櫃#Addon:776:0	允許出售/捨棄兵裝庫的物品	rejected Chest: part of Armory Chest (兵裝庫)
 160cee0e88	AutoRetainer/UI/NeoUI/InventoryManagementEntries/InventoryCleanupEntries/GeneralSettings.cs	41	translate	P1	Demo mode		展示模式	
-6fe3a59832	AutoRetainer/UI/NeoUI/InventoryManagementEntries/InventoryCleanupEntries/GeneralSettings.cs	41	translate	P1	Do not sell/discard items, instead print in chat what would be sold		不出售/捨棄物品，改為在聊天中印出將出售的物品	
+6fe3a59832	AutoRetainer/UI/NeoUI/InventoryManagementEntries/InventoryCleanupEntries/GeneralSettings.cs	41	translate	P1	Do not sell/discard items, instead print in chat what would be sold		不出售/捨棄物品，改在聊天中顯示原本會出售的物品	
 9b1aeee68f	AutoRetainer/UI/NeoUI/InventoryManagementEntries/InventoryCleanupEntries/HardList.cs	4	translate	P1	Inventory Cleanup/Unconditional Sell List	Inventory=物品#Addon:520:0;Inventory=打開物品欄#Addon:1386:0;Inventory=所持數量#Addon:3472:0;Inventory=背包#Addon:12209:0;Inventory=持有數量#Addon:12564:0;Inventory=道具#Addon:12584:0	背包清理/無條件出售清單	
 26902a9cfc	AutoRetainer/UI/NeoUI/InventoryManagementEntries/InventoryCleanupEntries/HardList.cs	11	translate	P1	These items will always be sold, regardless of their source, as long as their stack count does not exceeds specified amount that you can specify below. Additionally, only these items will ever be sold to an NPC.	NPC=NPC#glossary	無論來源為何，只要這些物品的堆疊數量未超過你可在下方指定的數量，就一律會被出售。此外，只有這些物品會被賣給 NPC。	
 ad56d75d48	AutoRetainer/UI/NeoUI/InventoryManagementEntries/InventoryCleanupEntries/HardList.cs	12	translate	P1	Maximum stack size to be sold	Stack Size=打包數量#Addon:7874:0	出售的最大打包數量	
@@ -5569,7 +5569,7 @@ b6ed9971b9	AutoRetainer/UI/NeoUI/MainSettings.cs	8	translate	P1	Additional amoun
 94276b27df	AutoRetainer/UI/NeoUI/MainSettings.cs	10	translate	P1	This option enables excessive logging for debugging purposes. It will spam your log and cause performance issues while enabled. This option will disable itself upon plugin reload or game restart.	plugin=插件#glossary	此選項會為除錯目的啟用大量日誌。啟用期間會大量寫入日誌並造成效能問題。重新載入插件或重新啟動遊戲後，此選項會自行停用。	
 fe3a43ac41	AutoRetainer/UI/NeoUI/MainSettings.cs	12	translate	P1	Operation		運作	
 56685aee23	AutoRetainer/UI/NeoUI/MainSettings.cs	13	translate	P1	Assign + Reassign	Reassign=重新委託#Addon:2393:0	委託 + 重新委託	
-6376eb720e	AutoRetainer/UI/NeoUI/MainSettings.cs	20	translate	P1	Automatically assigns enabled retainers to a Quick Venture if they have none already in progress and reassigns current venture.	Venture=探險#Addon:2322:0;Quick Venture=自由尋寶委託#RetainerTaskRandom:30053:0	若已啟用的僱員目前沒有進行中的探險，自動為其指派自由尋寶委託，並重新委託目前的探險。	
+6376eb720e	AutoRetainer/UI/NeoUI/MainSettings.cs	20	translate	P1	Automatically assigns enabled retainers to a Quick Venture if they have none already in progress and reassigns current venture.	Venture=探險#Addon:2322:0;Quick Venture=自由尋寶委託#RetainerTaskRandom:30053:0	已啟用的僱員若沒有進行中的探險，會自動接到自由尋寶委託，否則會重新接到同一項探險委託。	
 ec7c4e47d4	AutoRetainer/UI/NeoUI/MainSettings.cs	21	translate	P1	Collect	Collect=收藏品採集#Addon:1459:0;Collect=領取#Addon:14337:0	領取	
 e3e18aa338	AutoRetainer/UI/NeoUI/MainSettings.cs	28	translate	P1	Only collect venture rewards from the retainer, and will not reassign them.\nHold CTRL when interacting with the Summoning Bell to apply this mode temporarily.	Hold=按住#Addon:7793:0;Hold=保留#Addon:8136:0;summoning bell=傳喚鈴#glossary	只從僱員領取探險報酬，不會重新委託。\n與傳喚鈴互動時按住 CTRL，可暫時套用此模式。	
 ec9f034a6e	AutoRetainer/UI/NeoUI/MainSettings.cs	29	translate	P1	Reassign	Reassign=重新委託#Addon:2393:0	重新委託	
@@ -5595,8 +5595,8 @@ c4da439522	AutoRetainer/UI/NeoUI/MultiModeEntries/CharaOrder.cs	6	translate	P1	M
 562eb2375f	AutoRetainer/UI/NeoUI/MultiModeEntries/CharaOrder.cs	8	preserve	-				
 fead35e70d	AutoRetainer/UI/NeoUI/MultiModeEntries/CharaOrder.cs	9	preserve	-	CharaOrder			
 d0c4a2c7ad	AutoRetainer/UI/NeoUI/MultiModeEntries/CharaOrder.cs	17	translate	P1	Character Order	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0	角色順序	
-fbcfbb1510	AutoRetainer/UI/NeoUI/MultiModeEntries/CharaOrder.cs	18	translate	P1	Here you can sort your characters. This will affect order in which they will be processed by Multi Mode as well as how they will appear in plugin interface and login overlay.	plugin=插件#glossary;overlay=覆蓋層#glossary	你可以在此排序你的角色。這會影響 Multi Mode 處理角色的順序，以及角色在插件介面與 登入覆蓋層 中的顯示方式。	
-a763fe75ae	AutoRetainer/UI/NeoUI/MultiModeEntries/CharaOrder.cs	20	translate	P1	Here you can sort your characters. This will affect order in which they will be processed by Multi Mode as well as how they will appear in plugin interface and login overlay.	plugin=插件#glossary;overlay=覆蓋層#glossary	你可以在此排序你的角色。這會影響 Multi Mode 處理角色的順序，以及角色在插件介面與 登入覆蓋層 中的顯示方式。	
+fbcfbb1510	AutoRetainer/UI/NeoUI/MultiModeEntries/CharaOrder.cs	18	translate	P1	Here you can sort your characters. This will affect order in which they will be processed by Multi Mode as well as how they will appear in plugin interface and login overlay.	plugin=插件#glossary;overlay=覆蓋層#glossary	你可以在此排序角色。這會影響 Multi Mode 處理角色的順序，也會影響角色在插件介面與登入覆蓋層中的顯示順序。	
+a763fe75ae	AutoRetainer/UI/NeoUI/MultiModeEntries/CharaOrder.cs	20	translate	P1	Here you can sort your characters. This will affect order in which they will be processed by Multi Mode as well as how they will appear in plugin interface and login overlay.	plugin=插件#glossary;overlay=覆蓋層#glossary	你可以在此排序角色。這會影響 Multi Mode 處理角色的順序，也會影響角色在插件介面與登入覆蓋層中的顯示順序。	
 ad64f2c186	AutoRetainer/UI/NeoUI/MultiModeEntries/CharaOrder.cs	22	translate	P1	Search		搜尋	
 1f4019f9e1	AutoRetainer/UI/NeoUI/MultiModeEntries/CharaOrder.cs	24	internal-id	-	CharaOrderTable			
 3ab721f98e	AutoRetainer/UI/NeoUI/MultiModeEntries/CharaOrder.cs	26	internal-id	-				
@@ -5716,7 +5716,7 @@ e8f6686a05	AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeDeployables.cs	28	tra
 e340da601c	AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeFPSLimiter.cs	9	translate	P1	Target frame rate when idling	!Frame Rate=幀數限制#Addon:4032:0	閒置時的目標幀數	rejected Frame Rate: target frame rate, not the frame rate limit option
 bc429004c6	AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeFPSLimiter.cs	14	translate	P1	Target frame rate when idling	!Frame Rate=幀數限制#Addon:4032:0	閒置時的目標幀數	rejected Frame Rate: target frame rate, not the frame rate limit option
 f541f60db2	AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeFPSLimiter.cs	17	translate	P1	Target frame rate when operating	!Frame Rate=幀數限制#Addon:4032:0	運作時的目標幀數	rejected Frame Rate: target frame rate, not the frame rate limit option
-da367b05a6	AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeFPSLimiter.cs	19	translate	P1	Release FPS lock when game is active		遊戲在使用中時解除 FPS 鎖定	
+da367b05a6	AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeFPSLimiter.cs	19	translate	P1	Release FPS lock when game is active		遊戲視窗取得焦點時解除 FPS 限制	
 d63f7fa569	AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeFPSLimiter.cs	20	translate	P1	Allow extra low FPS limiter values		允許極低的 FPS 限制值	
 a8624f937b	AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeFPSLimiter.cs	20	translate	P1	No support is provided if you enable this and run into ANY errors in Multi Mode		若你啟用此選項並在 Multi Mode 中遇到任何錯誤，將不提供支援	
 42baf1a596	AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeFPSLimiter.cs	21	translate	P1	Limiter active only when shutdown timer is set		僅在設定關閉計時器時啟用限制器	
@@ -5782,7 +5782,7 @@ ad12875a9b	AutoRetainer/UI/NeoUI/UserInterface.cs	14	translate	P1	User Interface
 75afdb20f5	AutoRetainer/UI/NeoUI/UserInterface.cs	15	translate	P1	Anonymise Retainers		匿名化僱員	
 3386113487	AutoRetainer/UI/NeoUI/UserInterface.cs	15	translate	P1	Retainer names will be redacted from general UI elements. They will not be hidden in debug menus and plugin logs however. While this option is on, character and retainer numbers are not guaranteed to be equal in different sections of a plugin (for example, retainer 1 in retainers view is not guaranteed to be the same retainer as in statistics view).	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0;plugin=插件#glossary	僱員名稱會在一般介面元素中隱藏，但不會在除錯選單與插件日誌中隱藏。開啟此選項時，不保證插件不同區段中的角色與僱員編號一致（例如，僱員檢視中的僱員 1 不保證與統計檢視中的是同一名僱員）。	
 b02f154279	AutoRetainer/UI/NeoUI/UserInterface.cs	16	translate	P1	Display Quick Menu in Retainer UI	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0	在僱員介面中顯示快速選單	
-83c6cd49ae	AutoRetainer/UI/NeoUI/UserInterface.cs	17	translate	P1	Display Extended Retainer Info	!Extended=較大#Addon:8188:0;Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0	顯示擴充僱員資訊	rejected Extended: extended info, not a size option
+83c6cd49ae	AutoRetainer/UI/NeoUI/UserInterface.cs	17	translate	P1	Display Extended Retainer Info	!Extended=較大#Addon:8188:0;Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0	顯示更多僱員資訊	rejected Extended: extended info, not a size option
 bc49c10175	AutoRetainer/UI/NeoUI/UserInterface.cs	17	translate	P1	Displays retainer item level/gathering/perception and the name of their current venture in the main UI.	Item Level=等級#Addon:5433:0;Item Level=物品品級#Addon:7873:0	在主介面中顯示僱員的物品品級/獲得力/鑑別力，以及目前探險的名稱。	
 569456c153	AutoRetainer/UI/NeoUI/UserInterface.cs	18	translate	P1	Do not close AutoRetainer windows on ESC key press		按下 ESC 鍵時不關閉 AutoRetainer 視窗	
 75f1a8a1bc	AutoRetainer/UI/NeoUI/UserInterface.cs	22	translate	P1	Display only most significant icon in status bar		在狀態列中只顯示最重要的圖示	
@@ -5809,8 +5809,8 @@ a662eeb778	AutoRetainer/UI/Overlays/AutoGCHandinOverlay.cs	14	translate	P0	AutoR
 07b43b37d9	AutoRetainer/UI/Overlays/AutoGCHandinOverlay.cs	24	translate	P1	Enable Automatic Expert Delivery	Expert Delivery=籌備稀有品#Addon:4574:0	啟用自動籌備稀有品	
 43dcf4bd54	AutoRetainer/UI/Overlays/AutoGCHandinOverlay.cs	30	internal-id	-				
 76594286fc	AutoRetainer/UI/Overlays/AutoGCHandinOverlay.cs	42	preserve	-	{0}{1}{2}			
-77c940be0a	AutoRetainer/UI/Overlays/AutoGCHandinOverlay.cs	50	translate	P1	You can use Priority Seal Allowance	priority seal allowance=軍票預支單#Item:14946:0;priority seal allowance=軍票提高#Status:1078:0	你可以使用軍票提高	
-3d1867f959	AutoRetainer/UI/Overlays/AutoGCHandinOverlay.cs	55	translate	P1	Foreign world. No FC points will be granted.	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	其他 World。不會獲得公會點數。	
+77c940be0a	AutoRetainer/UI/Overlays/AutoGCHandinOverlay.cs	50	translate	P1	You can use Priority Seal Allowance	priority seal allowance=軍票預支單#Item:14946:0;priority seal allowance=軍票提高#Status:1078:0	你可以使用軍票預支單	
+3d1867f959	AutoRetainer/UI/Overlays/AutoGCHandinOverlay.cs	55	translate	P1	Foreign world. No FC points will be granted.	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	目前位於其他 World。將不會獲得公會戰績。	
 7043409b87	AutoRetainer/UI/Overlays/AutoGCHandinOverlay.cs	60	translate	P1	{0} items left		剩餘 {0} 個物品	
 d3d7975c5f	AutoRetainer/UI/Overlays/AutoGCHandinOverlay.cs	67	preserve	-	GrandCompanySupplyList			
 17ec426d18	AutoRetainer/UI/Overlays/LoginOverlay.cs	8	preserve	-				
@@ -5828,7 +5828,7 @@ e698f31cec	AutoRetainer/UI/Overlays/LoginOverlay.cs	46	translate	P1	All service 
 d27a3fe5af	AutoRetainer/UI/Overlays/LoginOverlay.cs	56	preserve	-	{0}@{1}			
 7c38ce5214	AutoRetainer/UI/Overlays/LoginOverlay.cs	73	internal-id	-	LoginCenter			
 777fdb99d0	AutoRetainer/UI/Overlays/LoginOverlay.cs	75	preserve	-	Multi Mode			
-f4a6516747	AutoRetainer/UI/Overlays/MarketCooldownOverlay.cs	7	translate	P0	AutoRetainer MarketCooldownOverlay		AutoRetainer 市場冷卻覆蓋層	
+f4a6516747	AutoRetainer/UI/Overlays/MarketCooldownOverlay.cs	7	translate	P0	AutoRetainer MarketCooldownOverlay		AutoRetainer 市場價格查詢冷卻時間覆蓋層	
 e8dd1a169e	AutoRetainer/UI/Overlays/MarketCooldownOverlay.cs	28	preserve	-				
 7f156e28a7	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	9	translate	P0	AutoRetainer Alert		AutoRetainer 警示	
 dd2403b2bc	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	34	preserve	-	res			
@@ -5918,7 +5918,7 @@ f07d8d88f6	AutoRetainer/UI/Statistics/FcDataManager.cs	18	translate	P1	Show only
 ef11dd8c6b	AutoRetainer/UI/Statistics/FcDataManager.cs	21	translate	P1	Name		名稱	
 1dda630942	AutoRetainer/UI/Statistics/FcDataManager.cs	22	translate	P1	Characters	Characters=角色#Addon:9874:0	角色	
 b718ca0294	AutoRetainer/UI/Statistics/FcDataManager.cs	23	preserve	-	Gil	Gil=Gil#Addon:830:0;Gil=費用#Addon:6871:0		
-08dcb6b641	AutoRetainer/UI/Statistics/FcDataManager.cs	24	translate	P1	FC points		公會點數	
+08dcb6b641	AutoRetainer/UI/Statistics/FcDataManager.cs	24	translate	P1	FC points		公會戰績	
 eec9283944	AutoRetainer/UI/Statistics/FcDataManager.cs	25	internal-id	-				
 04cd25ad13	AutoRetainer/UI/Statistics/FcDataManager.cs	38	translate	P1	Free company {0}	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0	公會 {0}	
 91ed771deb	AutoRetainer/UI/Statistics/FcDataManager.cs	44	translate	P1	Left click - Relog to this character		左鍵點擊 - 重新登入此角色	
@@ -6050,7 +6050,7 @@ d83dc3abd2	AutoRetainer/UI/Windows/SubmarinePointPlanUI.cs	169	preserve	-	{0}:
 fa3d4286f9	AutoRetainer/UI/Windows/SubmarinePointPlanUI.cs	191	preserve	-	{0}:			
 08700e716f	AutoRetainer/UI/Windows/SubmarinePointPlanUI.cs	212	preserve	-	{0}			
 7bf4eb270f	AutoRetainer/UI/Windows/SubmarineUnlockPlanUI.cs	15	translate	P1	No or unknown plan selected		未選擇計畫或計畫未知	
-02a10b4116	AutoRetainer/UI/Windows/SubmarineUnlockPlanUI.cs	18	translate	P0	Submersible Voyage Unlockable Planner	Submersible=潛水艇#Addon:6888:0	潛水艇探索解鎖規劃器	
+02a10b4116	AutoRetainer/UI/Windows/SubmarineUnlockPlanUI.cs	18	translate	P0	Submersible Voyage Unlockable Planner	Submersible=潛水艇#Addon:6888:0	潛水艇探索地點解鎖規劃器	
 7c01d996c7	AutoRetainer/UI/Windows/SubmarineUnlockPlanUI.cs	27	translate	P1	Open Submarine Unlock Plan Editor		開啟潛水艇解鎖計畫編輯器	
 4716342c33	AutoRetainer/UI/Windows/SubmarineUnlockPlanUI.cs	39	preserve	-	Voyage.MapUnlockedCheck.{0}			throttle name
 1132e8bcb3	AutoRetainer/UI/Windows/SubmarineUnlockPlanUI.cs	55	preserve	-	Voyage.MapExploredCheck.{0}			throttle name
@@ -6088,7 +6088,7 @@ f5acc3e579	AutoRetainer/UI/Windows/SubmarineUnlockPlanUI.cs	218	translate	P0	Her
 8c7e41a01d	AutoRetainer/UI/Windows/SubmarineUnlockPlanUI.cs	227	translate	P1	Unlock submarine slots. Current slots: {0}/4		解鎖潛水艇欄位。目前欄位：{0}/4	
 f67e9ac6cc	AutoRetainer/UI/Windows/SubmarineUnlockPlanUI.cs	227	translate	P1	Unknown		未知	
 e0ffdf7a74	AutoRetainer/UI/Windows/SubmarineUnlockPlanUI.cs	228	translate	P1	Unlocking slots is always prioritized over unlocking routes.		解鎖欄位一律優先於解鎖路線。	
-79d25b3514	AutoRetainer/UI/Windows/SubmarineUnlockPlanUI.cs	229	translate	P1	Enforce Spam one destination mode in Deep sea site.	!Deep Sea=近海#Addon:3836:0	在深海地點強制使用「單一目的地」模式。	rejected Deep Sea: submarine Deep-sea Site, not the fishing Deep Sea
+79d25b3514	AutoRetainer/UI/Windows/SubmarineUnlockPlanUI.cs	229	translate	P1	Enforce Spam one destination mode in Deep sea site.	!Deep Sea=近海#Addon:3836:0	在溺沒海強制使用「反覆派遣到同一目的地」模式。	rejected Deep Sea: submarine Deep-sea Site, not the fishing Deep Sea
 ce671c8128	AutoRetainer/UI/Windows/SubmarineUnlockPlanUI.cs	230	translate	P1	Set this plan as enforced.		將此計畫設為強制。	
 e40bd894ec	AutoRetainer/UI/Windows/SubmarineUnlockPlanUI.cs	231	translate	P1	Any point selected for unlock in this map will be executed by every single eligible submarine until everything is actually unlocked		此地圖中選擇要解鎖的任何地點，都會由每一艘符合資格的潛水艇執行，直到全部實際解鎖為止	
 fb77b4d9cf	AutoRetainer/UI/Windows/SubmarineUnlockPlanUI.cs	232	internal-id	-				
