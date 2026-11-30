@@ -24,8 +24,8 @@ internal static unsafe class VentureUtils
         {
             if(adata.VenturePlan.ListUnwrapped.Count > 500)
             {
-                ImGuiEx.Text($"The venture list is too large to show preview.");
-                ImGuiEx.Text($"Progress: {adata.VenturePlanIndex}/{adata.VenturePlan.ListUnwrapped.Count}");
+                ImGuiEx.Text(Loc.T("The venture list is too large to show preview."));
+                ImGuiEx.Text(Loc.F("Progress: {0}/{1}", adata.VenturePlanIndex, adata.VenturePlan.ListUnwrapped.Count));
                 return;
             }
             List<(Vector4? col, string str)> strings = [];
@@ -49,13 +49,13 @@ internal static unsafe class VentureUtils
             }
             var min = Math.Max(focus - 8, 0);
             var max = Math.Min(focus + 10, strings.Count);
-            if(min != 0) ImGuiEx.Text($"... {min} more ...");
+            if(min != 0) ImGuiEx.Text(Loc.F("... {0} more ...", min));
             for(var i = min; i < max; i++)
             {
                 var s = strings[i];
                 ImGuiEx.Text(s.col, s.str);
             }
-            if(max != strings.Count) ImGuiEx.Text($"... {strings.Count - max} more ...");
+            if(max != strings.Count) ImGuiEx.Text(Loc.F("... {0} more ...", strings.Count - max));
         }
         catch(Exception e)
         {

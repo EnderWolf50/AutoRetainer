@@ -30,7 +30,7 @@ internal static unsafe class VoyageMain
             var txt = message.GetText();
             if(txt == Lang.VoyageInventoryError)
             {
-                DuoLog.Warning($"[Voyage] Your inventory is full!");
+                DuoLog.Warning(Loc.T("[Voyage] Your inventory is full!"));
                 VoyageScheduler.Enabled = false;
                 P.TaskManager.Abort();
                 P.TaskManager.Enqueue(VoyageScheduler.SelectQuitVesselSelectorMenu);
@@ -48,7 +48,7 @@ internal static unsafe class VoyageMain
             if(txt.ContainsAny(StringComparison.OrdinalIgnoreCase, Lang.UnableToRepairVessel))
             {
                 TaskRepairAll.Abort = true;
-                DuoLog.Warning($"[Voyage] You are out of repair components!");
+                DuoLog.Warning(Loc.T("[Voyage] You are out of repair components!"));
                 if(C.FailureNoRepair == WorkshopFailAction.ExcludeVessel)
                 {
                     Data.GetEnabledVesselsData(TaskRepairAll.Type).Remove(TaskRepairAll.Name);
@@ -85,7 +85,7 @@ internal static unsafe class VoyageMain
                     //Notify.Info($"Entered voyage panel");
                     if(IsKeyPressed(C.Suppress))
                     {
-                        Notify.Warning("No operation was requested by user");
+                        Notify.Warning(Loc.T("No operation was requested by user"));
                     }
                     else
                     {
@@ -98,7 +98,7 @@ internal static unsafe class VoyageMain
                             }
                             else
                             {
-                                Notify.Warning($"Warning!\nDeployables were not enabled as there are nothing to process yet");
+                                Notify.Warning(Loc.T("Warning!\nDeployables were not enabled as there are nothing to process yet"));
                             }
                         }
                     }
@@ -282,7 +282,7 @@ internal static unsafe class VoyageMain
                                         }
                                         else
                                         {
-                                            DuoLog.Error($"Invalid plan selected (Points.Count={plan.Points.Count})");
+                                            DuoLog.Error(Loc.F("Invalid plan selected (Points.Count={0})", plan.Points.Count));
                                         }
                                     }
                                     else if(adata.VesselBehavior == VesselBehavior.Redeploy)

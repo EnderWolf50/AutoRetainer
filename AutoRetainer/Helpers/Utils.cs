@@ -158,7 +158,7 @@ public static unsafe class Utils
     {
         if(!Utils.IsLifestreamInstalled())
         {
-            ImGuiEx.TextWrapped(EColor.RedBright, $"Lifestream plugin is not installed or not enabled. You have to install and enable it in order for {function} to work. Click here if you would like to open an instruction on how to do so.");
+            ImGuiEx.TextWrapped(EColor.RedBright, Loc.F("Lifestream plugin is not installed or not enabled. You have to install and enable it in order for {0} to work. Click here if you would like to open an instruction on how to do so.", function));
             if(ImGuiEx.HoveredAndClicked())
             {
                 ShellStart("https://github.com/NightmareXIV/Lifestream/?tab=readme-ov-file#installation");
@@ -184,8 +184,8 @@ public static unsafe class Utils
             }
             notification = Svc.NotificationManager.AddNotification(new()
             {
-                Title = "Lifestream is not installed",
-                Content = $"Lifestream plugin is required to use {function}. Click here for a guide on how to install it.",
+                Title = Loc.T("Lifestream is not installed"),
+                Content = Loc.F("Lifestream plugin is required to use {0}. Click here for a guide on how to install it.", function),
                 InitialDuration = TimeSpan.FromSeconds(60),
                 Type = NotificationType.Error,
                 Minimized = false,
@@ -233,7 +233,7 @@ public static unsafe class Utils
             var data = ExcelItemHelper.Get(item);
             if(data == null)
             {
-                error = $"Item with identifier {item} is invalid";
+                error = Loc.F("Item with identifier {0} is invalid", item);
                 return false;
             }
             else if(kind == IMListKind.Protect)
@@ -251,7 +251,7 @@ public static unsafe class Utils
                 }
                 else
                 {
-                    error = $"Item {data.GetName()} is already present in protection list";
+                    error = Loc.F("Item {0} is already present in protection list", data.GetName());
                     return false;
                 }
             }
@@ -259,7 +259,7 @@ public static unsafe class Utils
             {
                 if(thisRef.IMProtectList.Contains(item))
                 {
-                    error = $"Item {data.GetName()} is protected";
+                    error = Loc.F("Item {0} is protected", data.GetName());
                     return false;
                 }
                 else
@@ -276,7 +276,7 @@ public static unsafe class Utils
                     }
                     else
                     {
-                        error = $"Item {data.GetName()} is already present in quick venture sell list";
+                        error = Loc.F("Item {0} is already present in quick venture sell list", data.GetName());
                         return false;
                     }
                 }
@@ -285,7 +285,7 @@ public static unsafe class Utils
             {
                 if(thisRef.IMProtectList.Contains(item))
                 {
-                    error = $"Item {data.GetName()} is protected";
+                    error = Loc.F("Item {0} is protected", data.GetName());
                     return false;
                 }
                 else
@@ -301,7 +301,7 @@ public static unsafe class Utils
                     }
                     else
                     {
-                        error = $"Item {data.GetName()} is already present in unconditional sell list";
+                        error = Loc.F("Item {0} is already present in unconditional sell list", data.GetName());
                         return false;
                     }
                 }
@@ -310,7 +310,7 @@ public static unsafe class Utils
             {
                 if(thisRef.IMProtectList.Contains(item))
                 {
-                    error = $"Item {data.GetName()} is protected";
+                    error = Loc.F("Item {0} is protected", data.GetName());
                     return false;
                 }
                 else
@@ -326,7 +326,7 @@ public static unsafe class Utils
                     }
                     else
                     {
-                        error = $"Item {data.GetName()} is already present in discard list";
+                        error = Loc.F("Item {0} is already present in discard list", data.GetName());
                         return false;
                     }
                 }
@@ -335,7 +335,7 @@ public static unsafe class Utils
             {
                 if(thisRef.IMProtectList.Contains(item))
                 {
-                    error = $"Item {data.GetName()} is protected";
+                    error = Loc.F("Item {0} is protected", data.GetName());
                     return false;
                 }
                 else
@@ -352,14 +352,14 @@ public static unsafe class Utils
                     }
                     else
                     {
-                        error = $"Item {data.GetName()} is already present in desynthesis list";
+                        error = Loc.F("Item {0} is already present in desynthesis list", data.GetName());
                         return false;
                     }
                 }
             }
             else
             {
-                error = $"Invalid command {kind}";
+                error = Loc.F("Invalid command {0}", kind);
                 return false;
             }
         }
@@ -586,13 +586,13 @@ public static unsafe class Utils
             {
                 if(imPlan.IMProtectList.Contains(slot->ItemId))
                 {
-                    DuoLog.Warning($"Requested discard of slot {type}[{slotIndex}], item {ExcelItemHelper.GetName(expectedItem)}, is protected, can not discard");
+                    DuoLog.Warning(Loc.F("Requested discard of slot {0}[{1}], item {2}, is protected, can not discard", type, slotIndex, ExcelItemHelper.GetName(expectedItem)));
                 }
                 else
                 {
                     if(imPlan.IMDry)
                     {
-                        DuoLog.Warning($"Would discard {(nint)slot:X} {ExcelItemHelper.GetName(slot->ItemId, true)} x{slot->Quantity}, {type}[{slotIndex}]");
+                        DuoLog.Warning(Loc.F("Would discard {0:X} {1} x{2}, {3}[{4}]", (nint)slot, ExcelItemHelper.GetName(slot->ItemId, true), slot->Quantity, type, slotIndex));
                     }
                     else
                     {
@@ -602,7 +602,7 @@ public static unsafe class Utils
             }
             else
             {
-                DuoLog.Warning($"Requested discard of slot {type}[{slotIndex}], expected item {ExcelItemHelper.GetName(expectedItem)}, contained {slotIndex}, can not discard");
+                DuoLog.Warning(Loc.F("Requested discard of slot {0}[{1}], expected item {2}, contained {3}, can not discard", type, slotIndex, ExcelItemHelper.GetName(expectedItem), slotIndex));
             }
         }
     }
@@ -688,7 +688,7 @@ public static unsafe class Utils
             get
             {
                 if(plan.Name != "") return plan.Name;
-                return $"Unnamed Plan {plan.GUID.GetDisplayTag()}";
+                return Loc.F("Unnamed Plan {0}", plan.GUID.GetDisplayTag());
             }
         }
 
@@ -712,7 +712,7 @@ public static unsafe class Utils
             get
             {
                 if(plan.Name != "") return plan.Name;
-                return $"Unnamed Plan {plan.GUID.GetDisplayTag()}";
+                return Loc.F("Unnamed Plan {0}", plan.GUID.GetDisplayTag());
             }
         }
     }

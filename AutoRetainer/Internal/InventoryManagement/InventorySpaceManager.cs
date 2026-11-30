@@ -30,28 +30,28 @@ public static unsafe class InventorySpaceManager
             var inv = InventoryManager.Instance()->GetInventoryContainer(Task.InventoryType);
             if(inv == null)
             {
-                DuoLog.Warning($"Inventory {Task.InventoryType} is null");
+                DuoLog.Warning(Loc.F("Inventory {0} is null", Task.InventoryType));
                 return true;
             }
             if(Data.GetIMSettings().IMProtectList.Contains(Task.ItemID))
             {
-                DuoLog.Warning($"Item {Task} is protected and won't be sold.");
+                DuoLog.Warning(Loc.F("Item {0} is protected and won't be sold.", Task));
                 return true;
             }
             var slot = inv->Items[Task.Slot];
             if(Task.ItemID != slot.ItemId || slot.ItemId == 0 || slot.Quantity != Task.Quantity)
             {
-                DuoLog.Warning($"Slot contains different item {ExcelItemHelper.GetName(slot.ItemId)}x{slot.Quantity}, should be {Task}");
+                DuoLog.Warning(Loc.F("Slot contains different item {0}x{1}, should be {2}", ExcelItemHelper.GetName(slot.ItemId), slot.Quantity, Task));
                 return true;
             }
             if(!IsRetainerInventoryLoaded())
             {
-                DuoLog.Warning($"Could not find retainer inventory");
+                DuoLog.Warning(Loc.T("Could not find retainer inventory"));
                 return true;
             }
             if(!IsAgentRetainerActive)
             {
-                DuoLog.Warning($"AgentRetainer is not active");
+                DuoLog.Warning(Loc.T("AgentRetainer is not active"));
                 return true;
             }
             if(!Data.GetIMSettings().IMDry)
@@ -61,7 +61,7 @@ public static unsafe class InventorySpaceManager
             }
             else
             {
-                DuoLog.Warning($"> IMDry > Would sell slot {Task}");
+                DuoLog.Warning(Loc.F("> IMDry > Would sell slot {0}", Task));
             }
             Log.Add($"[{DateTime.Now}] Sold {Task} on {Data.Name}");
             return true;

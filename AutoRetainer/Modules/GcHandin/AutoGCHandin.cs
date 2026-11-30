@@ -144,7 +144,7 @@ internal static unsafe class AutoGCHandin
                 EzThrottler.Throttle($"GcBusy", 60000, true);
                 if(IsDone(addon))
                 {
-                    var s = $"Automatic handin has been completed";
+                    var s = Loc.T("Automatic handin has been completed");
                     DuoLog.Information(s);
                     if(C.GCHandinNotify)
                     {

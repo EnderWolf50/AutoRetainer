@@ -22,22 +22,22 @@ public static unsafe class TaskDeliverItems
         var gcInfo = GCContinuation.GetFullGCInfo();
         if(gcInfo == null)
         {
-            Notify.Error("Not employed by a Grand Company");
+            Notify.Error(Loc.T("Not employed by a Grand Company"));
             return false;
         }
         if(Data.GCDeliveryType == AutoRetainerAPI.Configuration.GCDeliveryType.Disabled)
         {
-            Notify.Error("Can not enqueue GC delivery as it is disabled for current character");
+            Notify.Error(Loc.T("Can not enqueue GC delivery as it is disabled for current character"));
             return false;
         }
         if(S.LifestreamIPC.IsBusy())
         {
-            Notify.Error("Lifestream is busy");
+            Notify.Error(Loc.T("Lifestream is busy"));
             return false;
         }
         if(!force && Utils.IsBusy)
         {
-            Notify.Error("AutoRetainer is busy");
+            Notify.Error(Loc.T("AutoRetainer is busy"));
             return false;
         }
         P.TaskManager.Enqueue(() =>

@@ -84,6 +84,7 @@ public unsafe class AutoRetainer : IDalamudPlugin
         //PluginLoader.CheckAndLoad(pi, "https://love.puni.sh/plugins/AutoRetainer/blacklist.txt", delegate
         {
             P = this;
+            Loc.Init(pi);
             ECommonsMain.Init(pi, this, Module.DalamudReflector);
 #if CUSTOMCS
             PluginLog.Warning($"Using custom FFXIVClientStructs");
@@ -154,7 +155,7 @@ public unsafe class AutoRetainer : IDalamudPlugin
         };
         Svc.ClientState.Logout += Logout;
         Svc.Condition.ConditionChange += ConditionChange;
-        EzCmd.Add("/autoretainer", CommandHandler, """
+        EzCmd.Add("/autoretainer", CommandHandler, Loc.T("""
             Open plugin interface
             /ays - alias for /autoretainer
             /autoretainer e|enable → Enable plugin
@@ -170,7 +171,7 @@ public unsafe class AutoRetainer : IDalamudPlugin
             /autoretainer het - enter nearby own house or apartment if possible
             /autoretainer reset - reset all pending tasks
             /autoretainer deliver - deliver expert delivery items
-            """);
+            """));
         EzCmd.Add("/ays", CommandHandler);
         Svc.Toasts.ErrorToast += Toasts_ErrorToast;
         Svc.Toasts.Toast += Toasts_Toast;
@@ -221,8 +222,8 @@ public unsafe class AutoRetainer : IDalamudPlugin
                     Minimized = false,
                     HardExpiry = DateTime.Now + TimeSpan.FromSeconds(C.MultiModeOnPluginLoadDelay),
                     InitialDuration = TimeSpan.FromSeconds(C.MultiModeOnPluginLoadDelay),
-                    Title = "AutoRetainer Startup",
-                    Content = $"Multi Mode will be enabled in {C.MultiModeOnPluginLoadDelay} seconds. Click here to cancel."
+                    Title = Loc.T("AutoRetainer Startup"),
+                    Content = Loc.F("Multi Mode will be enabled in {0} seconds. Click here to cancel.", C.MultiModeOnPluginLoadDelay)
                 });
                 TaskManager.EnqueueDelay(C.MultiModeOnPluginLoadDelay * 1000);
                 TaskManager.Enqueue((Action)(() => MultiMode.Enabled = true));
@@ -270,7 +271,7 @@ public unsafe class AutoRetainer : IDalamudPlugin
         if(arguments.EqualsIgnoreCase("debug"))
         {
             config.Verbose = !config.Verbose;
-            DuoLog.Information($"Debug mode {(config.Verbose ? "enabled" : "disabled")}");
+            DuoLog.Information(Loc.F("Debug mode {0}", (config.Verbose ? Loc.T("enabled") : Loc.T("disabled"))));
             S.NeoWindow.Reload();
         }
         else if(arguments.EqualsIgnoreCaseAny("e", "enable"))
@@ -309,7 +310,7 @@ public unsafe class AutoRetainer : IDalamudPlugin
         else if(arguments.EqualsIgnoreCaseAny("n", "night"))
         {
             C.NightMode = !C.NightMode;
-            DuoLog.Information($"Night mode {(C.NightMode ? "enabled" : "disabled")}");
+            DuoLog.Information($"Night mode {(C.NightMode ? Loc.T("enabled") : Loc.T("disabled"))}");
             if(C.NightMode)
             {
                 if(!MultiMode.Enabled)
@@ -339,7 +340,7 @@ public unsafe class AutoRetainer : IDalamudPlugin
             {
                 C.NightMode = true;
             }
-            DuoLog.Information($"Night mode {(C.NightMode ? "enabled" : "disabled")}");
+            DuoLog.Information($"Night mode {(C.NightMode ? Loc.T("enabled") : Loc.T("disabled"))}");
         }
         else if(arguments.EqualsIgnoreCaseAny("s", "settings"))
         {
@@ -362,22 +363,22 @@ public unsafe class AutoRetainer : IDalamudPlugin
             }
             else
             {
-                Notify.Error($"Could not find target character");
+                Notify.Error(Loc.T("Could not find target character"));
             }
         }
         else if(arguments.EqualsIgnoreCase("het"))
         {
-            TaskNeoHET.Enqueue(() => DuoLog.Error("Failed to find suitable house"));
+            TaskNeoHET.Enqueue(() => DuoLog.Error(Loc.T("Failed to find suitable house")));
         }
         else if(arguments.EqualsIgnoreCase("wet"))
         {
             if(TaskNeoHET.GetWorkshopEntrance() != null)
             {
-                TaskNeoHET.TryEnterWorkshop(() => DuoLog.Error("Failed to enter workshop"));
+                TaskNeoHET.TryEnterWorkshop(() => DuoLog.Error(Loc.T("Failed to enter workshop")));
             }
             else
             {
-                TaskNeoHET.Enqueue(() => DuoLog.Error("Failed to find suitable house"), true);
+                TaskNeoHET.Enqueue(() => DuoLog.Error(Loc.T("Failed to find suitable house")), true);
             }
         }
         else if(arguments.EqualsIgnoreCaseAny("itemsell"))
@@ -388,7 +389,7 @@ public unsafe class AutoRetainer : IDalamudPlugin
             }
             else
             {
-                DuoLog.Error($"No valid housing NPC or retainer bell were found, or AutoRetainer is busy, or sale function is disabled");
+                DuoLog.Error(Loc.T("No valid housing NPC or retainer bell were found, or AutoRetainer is busy, or sale function is disabled"));
             }
         }
         else if(arguments.StartsWith("shutdown"))
@@ -398,7 +399,7 @@ public unsafe class AutoRetainer : IDalamudPlugin
             {
                 Shutdown.ShutdownAt = 0;
                 Shutdown.ForceShutdownAt = 0;
-                Svc.Chat.Print("Shutdown timer cleared");
+                Svc.Chat.Print(Loc.T("Shutdown timer cleared"));
             }
             else
             {
@@ -410,11 +411,11 @@ public unsafe class AutoRetainer : IDalamudPlugin
                     if(str.Length > 3) time = time.Add(TimeSpan.FromSeconds(int.Parse(str[3])));
                     if(time.TotalSeconds < 10)
                     {
-                        DuoLog.Error("Timer can't be less than 10 seconds");
+                        DuoLog.Error(Loc.T("Timer can't be less than 10 seconds"));
                     }
                     else
                     {
-                        Svc.Chat.Print($"Shutting down in {time}");
+                        Svc.Chat.Print(Loc.F("Shutting down in {0}", time));
                         Shutdown.ShutdownAt = Environment.TickCount64 + (long)time.TotalMilliseconds;
                         Shutdown.ForceShutdownAt = Environment.TickCount64 + (long)time.TotalMilliseconds + 10 * 60 * 1000;
                     }
@@ -455,7 +456,7 @@ public unsafe class AutoRetainer : IDalamudPlugin
         {
             P.TaskManager.Abort();
             SchedulerMain.CharacterPostProcessLocked = false;
-            Notify.Success("Reset completed");
+            Notify.Success(Loc.T("Reset completed"));
         }
         else if(arguments.EqualsIgnoreCase("deliver"))
         {
@@ -678,6 +679,7 @@ public unsafe class AutoRetainer : IDalamudPlugin
             Safe(() => ContextMenuManager.Dispose());
             PunishLibMain.Dispose();
             ECommonsMain.Dispose();
+            Loc.Dispose();
         }
         //PluginLoader.Dispose();
     }
@@ -769,7 +771,7 @@ public unsafe class AutoRetainer : IDalamudPlugin
                             if(bellBehavior != OpenBellBehavior.Pause_AutoRetainer && IsKeyPressed(C.Suppress) && !CSFramework.Instance()->WindowInactive)
                             {
                                 bellBehavior = OpenBellBehavior.Do_nothing;
-                                Notify.Info($"Open bell action cancelled");
+                                Notify.Info(Loc.T("Open bell action cancelled"));
                             }
                             if(SchedulerMain.PluginEnabled && bellBehavior == OpenBellBehavior.Pause_AutoRetainer)
                             {

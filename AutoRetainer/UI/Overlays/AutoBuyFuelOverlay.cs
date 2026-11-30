@@ -6,7 +6,7 @@ namespace AutoRetainer.UI.Overlays;
 public unsafe class AutoBuyFuelOverlay : Window
 {
     private float Height;
-    private AutoBuyFuelOverlay() : base("AutoRetainer buy fuel window", ImGuiWindowFlags.NoDecoration | ImGuiWindowFlags.AlwaysUseWindowPadding | ImGuiWindowFlags.AlwaysAutoResize | ImGuiWindowFlags.NoFocusOnAppearing | ImGuiWindowFlags.NoSavedSettings, true)
+    private AutoBuyFuelOverlay() : base(Loc.T("AutoRetainer buy fuel window"), ImGuiWindowFlags.NoDecoration | ImGuiWindowFlags.AlwaysUseWindowPadding | ImGuiWindowFlags.AlwaysAutoResize | ImGuiWindowFlags.NoFocusOnAppearing | ImGuiWindowFlags.NoSavedSettings, true)
     {
         RespectCloseHotkey = false;
         IsOpen = true;
@@ -21,7 +21,7 @@ public unsafe class AutoBuyFuelOverlay : Window
             {
                 Position = new(a->X, a->Y - Height);
             }
-            if(ImGuiEx.IconButtonWithText(FontAwesomeIcon.GasPump, "Recursively purchase Ceruleum Tanks", !Utils.IsBusy)) TaskRecursivelyBuyFuel.Enqueue();
+            if(ImGuiEx.IconButtonWithText(FontAwesomeIcon.GasPump, Loc.T("Recursively purchase Ceruleum Tanks"), !Utils.IsBusy)) TaskRecursivelyBuyFuel.Enqueue();
         }
         Height = ImGui.GetWindowSize().Y;
     }

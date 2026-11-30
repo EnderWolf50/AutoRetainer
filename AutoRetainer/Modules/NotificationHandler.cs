@@ -18,7 +18,7 @@ internal static class NotificationHandler
             {
                 if(C.NotifyDisplayInChatX) Svc.Chat.Print(new()
                 {
-                    Message = new SeStringBuilder().AddUiForeground("[AutoRetainer] Some of the retainers have completed their ventures!", (ushort)UIColor.Green).Build()
+                    Message = new SeStringBuilder().AddUiForeground(Loc.T("[AutoRetainer] Some of the retainers have completed their ventures!"), (ushort)UIColor.Green).Build()
                 });
                 IsHidden = false;
                 IsNotified = true;

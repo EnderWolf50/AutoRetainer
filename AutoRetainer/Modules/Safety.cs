@@ -36,7 +36,7 @@ internal static unsafe class Safety
                 if(x.GCDeliveryType == GCDeliveryType.Show_All_Items)
                 {
                     x.GCDeliveryType = GCDeliveryType.Hide_Armoury_Chest_Items;
-                    Notify.Info($"Unsafe option removed: character {Censor.Character(x.Name)} - {nameof(GCDeliveryType.Show_All_Items)}");
+                    Notify.Info(Loc.F("Unsafe option removed: character {0} - {1}", Censor.Character(x.Name), nameof(GCDeliveryType.Show_All_Items)));
                 }
             }
         }

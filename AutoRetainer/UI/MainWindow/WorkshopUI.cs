@@ -51,14 +51,14 @@ internal static unsafe class WorkshopUI
             ImGui.PushFont(UiBuilder.IconFont);
             ImGuiEx.ButtonCheckbox($"\uf21a##{data.CID}", ref data.WorkshopEnabled, 0xFF097000);
             ImGui.PopFont();
-            ImGuiEx.Tooltip($"Enable submersibles in multi mode on this character");
+            ImGuiEx.Tooltip(Loc.T("Enable submersibles in multi mode on this character"));
             ImGuiEx.DragDropRepopulate("RepopWsEn", data.WorkshopEnabled, ref data.WorkshopEnabled);
             ImGui.SameLine(0, 3);
             if(ImGuiEx.IconButton(FontAwesomeIcon.DoorOpen))
             {
                 if(MultiMode.Relog(data, out var error, RelogReason.ConfigGUI))
                 {
-                    Notify.Success("Relogging...");
+                    Notify.Success(Loc.T("Relogging..."));
                 }
                 else
                 {
@@ -70,7 +70,7 @@ internal static unsafe class WorkshopUI
             {
                 ImGui.OpenPopup($"popup{data.CID}");
             }
-            ImGuiEx.Tooltip($"Configure Character");
+            ImGuiEx.Tooltip(Loc.T("Configure Character"));
             ImGui.SameLine(0, 3);
 
             if(ImGui.BeginPopup($"popup{data.CID}"))
@@ -84,7 +84,7 @@ internal static unsafe class WorkshopUI
                 ImGui.PushFont(UiBuilder.IconFont);
                 ImGuiEx.TextV(ImGuiColors.DalamudYellow, "\uf6e3");
                 ImGui.PopFont();
-                ImGuiEx.Tooltip($"You can construct new submersible ({data.GetVesselData(VoyageType.Submersible).Count}/{data.NumSubSlots})");
+                ImGuiEx.Tooltip(Loc.F("You can construct new submersible ({0}/{1})", data.GetVesselData(VoyageType.Submersible).Count, data.NumSubSlots));
                 ImGui.SameLine(0, 3);
             }
 
@@ -93,7 +93,7 @@ internal static unsafe class WorkshopUI
                 ImGui.PushFont(UiBuilder.IconFont);
                 ImGuiEx.TextV(ImGuiColors.DalamudOrange, "\ue4ac");
                 ImGui.PopFont();
-                ImGuiEx.Tooltip($"Some of your submersibles are not enabled");
+                ImGuiEx.Tooltip(Loc.T("Some of your submersibles are not enabled"));
                 ImGui.SameLine(0, 3);
             }
 
@@ -102,7 +102,7 @@ internal static unsafe class WorkshopUI
                 ImGui.PushFont(UiBuilder.IconFont);
                 ImGuiEx.TextV(ImGuiColors.DalamudOrange, "\ue4ab");
                 ImGui.PopFont();
-                ImGuiEx.Tooltip($"Some of your submersibles are not undertaking voyage");
+                ImGuiEx.Tooltip(Loc.T("Some of your submersibles are not undertaking voyage"));
                 ImGui.SameLine(0, 3);
             }
 
@@ -111,7 +111,7 @@ internal static unsafe class WorkshopUI
                 ImGui.PushFont(UiBuilder.IconFont);
                 ImGuiEx.TextV(ImGuiColors.DalamudOrange, "\uf0ad");
                 ImGui.PopFont();
-                ImGuiEx.Tooltip($"Unoptimal configurations are found");
+                ImGuiEx.Tooltip(Loc.T("Unoptimal configurations are found"));
                 ImGui.SameLine(0, 3);
             }
 
@@ -120,7 +120,7 @@ internal static unsafe class WorkshopUI
                 ImGui.PushFont(UiBuilder.IconFont);
                 ImGuiEx.TextV(ImGuiColors.DalamudRed, FontAwesomeIcon.ArrowsSpin.ToIconString());
                 ImGui.PopFont();
-                ImGuiEx.Tooltip($"Redeploy is active while some unlock plans are set as enforced.");
+                ImGuiEx.Tooltip(Loc.T("Redeploy is active while some unlock plans are set as enforced."));
                 ImGui.SameLine(0, 3);
             }
 
@@ -131,7 +131,7 @@ internal static unsafe class WorkshopUI
                     ImGui.PushFont(UiBuilder.IconFont);
                     ImGuiEx.TextV("\uf252");
                     ImGui.PopFont();
-                    ImGuiEx.Tooltip($"Wait for all deployables is globally enabled.");
+                    ImGuiEx.Tooltip(Loc.T("Wait for all deployables is globally enabled."));
                     ImGui.SameLine(0, 3);
                 }
                 else if(data.MultiWaitForAllDeployables)
@@ -139,7 +139,7 @@ internal static unsafe class WorkshopUI
                     ImGui.PushFont(UiBuilder.IconFont);
                     ImGuiEx.TextV("\uf252");
                     ImGui.PopFont();
-                    ImGuiEx.Tooltip($"Wait for all deployables is enabled for this character.");
+                    ImGuiEx.Tooltip(Loc.T("Wait for all deployables is enabled for this character."));
                     ImGui.SameLine(0, 3);
                 }
             }
@@ -193,12 +193,12 @@ internal static unsafe class WorkshopUI
 
         ImGuiEx.LineCentered("WorkshopUI planner button", () =>
         {
-            if(ImGui.Button("Open Voyage Route Planner"))
+            if(ImGui.Button(Loc.T("Open Voyage Route Planner")))
             {
                 P.SubmarinePointPlanUI.IsOpen = true;
             }
             ImGui.SameLine();
-            if(ImGui.Button("Open Voyage Unlockable Planner"))
+            if(ImGui.Button(Loc.T("Open Voyage Unlockable Planner")))
             {
                 P.SubmarineUnlockPlanUI.IsOpen = true;
             }
@@ -216,23 +216,23 @@ internal static unsafe class WorkshopUI
                         {
                             TaskDeployOnPreviousVoyage.Enqueue();
                         }*/
-                        if(ImGui.Button("Select best path"))
+                        if(ImGui.Button(Loc.T("Select best path")))
                         {
                             TaskCalculateAndPickBestExpRoute.Enqueue();
                         }
-                        if(ImGui.Button("Select best path with 1 unlock included"))
+                        if(ImGui.Button(Loc.T("Select best path with 1 unlock included")))
                         {
                             TaskCalculateAndPickBestExpRoute.Enqueue(VoyageUtils.GetSubmarineUnlockPlanByGuid(Data.GetAdditionalVesselData(GenericHelpers.Read(CurrentSubmarine.Get()->Name), VoyageType.Submersible).SelectedUnlockPlan) ?? new());
                         }
-                        if(ImGui.Button("Select unlock path (up to 5)"))
+                        if(ImGui.Button(Loc.T("Select unlock path (up to 5)")))
                         {
                             TaskDeployOnUnlockRoute.EnqueuePickOrCalc(VoyageUtils.GetSubmarineUnlockPlanByGuid(Data.GetAdditionalVesselData(GenericHelpers.Read(CurrentSubmarine.Get()->Name), VoyageType.Submersible).SelectedUnlockPlan) ?? new(), UnlockMode.MultiSelect);
                         }
-                        if(ImGui.Button("Select unlock path (only 1)"))
+                        if(ImGui.Button(Loc.T("Select unlock path (only 1)")))
                         {
                             TaskDeployOnUnlockRoute.EnqueuePickOrCalc(VoyageUtils.GetSubmarineUnlockPlanByGuid(Data.GetAdditionalVesselData(GenericHelpers.Read(CurrentSubmarine.Get()->Name), VoyageType.Submersible).SelectedUnlockPlan) ?? new(), UnlockMode.SpamOne);
                         }
-                        if(ImGui.Button("Select point planner path"))
+                        if(ImGui.Button(Loc.T("Select point planner path")))
                         {
                             var plan = VoyageUtils.GetSubmarinePointPlanByGuid(Data.GetAdditionalVesselData(GenericHelpers.Read(CurrentSubmarine.Get()->Name), VoyageType.Submersible).SelectedPointPlan);
                             if(plan != null)
@@ -241,12 +241,12 @@ internal static unsafe class WorkshopUI
                             }
                             else
                             {
-                                DuoLog.Error($"No plan selected!");
+                                DuoLog.Error(Loc.T("No plan selected!"));
                             }
                         }
                         foreach(var x in Data.OfflineSubmarineData)
                         {
-                            if(ImGui.Button($"Repair {x.Name} submarine's broken components"))
+                            if(ImGui.Button(Loc.F("Repair {0} submarine's broken components", x.Name)))
                             {
                                 if(VoyageUtils.GetCurrentWorkshopPanelType() == PanelType.Submersible)
                                 {
@@ -256,16 +256,16 @@ internal static unsafe class WorkshopUI
                                 }
                                 else
                                 {
-                                    Notify.Error("You are not in a submersible menu");
+                                    Notify.Error(Loc.T("You are not in a submersible menu"));
                                 }
                             }
                         }
-                        if(ImGui.Button("Approach bell"))
+                        if(ImGui.Button(Loc.T("Approach bell")))
                         {
                             TaskInteractWithNearestBell.Enqueue(false);
                         }
 
-                        if(ImGui.Button("Approach panel"))
+                        if(ImGui.Button(Loc.T("Approach panel")))
                         {
                             TaskInteractWithNearestPanel.Enqueue(false);
                         }
@@ -280,7 +280,7 @@ internal static unsafe class WorkshopUI
                     }
                     else
                     {
-                        ImGuiEx.Text(EColor.RedBright, $"Currently executing: {P.TaskManager.CurrentTask?.Name}");
+                        ImGuiEx.Text(EColor.RedBright, Loc.F("Currently executing: {0}", P.TaskManager.CurrentTask?.Name));
                     }
                 }
                 catch(Exception e)
@@ -309,9 +309,9 @@ internal static unsafe class WorkshopUI
         ImGui.SetCursorPos(storePos);
         if(ImGui.BeginTable("##retainertable", 4, ImGuiTableFlags.SizingFixedFit | ImGuiTableFlags.Borders))
         {
-            ImGui.TableSetupColumn("Name", ImGuiTableColumnFlags.WidthStretch);
-            ImGui.TableSetupColumn("Structure");
-            ImGui.TableSetupColumn("Voyage");
+            ImGui.TableSetupColumn(Loc.T("Name"), ImGuiTableColumnFlags.WidthStretch);
+            ImGui.TableSetupColumn(Loc.T("Structure"));
+            ImGui.TableSetupColumn(Loc.T("Voyage"));
             ImGui.TableSetupColumn("");
             ImGui.TableHeadersRow();
             for(var i = 0; i < data.OfflineAirshipData.Count; i++)
@@ -420,7 +420,7 @@ internal static unsafe class WorkshopUI
         if(adata.IndexOverride > 0)
         {
             ImGui.SameLine();
-            ImGuiEx.Text(ImGuiColors.DalamudGrey3, $"Index override: {adata.IndexOverride}");
+            ImGuiEx.Text(ImGuiColors.DalamudGrey3, Loc.F("Index override: {0}", adata.IndexOverride));
         }
         var end = ImGui.GetCursorPos();
         var p = vessel.GetRemainingSeconds() / (60f * 60f * 24f);
@@ -449,7 +449,7 @@ internal static unsafe class WorkshopUI
 
         if(vessel.ReturnTime == 0)
         {
-            ImGuiEx.Text($"No voyage");
+            ImGuiEx.Text(Loc.T("No voyage"));
         }
         else
         {
@@ -473,7 +473,7 @@ internal static unsafe class WorkshopUI
             }
             else
             {
-                ImGuiEx.Text(vessel.GetRemainingSeconds() > 0 ? $"{VoyageUtils.Seconds2Time(vessel.GetRemainingSeconds())}" : "Voyage completed");
+                ImGuiEx.Text(vessel.GetRemainingSeconds() > 0 ? $"{VoyageUtils.Seconds2Time(vessel.GetRemainingSeconds())}" : Loc.T("Voyage completed"));
             }
 
         }
@@ -486,25 +486,25 @@ internal static unsafe class WorkshopUI
         }
         if(ImGuiEx.BeginPopupNextToElement(n))
         {
-            ImGui.CollapsingHeader($"{vessel.Name} - {Censor.Character(data.Name)} Configuration  ##conf", ImGuiTreeNodeFlags.DefaultOpen | ImGuiTreeNodeFlags.Bullet | ImGuiTreeNodeFlags.OpenOnArrow);
-            ImGuiEx.Text($"Vessel behavior:");
+            ImGui.CollapsingHeader(Loc.F("{0} - {1} Configuration  ##conf", vessel.Name, Censor.Character(data.Name)), ImGuiTreeNodeFlags.DefaultOpen | ImGuiTreeNodeFlags.Bullet | ImGuiTreeNodeFlags.OpenOnArrow);
+            ImGuiEx.Text(Loc.T("Vessel behavior:"));
             ImGuiEx.EnumCombo("##vbeh", ref adata.VesselBehavior);
             if(adata.VesselBehavior == VesselBehavior.Unlock)
             {
-                ImGuiEx.Text($"Unlock mode:");
+                ImGuiEx.Text(Loc.T("Unlock mode:"));
                 ImGuiEx.EnumCombo("##umode", ref adata.UnlockMode, Lang.UnlockModeNames);
                 var currentPlan = VoyageUtils.GetSubmarineUnlockPlanByGuid(adata.SelectedUnlockPlan) ?? VoyageUtils.GetDefaultSubmarineUnlockPlan(false);
                 var isDefault = VoyageUtils.GetSubmarineUnlockPlanByGuid(adata.SelectedUnlockPlan) == null;
-                var text = Environment.TickCount64 % 2000 > 1000 ? "Unlocking every point" : "No or unknown plan selected";
-                if(ImGui.BeginCombo("##uplan", (currentPlan?.Name ?? text) + (isDefault ? " (default)" : ""), ImGuiComboFlags.HeightLarge))
+                var text = Environment.TickCount64 % 2000 > 1000 ? Loc.T("Unlocking every point") : Loc.T("No or unknown plan selected");
+                if(ImGui.BeginCombo("##uplan", (currentPlan?.Name ?? text) + (isDefault ? Loc.T(" (default)") : ""), ImGuiComboFlags.HeightLarge))
                 {
-                    if(ImGui.Button("Open editor"))
+                    if(ImGui.Button(Loc.T("Open editor")))
                     {
                         P.SubmarineUnlockPlanUI.IsOpen = true;
                         P.SubmarineUnlockPlanUI.SelectedPlanGuid = adata.SelectedUnlockPlan;
                     }
                     ImGui.SameLine();
-                    if(ImGui.Button("Clear plan"))
+                    if(ImGui.Button(Loc.T("Clear plan")))
                     {
                         adata.SelectedUnlockPlan = Guid.Empty.ToString();
                     }
@@ -523,13 +523,13 @@ internal static unsafe class WorkshopUI
                 var currentPlan = VoyageUtils.GetSubmarinePointPlanByGuid(adata.SelectedPointPlan);
                 if(ImGui.BeginCombo("##uplan", currentPlan.GetPointPlanName(), ImGuiComboFlags.HeightLarge))
                 {
-                    if(ImGui.Button("Open editor"))
+                    if(ImGui.Button(Loc.T("Open editor")))
                     {
                         P.SubmarinePointPlanUI.IsOpen = true;
                         P.SubmarinePointPlanUI.SelectedPlanGuid = adata.SelectedPointPlan;
                     }
                     ImGui.SameLine();
-                    if(ImGui.Button("Clear plan"))
+                    if(ImGui.Button(Loc.T("Clear plan")))
                     {
                         adata.SelectedPointPlan = Guid.Empty.ToString();
                     }
@@ -545,11 +545,11 @@ internal static unsafe class WorkshopUI
             }
             ImGui.Separator();
             ImGuiEx.SetNextItemWidthScaled(150f);
-            ImGuiEx.SliderInt("Index override", ref adata.IndexOverride, 0, 4, adata.IndexOverride == 0 ? "Disabled" : $"{adata.IndexOverride}");
-            ImGuiComponents.HelpMarker($"If your vessel order in AutoRetainer is different than in voyage panel menu, you must use this feature to set correct index to incorrectly ordered vessels. Make sure that index is matching order in control panel.");
-            if(ImGui.CollapsingHeader("I have recently renamed this vessel"))
+            ImGuiEx.SliderInt(Loc.T("Index override"), ref adata.IndexOverride, 0, 4, adata.IndexOverride == 0 ? Loc.T("Disabled") : $"{adata.IndexOverride}");
+            ImGuiComponents.HelpMarker(Loc.T("If your vessel order in AutoRetainer is different than in voyage panel menu, you must use this feature to set correct index to incorrectly ordered vessels. Make sure that index is matching order in control panel."));
+            if(ImGui.CollapsingHeader(Loc.T("I have recently renamed this vessel")))
             {
-                if(ImGui.BeginCombo("##selprev", "Select previous vessel name", ImGuiComboFlags.HeightLarge))
+                if(ImGui.BeginCombo("##selprev", Loc.T("Select previous vessel name"), ImGuiComboFlags.HeightLarge))
                 {
                     var datas = ((Func<Dictionary<string, AdditionalVesselData>>)delegate
                     {
@@ -570,7 +570,7 @@ internal static unsafe class WorkshopUI
                                 var toDelete = x.Key;
                                 datas[copyTo] = x.Value;
                                 datas.Remove(toDelete);
-                                Notify.Success($"Moved data from {toDelete} to {copyTo}");
+                                Notify.Success(Loc.F("Moved data from {0} to {1}", toDelete, copyTo));
                             });
                         }
                         if(d) ImGui.EndDisabled();

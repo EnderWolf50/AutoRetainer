@@ -450,7 +450,7 @@ internal static unsafe class GCContinuation
                                 }
                                 else
                                 {
-                                    DuoLog.Information($"Purchasing {i}'th item {itemInfo.Name} (venture)");
+                                    DuoLog.Information(Loc.F("Purchasing {0}'th item {1} (venture)", i, itemInfo.Name));
                                 }
                                 ContinuePurchase(meta, amount, currentSealsCount, item);
                                 return true;
@@ -467,7 +467,7 @@ internal static unsafe class GCContinuation
                                 }
                                 else
                                 {
-                                    DuoLog.Information($"Purchasing {i}'th item {itemInfo.Name}");
+                                    DuoLog.Information(Loc.F("Purchasing {0}'th item {1}", i, itemInfo.Name));
                                 }
                                 ContinuePurchase(meta, amount, currentSealsCount, item);
                                 return true;

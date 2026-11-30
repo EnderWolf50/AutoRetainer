@@ -58,7 +58,7 @@ internal static unsafe class MultiMode
                 {
                     if(MultiMode.ExpectedCharacter.Value.Name != Player.Name || MultiMode.ExpectedCharacter.Value.World != Player.HomeWorld)
                     {
-                        DuoLog.Warning($"[ARERRCMM] Character mismatch, expected {MultiMode.ExpectedCharacter}, but logged in on {Player.NameWithWorld}. Please report this to developer unless you have manually interfered with login process");
+                        DuoLog.Warning(Loc.F("[ARERRCMM] Character mismatch, expected {0}, but logged in on {1}. Please report this to developer unless you have manually interfered with login process", MultiMode.ExpectedCharacter, Player.NameWithWorld));
                     }
                 }
                 MultiMode.ExpectedCharacter = null;
@@ -67,7 +67,7 @@ internal static unsafe class MultiMode
             WriteOfflineData(true, true);
             if(LastLogin == Svc.ClientState.LocalContentId && Active)
             {
-                DuoLog.Error("Multi mode disabled as it have detected duplicate login.");
+                DuoLog.Error(Loc.T("Multi mode disabled as it have detected duplicate login."));
                 Enabled = false;
             }
             LastLogin = MultiMode.Enabled && !C.MultiWaitOnLoginScreen ? Svc.ClientState.LocalContentId : 0;
@@ -132,7 +132,7 @@ internal static unsafe class MultiMode
                 if(val != 0)
                 {
                     Svc.GameConfig.Set(SystemConfigOption.AutoAfkSwitchingTime, 0u);
-                    DuoLog.Warning($"Your Auto Afk Switching Time option was incompatible with current AutoRetainer configuration and was set to (Never). This is not an error.");
+                    DuoLog.Warning(Loc.T("Your Auto Afk Switching Time option was incompatible with current AutoRetainer configuration and was set to (Never). This is not an error."));
                 }
             }
         }
@@ -142,7 +142,7 @@ internal static unsafe class MultiMode
                 if(val != 0)
                 {
                     Svc.GameConfig.Set(SystemConfigOption.IdlingCameraAFK, 0u);
-                    DuoLog.Warning($"Your Idling Camera AFK option was incompatible with current AutoRetainer configuration and was set to (Disabled). This is not an error.");
+                    DuoLog.Warning(Loc.T("Your Idling Camera AFK option was incompatible with current AutoRetainer configuration and was set to (Disabled). This is not an error."));
                 }
             }
         }
@@ -210,7 +210,7 @@ internal static unsafe class MultiMode
                 {
                     data.Enabled = false;
                     data.WorkshopEnabled = false;
-                    DuoLog.Warning("Too many errors, current character is excluded.");
+                    DuoLog.Warning(Loc.T("Too many errors, current character is excluded."));
                     Interactions.Clear();
                     return;
                 }
@@ -218,7 +218,7 @@ internal static unsafe class MultiMode
                 {
                     Enabled = false;
                     data.WorkshopEnabled = false;
-                    DuoLog.Error("Fatal error. Please report this with logs.");
+                    DuoLog.Error(Loc.T("Fatal error. Please report this with logs."));
                     Interactions.Clear();
                     return;
                 }
@@ -345,7 +345,7 @@ internal static unsafe class MultiMode
             TaskNeoHET.TryEnterWorkshop(() =>
             {
                 Data.Enabled = false;
-                DuoLog.Error($"Due to absence of retainer bell and failure to find workshop, character is excluded from processing retainers");
+                DuoLog.Error(Loc.T("Due to absence of retainer bell and failure to find workshop, character is excluded from processing retainers"));
                 P.TaskManager.Abort();
             });
         }
@@ -420,17 +420,17 @@ internal static unsafe class MultiMode
                 {
                     z.Preferred = false;
                 }
-                Notify.Warning("Preferred character has been reset");
+                Notify.Warning(Loc.T("Preferred character has been reset"));
             }
         }
         ErrorMessage = string.Empty;
         if(P.TaskManager.IsBusy && !allowFromTaskManager)
         {
-            ErrorMessage = "AutoRetainer is processing tasks";
+            ErrorMessage = Loc.T("AutoRetainer is processing tasks");
         }
         else if(SchedulerMain.CharacterPostProcessLocked)
         {
-            ErrorMessage = "Currently in post-processing of character";
+            ErrorMessage = Loc.T("Currently in post-processing of character");
         }
         /*else if (data != null && !data.Index.InRange(1, 9))
         {
@@ -442,11 +442,11 @@ internal static unsafe class MultiMode
             {
                 if(IsOccupied())
                 {
-                    ErrorMessage = "Player is occupied";
+                    ErrorMessage = Loc.T("Player is occupied");
                 }
                 else if(data != null && data.CID == Svc.ClientState.LocalContentId)
                 {
-                    ErrorMessage = "Targeted player is logged in";
+                    ErrorMessage = Loc.T("Targeted player is logged in");
                 }
                 else
                 {
@@ -483,7 +483,7 @@ internal static unsafe class MultiMode
                 }
                 else
                 {
-                    ErrorMessage = "Can not log in now";
+                    ErrorMessage = Loc.T("Can not log in now");
                 }
             }
         }
@@ -680,7 +680,7 @@ internal static unsafe class MultiMode
             var seconds = C.AutoLoginDelay - i;
             P.TaskManager.Enqueue(() => Svc.NotificationManager.AddNotification(new()
             {
-                Content = $"Autostart in {seconds}!",
+                Content = Loc.F("Autostart in {0}!", seconds),
                 InitialDuration = TimeSpan.FromSeconds(1),
                 HardExpiry = DateTime.Now.AddSeconds(1),
                 Type = NotificationType.Warning,
@@ -710,7 +710,7 @@ internal static unsafe class MultiMode
                     }
                     else
                     {
-                        DuoLog.Error($"Error during auto login: {error}");
+                        DuoLog.Error(Loc.F("Error during auto login: {0}", error));
                     }
                 }
                 return false;

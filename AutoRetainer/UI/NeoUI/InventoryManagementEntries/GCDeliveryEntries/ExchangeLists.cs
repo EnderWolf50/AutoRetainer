@@ -11,7 +11,7 @@ namespace AutoRetainer.UI.NeoUI.InventoryManagementEntries.GCDeliveryEntries;
 public sealed unsafe class ExchangeLists : InventoryManagementBase
 {
     private ImGuiEx.RealtimeDragDrop<GCExchangeItem> DragDrop = new("GCELDD", x => x.ID);
-    public override string Name { get; } = "Grand Company Delivery/Exchange Lists";
+    public override string Name { get; } = Loc.T("Grand Company Delivery/Exchange Lists");
     private GCExchangeCategoryTab? SelectedCategory = null;
     private GCExchangeCategoryTab? SelectedCategory2 = null;
     private GCExchangeRankTab? SelectedRank = null;
@@ -22,7 +22,7 @@ public sealed unsafe class ExchangeLists : InventoryManagementBase
     public override void Draw()
     {
         C.AdditionalGCExchangePlans.Where(x => x.GUID == Guid.Empty).Each(x => x.GUID = Guid.NewGuid());
-        ImGuiEx.TextWrapped($"""
+        ImGuiEx.TextWrapped(Loc.T($"""
             Select the items to be purchased automatically during Grand Company Expert Delivery operations.
             Purchase Logic:
             - The system will attempt to purchase the first available item from the list.
@@ -32,14 +32,14 @@ public sealed unsafe class ExchangeLists : InventoryManagementBase
             - Venture purchases will continue until your Venture count reaches 65,000.
             Once the Venture cap is reached and no other purchases are possible:
             - Any excess Grand Company Seals will be discarded.
-            """);
+            """));
 
         var selectedPlan = C.AdditionalGCExchangePlans.FirstOrDefault(x => x.GUID == SelectedPlanGuid);
         ImGuiEx.InputWithRightButtonsArea(() =>
         {
-            if(ImGui.BeginCombo("##selplan", selectedPlan?.DisplayName ?? "Default Plan"))
+            if(ImGui.BeginCombo("##selplan", selectedPlan?.DisplayName ?? Loc.T("Default Plan")))
             {
-                if(ImGui.Selectable("Default Plan", selectedPlan == null)) SelectedPlanGuid = Guid.Empty;
+                if(ImGui.Selectable(Loc.T("Default Plan"), selectedPlan == null)) SelectedPlanGuid = Guid.Empty;
                 ImGui.Separator();
                 foreach(var x in C.AdditionalGCExchangePlans)
                 {
@@ -57,7 +57,7 @@ public sealed unsafe class ExchangeLists : InventoryManagementBase
                 C.AdditionalGCExchangePlans.Add(newPlan);
                 SelectedPlanGuid = newPlan.GUID;
             }
-            ImGuiEx.Tooltip("Add new plan");
+            ImGuiEx.Tooltip(Loc.T("Add new plan"));
             ImGui.SameLine(0, 1);
             if(ImGuiEx.IconButton(FontAwesomeIcon.Copy))
             {
@@ -65,7 +65,7 @@ public sealed unsafe class ExchangeLists : InventoryManagementBase
                 clone.GUID = Guid.Empty;
                 Copy(EzConfig.DefaultSerializationFactory.Serialize(clone));
             }
-            ImGuiEx.Tooltip("Copy");
+            ImGuiEx.Tooltip(Loc.T("Copy"));
             ImGui.SameLine(0, 1);
             if(ImGuiEx.IconButton(FontAwesomeIcon.Paste))
             {
@@ -82,7 +82,7 @@ public sealed unsafe class ExchangeLists : InventoryManagementBase
                     Notify.Error(e.Message);
                 }
             }
-            ImGuiEx.Tooltip("Paste");
+            ImGuiEx.Tooltip(Loc.T("Paste"));
             if(selectedPlan != null)
             {
                 ImGui.SameLine(0, 1);
@@ -93,13 +93,13 @@ public sealed unsafe class ExchangeLists : InventoryManagementBase
                     C.DefaultGCExchangePlan.GUID.Regenerate();
                     new TickScheduler(() => C.AdditionalGCExchangePlans.Remove(selectedPlan));
                 }
-                ImGuiEx.Tooltip("Make this plan default. Current default plan will be overwritten. Hold CTRL and click.");
+                ImGuiEx.Tooltip(Loc.T("Make this plan default. Current default plan will be overwritten. Hold CTRL and click."));
                 ImGui.SameLine(0, 1);
                 if(ImGuiEx.IconButton(FontAwesomeIcon.Trash, enabled: ImGuiEx.Ctrl && selectedPlan != null))
                 {
                     new TickScheduler(() => C.AdditionalGCExchangePlans.Remove(selectedPlan));
                 }
-                ImGuiEx.Tooltip("Delete this plan. Hold CTRL and click.");
+                ImGuiEx.Tooltip(Loc.T("Delete this plan. Hold CTRL and click."));
             }
         });
 
@@ -115,9 +115,9 @@ public sealed unsafe class ExchangeLists : InventoryManagementBase
                 {
                     ImGuiEx.Text(ImGuiColors.ParsedGreen, UiBuilder.IconFont, FontAwesomeIcon.Check.ToIconString());
                     ImGui.SameLine();
-                    ImGuiEx.Text(ImGuiColors.ParsedGreen, $"Used by current character");
+                    ImGuiEx.Text(ImGuiColors.ParsedGreen, Loc.T("Used by current character"));
                     ImGui.SameLine();
-                    if(ImGui.SmallButton("Unassign"))
+                    if(ImGui.SmallButton(Loc.T("Unassign")))
                     {
                         Data.ExchangePlan = Guid.Empty;
                     }
@@ -126,9 +126,9 @@ public sealed unsafe class ExchangeLists : InventoryManagementBase
                 {
                     ImGuiEx.Text(ImGuiColors.DalamudOrange, UiBuilder.IconFont, FontAwesomeIcon.ExclamationTriangle.ToIconString());
                     ImGui.SameLine();
-                    ImGuiEx.Text(ImGuiColors.DalamudOrange, $"Not used by current character");
+                    ImGuiEx.Text(ImGuiColors.DalamudOrange, Loc.T("Not used by current character"));
                     ImGui.SameLine();
-                    if(ImGui.SmallButton("Assign"))
+                    if(ImGui.SmallButton(Loc.T("Assign")))
                     {
                         Data.ExchangePlan = selectedPlan.GUID;
                     }
@@ -139,12 +139,12 @@ public sealed unsafe class ExchangeLists : InventoryManagementBase
             var charas = C.OfflineData.Where(x => x.ExchangePlan == selectedPlan.GUID).ToArray();
             if(charas.Length > 0)
             {
-                ImGuiEx.Text($"Used by {charas.Length} characters in total");
+                ImGuiEx.Text(Loc.F("Used by {0} characters in total", charas.Length));
                 ImGuiEx.Tooltip($"{charas.Select(x => x.NameWithWorldCensored)}");
             }
             else
             {
-                ImGuiEx.Text($"Not used by any characters");
+                ImGuiEx.Text(Loc.T("Not used by any characters"));
             }
 
                 var planIndex = C.AdditionalGCExchangePlans.IndexOf(x => x.GUID == SelectedPlanGuid);
@@ -173,36 +173,36 @@ public sealed unsafe class ExchangeLists : InventoryManagementBase
             if(ReferenceEquals(plan, C.DefaultGCExchangePlan))
             {
                 ImGui.BeginDisabled();
-                var s = "Default exchange plan can not be renamed";
+                var s = Loc.T("Default exchange plan can not be renamed");
                 ImGui.InputText("##name", ref s, 1);
                 ImGui.EndDisabled();
             }
             else
             {
-                ImGui.InputTextWithHint($"##name", "Name", ref plan.Name, 100);
-                ImGuiEx.Tooltip("Exchange plan name");
+                ImGui.InputTextWithHint($"##name", Loc.T("Name"), ref plan.Name, 100);
+                ImGuiEx.Tooltip(Loc.T("Exchange plan name"));
             }
         }, () =>
         {
             ImGui.SetNextItemWidth(100f);
-            ImGui.InputInt("Seals to keep", ref plan.RemainingSeals.ValidateRange(0, 70000), 0, 0);
-            ImGuiEx.HelpMarker($"This amount of seals will be kept after purchase list is executed. However, this value will be capped to be no more than 20000 seals less than maximum possible, according to character's rank. ");
+            ImGui.InputInt(Loc.T("Seals to keep"), ref plan.RemainingSeals.ValidateRange(0, 70000), 0, 0);
+            ImGuiEx.HelpMarker(Loc.T("This amount of seals will be kept after purchase list is executed. However, this value will be capped to be no more than 20000 seals less than maximum possible, according to character's rank. "));
             ImGui.SameLine();
-            ImGui.Checkbox("Finish by purchasing items", ref plan.FinalizeByPurchasing);
-            ImGuiEx.HelpMarker("If selected, after final exchange items will be purchased, otherwise - purchase will not be made until seals are capped again.");
+            ImGui.Checkbox(Loc.T("Finish by purchasing items"), ref plan.FinalizeByPurchasing);
+            ImGuiEx.HelpMarker(Loc.T("If selected, after final exchange items will be purchased, otherwise - purchase will not be made until seals are capped again."));
         });
 
         ImGuiEx.SetNextItemFullWidth();
-        if(ImGui.BeginCombo("##Add Items", "Add Items", ImGuiComboFlags.HeightLarge))
+        if(ImGui.BeginCombo("##Add Items", Loc.T("Add Items"), ImGuiComboFlags.HeightLarge))
         {
             ImGuiEx.InputWithRightButtonsArea(() =>
             {
-                ImGui.InputTextWithHint("##filter2", "Search...", ref getFilter2(), 100);
+                ImGui.InputTextWithHint("##filter2", Loc.T("Search..."), ref getFilter2(), 100);
             }, () =>
             {
                 ImGui.SetNextItemWidth(100f);
-                ImGuiEx.EnumCombo("##cat2", ref SelectedCategory2, nullName: "All Categories");
-                ImGuiEx.Tooltip("Category");
+                ImGuiEx.EnumCombo("##cat2", ref SelectedCategory2, nullName: Loc.T("All Categories"));
+                ImGuiEx.Tooltip(Loc.T("Category"));
             });
             foreach(var x in Utils.SharedGCExchangeListings)
             {
@@ -227,7 +227,7 @@ public sealed unsafe class ExchangeLists : InventoryManagementBase
         }
         if(ImGui.BeginPopup("Ex"))
         {
-            if(ImGui.Selectable("Fill weapons and armor purchases optimally for extra FC points"))
+            if(ImGui.Selectable(Loc.T("Fill weapons and armor purchases optimally for extra FC points")))
             {
                 List<GCExchangeItem> items = [];
                 var qualifyingItems = Utils.SharedGCExchangeListings.Where(x => (x.Value.Category == GCExchangeCategoryTab.Weapons || x.Value.Category == GCExchangeCategoryTab.Armor) && x.Value.Data.GetRarity() == ItemRarity.Green).ToDictionary();
@@ -243,8 +243,8 @@ public sealed unsafe class ExchangeLists : InventoryManagementBase
                     x.Quantity = Utils.SharedGCExchangeListings[x.ItemID].Data.IsUnique ? 1 : 999;
                 }
             }
-            ImGuiEx.Tooltip("Select this option to fill in your plan with all purchaseable weapons and gear items. By doing so, weapons and items will be purchased and handed right back to the Grand Company, maximizing amount of generated Free Company points. All these items will be placed at the end of the list and only purchased if nothing else is available.");
-            if(ImGui.Selectable("Add all missing items"))
+            ImGuiEx.Tooltip(Loc.T("Select this option to fill in your plan with all purchaseable weapons and gear items. By doing so, weapons and items will be purchased and handed right back to the Grand Company, maximizing amount of generated Free Company points. All these items will be placed at the end of the list and only purchased if nothing else is available."));
+            if(ImGui.Selectable(Loc.T("Add all missing items")))
             {
                 foreach(var x in Utils.SharedGCExchangeListings)
                 {
@@ -254,42 +254,42 @@ public sealed unsafe class ExchangeLists : InventoryManagementBase
                     }
                 }
             }
-            if(ImGui.Selectable("Reset quantities to 0"))
+            if(ImGui.Selectable(Loc.T("Reset quantities to 0")))
             {
                 plan.Items.Each(x => x.Quantity = 0);
                 plan.Items.Each(x => x.QuantitySingleTime = 0);
             }
-            if(ImGui.Selectable("Remove 0-quantity items"))
+            if(ImGui.Selectable(Loc.T("Remove 0-quantity items")))
             {
                 plan.Items.RemoveAll(x => x.Quantity == 0 && x.QuantitySingleTime == 0);
             }
-            if(ImGuiEx.Selectable("Clear the list (Hold CTRL and click)", enabled: ImGuiEx.Ctrl))
+            if(ImGuiEx.Selectable(Loc.T("Clear the list (Hold CTRL and click)"), enabled: ImGuiEx.Ctrl))
             {
                 plan.Items.Clear();
             }
             ImGui.EndPopup();
         }
-        if(ImGuiEx.IconButtonWithText(FontAwesomeIcon.AngleDoubleDown, "Actions"))
+        if(ImGuiEx.IconButtonWithText(FontAwesomeIcon.AngleDoubleDown, Loc.T("Actions")))
         {
             ImGui.OpenPopup("Ex");
         }
         ImGui.SameLine();
         ImGuiEx.InputWithRightButtonsArea("Fltr2", () =>
         {
-            ImGui.InputTextWithHint("##filter", "Search...", ref getFilter(), 100);
+            ImGui.InputTextWithHint("##filter", Loc.T("Search..."), ref getFilter(), 100);
         }, () =>
         {
-            ImGui.Checkbox("Only Selected", ref onlySelected());
+            ImGui.Checkbox(Loc.T("Only Selected"), ref onlySelected());
             ImGui.SameLine();
             ImGui.SetNextItemWidth(100f);
-            ImGuiEx.EnumCombo("##cat", ref SelectedCategory, nullName: "All Categories");
-            ImGuiEx.Tooltip("Category");
+            ImGuiEx.EnumCombo("##cat", ref SelectedCategory, nullName: Loc.T("All Categories"));
+            ImGuiEx.Tooltip(Loc.T("Category"));
         });
 
 
 
         DragDrop.Begin();
-        if(ImGuiEx.BeginDefaultTable("GCDeliveryList", ["##dragDrop", "~Item", "GC", "Lv", "Price", "Category", "Keep", "One-Time", "##controls"]))
+        if(ImGuiEx.BeginDefaultTable("GCDeliveryList", ["##dragDrop", Loc.T("~Item"), Loc.T("GC"), Loc.T("Lv"), Loc.T("Price"), Loc.T("Category"), Loc.T("Keep"), Loc.T("One-Time"), "##controls"]))
         {
             for(var i = 0; i < plan.Items.Count; i++)
             {
@@ -316,7 +316,7 @@ public sealed unsafe class ExchangeLists : InventoryManagementBase
                     });
                 }
                 ImGui.SameLine(0, 1);
-                ImGuiEx.Tooltip("Move to the top");
+                ImGuiEx.Tooltip(Loc.T("Move to the top"));
                 DragDrop.DrawButtonDummy(currentItem, plan.Items, i);
                 ImGui.TableNextColumn();
                 if(ThreadLoadImageHandler.TryGetIconTextureWrap(meta.Data.Icon, false, out var t))
@@ -334,7 +334,7 @@ public sealed unsafe class ExchangeLists : InventoryManagementBase
                         if(trans) ImGui.PushStyleVar(ImGuiStyleVar.Alpha, 0.2f);
                         ImGui.Image(ctex.Handle, new(ImGui.GetFrameHeight()));
                         if(trans) ImGui.PopStyleVar();
-                        ImGuiEx.Tooltip($"{c}" + (trans ? " (unavailable)" : ""));
+                        ImGuiEx.Tooltip($"{c}" + (trans ? Loc.T(" (unavailable)") : ""));
                         ImGui.SameLine(0, 1);
                     }
                 }
@@ -356,30 +356,30 @@ public sealed unsafe class ExchangeLists : InventoryManagementBase
                 ImGui.TableNextColumn();
                 if(currentItem.Data.Value.IsUnique)
                 {
-                    ImGuiEx.Checkbox("Unique", ref currentItem.Quantity);
+                    ImGuiEx.Checkbox(Loc.T("Unique"), ref currentItem.Quantity);
                 }
                 else
                 {
                     ImGui.SetNextItemWidth(100f.Scale());
                     ImGui.InputInt("##qty", ref currentItem.Quantity.ValidateRange(0, int.MaxValue), 0, 0);
                 }
-                ImGuiEx.Tooltip("Select amount of items to keep in your inventory");
+                ImGuiEx.Tooltip(Loc.T("Select amount of items to keep in your inventory"));
                 ImGui.TableNextColumn();
                 ImGui.SetNextItemWidth(100f.Scale());
                 ImGui.InputInt("##qtyonetime", ref currentItem.QuantitySingleTime.ValidateRange(0, currentItem.Data.Value.IsUnique ? 1 : int.MaxValue), 0, 0);
-                ImGuiEx.Tooltip("Select amount of items to purchase once. Whenever purchase is made on any character using this plan, an amount will be subtracted from this value. Once it reaches 0, it will back to \"Keep\" amount.");
+                ImGuiEx.Tooltip(Loc.T("Select amount of items to purchase once. Whenever purchase is made on any character using this plan, an amount will be subtracted from this value. Once it reaches 0, it will back to \"Keep\" amount."));
                 ImGui.TableNextColumn();
                 if(ImGuiEx.IconButton(FontAwesomeIcon.Clone))
                 {
                     plan.Items.Insert(i + 1, currentItem.JSONClone());
                 }
-                ImGuiEx.Tooltip("Duplicate this listing.");
+                ImGuiEx.Tooltip(Loc.T("Duplicate this listing."));
                 ImGui.SameLine(0, 1);
                 if(ImGuiEx.IconButton(FontAwesomeIcon.Trash))
                 {
                     new TickScheduler(() => plan.Items.Remove(currentItem));
                 }
-                ImGuiEx.Tooltip($"Deletes item from the list if there are multiple copies of it or sets it's amount to 0 if there is only one copy");
+                ImGuiEx.Tooltip(Loc.T("Deletes item from the list if there are multiple copies of it or sets it's amount to 0 if there is only one copy"));
                 ImGui.PopID();
             }
             ImGui.EndTable();

@@ -87,7 +87,7 @@ internal static unsafe class VoyageUtils
                     //PluginLog.Information($"{conf} vs {x.Configurations.Print()}={conf.EqualsIgnoreCaseAny(x.Configurations)}");
                     if(!conf.EqualsIgnoreCaseAny(x.Configurations))
                     {
-                        justification = $"Build is not {x.Configurations.Print()}";
+                        justification = Loc.F("Build is not {0}", x.Configurations.Print());
                         return true;
                     }
                 }
@@ -97,7 +97,7 @@ internal static unsafe class VoyageUtils
                     {
                         if(conf.EqualsIgnoreCase(inv))
                         {
-                            justification = $"Build is {conf}";
+                            justification = Loc.F("Build is {0}", conf);
                             return true;
                         }
                     }
@@ -165,7 +165,7 @@ internal static unsafe class VoyageUtils
             {
                 if(!P.SubmarineUnlockPlanUI.IsMapExplored(x.Key, true) && P.SubmarineUnlockPlanUI.IsMapUnlocked(x.Key, true))
                 {
-                    ret.Add((x.Key, $"submarine slot from {VoyageUtils.GetSubmarineExplorationName(x.Key)}"));
+                    ret.Add((x.Key, Loc.F("submarine slot from {0}", VoyageUtils.GetSubmarineExplorationName(x.Key))));
                 }
             }
             foreach(var unlock in Unlocks.PointToUnlockPoint.Where(x => x.Value.Sub))
@@ -176,7 +176,7 @@ internal static unsafe class VoyageUtils
                 {
                     if(!ret.Any(z => z.point == x.Item2.Point) && !P.SubmarineUnlockPlanUI.IsMapUnlocked(x.Item1, true))
                     {
-                        ret.Add((x.Item2.Point, $"{GetSubmarineExplorationName(x.Item1)} on the path to {GetSubmarineExplorationName(unlock.Key)} not unlocked"));
+                        ret.Add((x.Item2.Point, Loc.F("{0} on the path to {1} not unlocked", GetSubmarineExplorationName(x.Item1), GetSubmarineExplorationName(unlock.Key))));
                     }
                 }
             }
@@ -187,7 +187,7 @@ internal static unsafe class VoyageUtils
             if(ret.Count > 0 && Svc.Data.GetExcelSheet<SubmarineExploration>().GetRowOrDefault(ret.First().point)?.Map.RowId != Svc.Data.GetExcelSheet<SubmarineExploration>().GetRowOrDefault(x.Key)?.Map.RowId) break;
             if(!P.SubmarineUnlockPlanUI.IsMapUnlocked(x.Key, true) && P.SubmarineUnlockPlanUI.IsMapUnlocked(x.Value.Point, true) && !ret.Any(z => z.point == x.Value.Point))
             {
-                ret.Add((x.Value.Point, $"{VoyageUtils.GetSubmarineExplorationName(x.Key)} not unlocked"));
+                ret.Add((x.Value.Point, Loc.F("{0} not unlocked", VoyageUtils.GetSubmarineExplorationName(x.Key))));
             }
         }
         return ret;
@@ -211,9 +211,9 @@ internal static unsafe class VoyageUtils
 
     internal static string GetPointPlanName(this SubmarinePointPlan plan)
     {
-        if(plan == null) return "No or unknown plan selected";
+        if(plan == null) return Loc.T("No or unknown plan selected");
         if(plan.Name.Length > 0) return plan.Name;
-        if(plan.Points.Count == 0) return $"Plan {plan.GUID}";
+        if(plan.Points.Count == 0) return Loc.F("Plan {0}", plan.GUID);
         return $"{plan.GetMap()?.Name}: {plan.Points.Select(x => Svc.Data.GetExcelSheet<SubmarineExploration>(ClientLanguage.Japanese).GetRow(x).Location.ToString()).Join("→")}";
     }
 
@@ -539,7 +539,7 @@ internal static unsafe class VoyageUtils
         var dlm = ":";
         if(t.Days > 0)
         {
-            return $"{t.Days} days {t.Hours:D2}{dlm}{t.Minutes:D2}{dlm}{t.Seconds:D2}";
+            return Loc.F("{0} days {1:D2}{2}{3:D2}{4}{5:D2}", t.Days, t.Hours, dlm, t.Minutes, dlm, t.Seconds);
         }
         else
         {

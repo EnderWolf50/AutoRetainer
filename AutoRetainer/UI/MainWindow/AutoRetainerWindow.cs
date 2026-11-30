@@ -21,7 +21,7 @@ internal unsafe class AutoRetainerWindow : Window
             Click = OnLockButtonClick,
             Icon = C.PinWindow ? FontAwesomeIcon.Lock : FontAwesomeIcon.LockOpen,
             IconOffset = new(3, 2),
-            ShowTooltip = () => ImGui.SetTooltip("Lock window position and size"),
+            ShowTooltip = () => ImGui.SetTooltip(Loc.T("Lock window position and size")),
         };
         SizeConstraints = new()
         {
@@ -35,7 +35,7 @@ internal unsafe class AutoRetainerWindow : Window
             Click = (m) => { if(m == ImGuiMouseButton.Left) S.NeoWindow.IsOpen = true; },
             Icon = FontAwesomeIcon.Cog,
             IconOffset = new(2, 2),
-            ShowTooltip = () => ImGui.SetTooltip("Open settings window"),
+            ShowTooltip = () => ImGui.SetTooltip(Loc.T("Open settings window")),
         });
         TitleBarButtons.Add(LockButton);
     }
@@ -77,17 +77,17 @@ internal unsafe class AutoRetainerWindow : Window
             {
                 if(time.Hours > 0)
                 {
-                    return $"Session expires in {time.Hours} hours";
+                    return Loc.F("Session expires in {0} hours", time.Hours);
                 }
                 else
                 {
-                    return $"Session expires in less than an hour";
+                    return Loc.T("Session expires in less than an hour");
                 }
             }
         }
         else
         {
-            return "Session expired";
+            return Loc.T("Session expired");
         }
     }
     public override void Draw()
@@ -98,19 +98,19 @@ internal unsafe class AutoRetainerWindow : Window
             if(!C.AcceptedDisclamer)
             {
                 new NuiBuilder()
-                    .Section("Disclaimer")
-                    .TextWrapped(ImGuiColors.DalamudYellow, "Please note that using AutoRetainer for RMT purposes is strictly prohibited. ")
-                    .TextWrapped(ImGuiColors.DalamudRed, "To avoid unnecessary consequences please follow these rules when using AutoRetainer:")
-                    .TextWrapped("1. Do not acknowledge your use of AutoRetainer in game chat;")
-                    .TextWrapped("2. Do not leave AutoRetainer unattended for prolonged period of time;")
-                    .TextWrapped("3. Ensure that your total playing+AutoRetainer usage time does not exceeds 16 hours per day; ensure that periods of inactivity exist between your retainer/submersible checking routine;")
-                    .TextWrapped("4. Never reply back to players that are trying to do so-called bot checks by trading or chatting with you; instead, blacklist these players immediately;")
-                    .TextWrapped("5. If questioned by game master, always claim that you are doing all actions manually and never admit plugin usage.")
-                    .TextWrapped("Failure to follow these guidelines may put your account at risk.")
-                    .TextWrapped(GradientColor.Get(ImGuiColors.DalamudYellow, ImGuiColors.DalamudRed), "You may not use AutoRetainer for Real Money Trading or other commercial purposes. No support will be provided if you are using it for these purposes.")
+                    .Section(Loc.T("Disclaimer"))
+                    .TextWrapped(ImGuiColors.DalamudYellow, Loc.T("Please note that using AutoRetainer for RMT purposes is strictly prohibited. "))
+                    .TextWrapped(ImGuiColors.DalamudRed, Loc.T("To avoid unnecessary consequences please follow these rules when using AutoRetainer:"))
+                    .TextWrapped(Loc.T("1. Do not acknowledge your use of AutoRetainer in game chat;"))
+                    .TextWrapped(Loc.T("2. Do not leave AutoRetainer unattended for prolonged period of time;"))
+                    .TextWrapped(Loc.T("3. Ensure that your total playing+AutoRetainer usage time does not exceeds 16 hours per day; ensure that periods of inactivity exist between your retainer/submersible checking routine;"))
+                    .TextWrapped(Loc.T("4. Never reply back to players that are trying to do so-called bot checks by trading or chatting with you; instead, blacklist these players immediately;"))
+                    .TextWrapped(Loc.T("5. If questioned by game master, always claim that you are doing all actions manually and never admit plugin usage."))
+                    .TextWrapped(Loc.T("Failure to follow these guidelines may put your account at risk."))
+                    .TextWrapped(GradientColor.Get(ImGuiColors.DalamudYellow, ImGuiColors.DalamudRed), Loc.T("You may not use AutoRetainer for Real Money Trading or other commercial purposes. No support will be provided if you are using it for these purposes."))
                     .Widget(() =>
                     {
-                        if(ImGuiEx.IconButtonWithText(FontAwesomeIcon.Check, "Accept and continue"))
+                        if(ImGuiEx.IconButtonWithText(FontAwesomeIcon.Check, Loc.T("Accept and continue")))
                         {
                             C.AcceptedDisclamer = true;
                             EzConfig.Save();
@@ -126,7 +126,7 @@ internal unsafe class AutoRetainerWindow : Window
             {
                 ImGui.BeginDisabled();
             }
-            if(ImGui.Checkbox($"Enable {P.Name}", ref e))
+            if(ImGui.Checkbox(Loc.F("Enable {0}", P.Name), ref e))
             {
                 P.WasEnabled = false;
                 if(e)
@@ -141,18 +141,18 @@ internal unsafe class AutoRetainerWindow : Window
             if(C.ShowDeployables && (VoyageUtils.Workshops.Contains(Svc.ClientState.TerritoryType) || VoyageScheduler.Enabled))
             {
                 ImGui.SameLine();
-                ImGui.Checkbox($"Deployables", ref VoyageScheduler.Enabled);
+                ImGui.Checkbox(Loc.T("Deployables"), ref VoyageScheduler.Enabled);
             }
             if(disabled)
             {
                 ImGui.EndDisabled();
-                ImGuiComponents.HelpMarker($"MultiMode controls this option. Hold CTRL to override.");
+                ImGuiComponents.HelpMarker(Loc.T("MultiMode controls this option. Hold CTRL to override."));
             }
 
             if(P.WasEnabled)
             {
                 ImGui.SameLine();
-                ImGuiEx.Text(GradientColor.Get(ImGuiColors.DalamudGrey, ImGuiColors.DalamudGrey3, 500), $"Paused");
+                ImGuiEx.Text(GradientColor.Get(ImGuiColors.DalamudGrey, ImGuiColors.DalamudGrey3, 500), Loc.T("Paused"));
             }
 
             ImGui.SameLine();
@@ -178,7 +178,7 @@ internal unsafe class AutoRetainerWindow : Window
             if(C.CharEqualize && MultiMode.Enabled)
             {
                 ImGui.SameLine();
-                if(ImGui.Button("Reset counters"))
+                if(ImGui.Button(Loc.T("Reset counters")))
                 {
                     MultiMode.CharaCnt.Clear();
                 }
@@ -188,9 +188,9 @@ internal unsafe class AutoRetainerWindow : Window
 
             if(IPC.Suppressed)
             {
-                ImGuiEx.Text(ImGuiColors.DalamudRed, $"Plugin operation is suppressed by other plugin.");
+                ImGuiEx.Text(ImGuiColors.DalamudRed, Loc.T("Plugin operation is suppressed by other plugin."));
                 ImGui.SameLine();
-                if(ImGui.SmallButton("Cancel"))
+                if(ImGui.SmallButton(Loc.T("Cancel")))
                 {
                     IPC.Suppressed = false;
                 }
@@ -199,7 +199,7 @@ internal unsafe class AutoRetainerWindow : Window
             if(P.TaskManager.IsBusy)
             {
                 ImGui.SameLine();
-                if(ImGui.Button($"Abort {P.TaskManager.NumQueuedTasks} tasks"))
+                if(ImGui.Button(Loc.F("Abort {0} tasks", P.TaskManager.NumQueuedTasks)))
                 {
                     P.TaskManager.Abort();
                 }
@@ -207,11 +207,11 @@ internal unsafe class AutoRetainerWindow : Window
 
             PatreonBanner.DrawRight();
             ImGuiEx.EzTabBar("tabbar", PatreonBanner.Text,
-                            ("Retainers", MultiModeUI.Draw, null, true),
-                            ("Deployables", WorkshopUI.Draw, null, true),
-                            ("Troubleshooting", TroubleshootingUI.Draw, null, true),
-                            ("Statistics", DrawStats, null, true),
-                            ("About", CustomAboutTab.Draw, null, true)
+                            (Loc.T("Retainers"), MultiModeUI.Draw, null, true),
+                            (Loc.T("Deployables"), WorkshopUI.Draw, null, true),
+                            (Loc.T("Troubleshooting"), TroubleshootingUI.Draw, null, true),
+                            (Loc.T("Statistics"), DrawStats, null, true),
+                            (Loc.T("About"), CustomAboutTab.Draw, null, true)
                             );
             if(!C.PinWindow)
             {
@@ -227,7 +227,7 @@ internal unsafe class AutoRetainerWindow : Window
 
     private void DrawStats()
     {
-        NuiTools.ButtonTabs([[C.RecordStats ? new("Ventures", S.VentureStats.DrawVentures) : null, new("Gil", S.GilDisplay.Draw), new("FC Data", S.FCData.Draw)]]);
+        NuiTools.ButtonTabs([[C.RecordStats ? new(Loc.T("Ventures"), S.VentureStats.DrawVentures) : null, new("Gil", S.GilDisplay.Draw), new(Loc.T("FC Data"), S.FCData.Draw)]]);
     }
 
     public override void OnClose()

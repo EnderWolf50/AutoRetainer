@@ -353,7 +353,7 @@ public static class Build
             7 => $"{ToIdentifier((ushort)(partId - 20))}+",
             8 => $"{ToIdentifier((ushort)(partId - 20))}+",
             9 => $"{ToIdentifier((ushort)(partId - 20))}+",
-            _ => "Unknown"
+            _ => Loc.T("Unknown")
         };
     }
 

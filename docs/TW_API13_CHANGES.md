@@ -20,8 +20,9 @@ Each Taiwan entry was checked against the Taiwan client's sheets, read with the 
 - `AutoRetainer/Lang.cs`: `UnableToVisitWorld` gains `由於正前往`, the start of LogMessage row 5800 `由於正前往DC遊玩，無法操作。`. Without it multi mode is not stopped when a character cannot log in while visiting another data center. Found in the base; the same prefix is in upstream branch `tw`.
 - `AutoRetainer/AutoRetainer.cs`: the venture-assignment toast prefixes gain `向僱員下達了` (LogMessage row 4330). Without it `VentureBeginsAt` is never recorded. Found in the base; the same prefix is in upstream branch `tw`.
 - `AutoRetainer/Scheduler/Tasks/TaskRecursivelyBuyFuel.cs`: the purchase-confirmation keywords gain `桶裝青磷水`, the Taiwan name of item 10155. Without it the recursive ceruleum purchase never answers its Yes/No dialog. Found in the base; upstream branch `tw` reads the same name from the Item sheet.
+- Traditional Chinese (Taiwan) interface: `AutoRetainer/Loc.cs` (copied from `scripts/zh_tw/template/Loc.cs`) shows the catalog `AutoRetainer/Localization/zh-TW.json` (embedded in `AutoRetainer/AutoRetainer.csproj`) only while Dalamud's `UiLanguage` is `tw`, and the English text otherwise; `AutoRetainer/AutoRetainer.cs` calls `Loc.Init` in the constructor and `Loc.Dispose` on dispose. The P0 and P1 literals of 85 source files go through `Loc.T`/`Loc.F` (main window, settings tree, overlays, planners, chat and toast messages, `/autoretainer` help); debug and developer UI (P2) stays English. The manifest `Punchline` and `Description` in `AutoRetainer/AutoRetainer.json` are written in Chinese in place. The record of every string, its state and its game-term source is `docs/zh-TW-inventory.tsv`. Settings tree labels and window titles are built once when their window is created, so they follow a language switch after the plugin reloads. Strings drawn inside the submodules (`ECommons`, `NightmareUI`, `NightmareUI.OtterGuiWrapper`, `OtterGui`, `PunishLib`) stay English.
 
-Every other entry stays as upstream has it, so other clients match as before. The interface is not translated.
+Every other entry stays as upstream has it, so other clients match as before.
 
 ## Build and package
 
@@ -50,6 +51,7 @@ Confirmed in game: none.
 Pending in the Taiwan client:
 
 - Load and reload AutoRetainer.
+- Interface language: with Dalamud's language set to Traditional Chinese (`tw`), the main window, the settings tree, the overlays and the chat messages show Chinese; after switching Dalamud to English and reloading the plugin, they show the original English.
 - Retainer ventures: assigning a quick venture and a planned venture at the summoning bell, and the recorded venture start time.
 - Deployables: entering the company workshop from the house, vessel repair confirmation, redeploying, and the recursive ceruleum purchase.
 - Multi mode: relogging between characters, and stopping on the data center travel error.

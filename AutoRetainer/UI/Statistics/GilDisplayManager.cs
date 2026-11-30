@@ -11,13 +11,13 @@ public sealed class GilDisplayManager
     public void Draw()
     {
         ImGuiEx.SetNextItemWidthScaled(200f);
-        ImGui.InputInt("Ignore characters/retainers with gil less than", ref C.MinGilDisplay.ValidateRange(0, int.MaxValue));
-        ImGuiComponents.HelpMarker($"Ignored retainer gil still contributes to character/DC total. Character is ignored if their gil AND all retainers' gil is less than this value. Ignored characters do not contribute to DC total.");
+        ImGui.InputInt(Loc.T("Ignore characters/retainers with gil less than"), ref C.MinGilDisplay.ValidateRange(0, int.MaxValue));
+        ImGuiComponents.HelpMarker(Loc.T("Ignored retainer gil still contributes to character/DC total. Character is ignored if their gil AND all retainers' gil is less than this value. Ignored characters do not contribute to DC total."));
         ref var filter = ref Ref<string>.Get();
-        ImGui.Checkbox("Only display character total", ref C.GilOnlyChars);
+        ImGui.Checkbox(Loc.T("Only display character total"), ref C.GilOnlyChars);
         ImGui.SameLine();
         ImGuiEx.SetNextItemFullWidth();
-        ImGui.InputTextWithHint("##fltr", "Filter...", ref filter, 50);
+        ImGui.InputTextWithHint("##fltr", Loc.T("Filter..."), ref filter, 50);
         Dictionary<ExcelWorldHelper.Region, List<OfflineCharacterData>> data = [];
         foreach(var x in C.OfflineData)
         {
@@ -64,11 +64,11 @@ public sealed class GilDisplayManager
                         }
                         if(fcdata != null && fcdata.Gil > 0)
                         {
-                            ImGuiEx.Text(ImGuiColors.DalamudYellow, $"        Free Company {fcdata.Name}: {fcdata.Gil:N0}");
+                            ImGuiEx.Text(ImGuiColors.DalamudYellow, Loc.F("        Free Company {0}: {1:N0}", fcdata.Name, fcdata.Gil));
                         }
                     }
-                    ImGuiEx.Text(ImGuiColors.DalamudViolet, $"    {Censor.Character(c.Name, c.World)}{(fcdata != null && fcdata.Gil > 0 ? "+FC" : "")} total: {charTotal:N0}");
-                    if(ImGuiEx.HoveredAndClicked("Click to relog"))
+                    ImGuiEx.Text(ImGuiColors.DalamudViolet, Loc.F("    {0}{1} total: {2:N0}", Censor.Character(c.Name, c.World), (fcdata != null && fcdata.Gil > 0 ? Loc.T("+FC") : ""), charTotal));
+                    if(ImGuiEx.HoveredAndClicked(Loc.T("Click to relog")))
                     {
                         if(!MultiMode.Relog(c, out var error, Internal.RelogReason.Command))
                         {
@@ -79,11 +79,11 @@ public sealed class GilDisplayManager
                     ImGui.Separator();
                 }
             }
-            ImGuiEx.Text(ImGuiColors.DalamudOrange, $"Data center total ({x.Key}): {dcTotal:N0}");
+            ImGuiEx.Text(ImGuiColors.DalamudOrange, Loc.F("Data center total ({0}): {1:N0}", x.Key, dcTotal));
             globalTotal += dcTotal;
             ImGui.Separator();
             ImGui.Separator();
         }
-        ImGuiEx.Text(ImGuiColors.DalamudOrange, $"Overall total: {globalTotal:N0}");
+        ImGuiEx.Text(ImGuiColors.DalamudOrange, Loc.F("Overall total: {0:N0}", globalTotal));
     }
 }
