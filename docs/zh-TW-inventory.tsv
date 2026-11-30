@@ -4319,21 +4319,21 @@ ed16b74174	AutoRetainer/UI/MainWindow/MultiModeTab/MultiModeUI.cs	180	translate	
 dbbf53a3f6	AutoRetainer/UI/MainWindow/MultiModeTab/MultiModeUI.cs	185	translate	P2	Chatacter {0}\n  GetNeededVentureAmount: {1}			
 5b5c26ab16	AutoRetainer/UI/MainWindow/MultiModeTab/RetainerConfig.cs	9	translate	P1	{0} - {1} Configuration  		{0} - {1} 設定  	
 489a2cd230	AutoRetainer/UI/MainWindow/MultiModeTab/RetainerConfig.cs	10	translate	P1	Additional Post-venture Tasks:		探險後的額外工作：	
-7770041965	AutoRetainer/UI/MainWindow/MultiModeTab/RetainerConfig.cs	13	translate	P1	Entrust Items:	Items=道具訊息#Addon:1926:0;Items=其他#Addon:1966:0;Items=物品#Addon:3650:0;Items=特殊道具#Addon:10409:0	保管物品：	glossary: entrust=保管
+7770041965	AutoRetainer/UI/MainWindow/MultiModeTab/RetainerConfig.cs	13	translate	P1	Entrust Items:	Items=道具訊息#Addon:1926:0;Items=其他#Addon:1966:0;Items=物品#Addon:3650:0;Items=特殊道具#Addon:10409:0;entrust=保管#glossary	保管物品：	glossary: entrust=保管
 6315a8480b	AutoRetainer/UI/MainWindow/MultiModeTab/RetainerConfig.cs	14	translate	P1	Globally disabled in settings		已在設定中全域停用	
 9023c2dab6	AutoRetainer/UI/MainWindow/MultiModeTab/RetainerConfig.cs	17	internal-id	-				
 d72c875495	AutoRetainer/UI/MainWindow/MultiModeTab/RetainerConfig.cs	17	translate	P1	Disabled		停用	
 2d78d6b444	AutoRetainer/UI/MainWindow/MultiModeTab/RetainerConfig.cs	19	translate	P1	Disabled		停用	
-26cfc8bed6	AutoRetainer/UI/MainWindow/MultiModeTab/RetainerConfig.cs	32	translate	P1	Copy entrust plan to...		將保管計畫複製到……	glossary: entrust=保管
+26cfc8bed6	AutoRetainer/UI/MainWindow/MultiModeTab/RetainerConfig.cs	32	translate	P1	Copy entrust plan to...	entrust=保管#glossary	將保管計畫複製到……	glossary: entrust=保管
 fa25c478d0	AutoRetainer/UI/MainWindow/MultiModeTab/RetainerConfig.cs	34	internal-id	-	CopyEntrustPlanTo			
 96ff940ceb	AutoRetainer/UI/MainWindow/MultiModeTab/RetainerConfig.cs	36	internal-id	-	CopyEntrustPlanTo			
 fce702d639	AutoRetainer/UI/MainWindow/MultiModeTab/RetainerConfig.cs	38	translate	P1	To all other retainers of this character		此角色的所有其他僱員	
 d912ab7813	AutoRetainer/UI/MainWindow/MultiModeTab/RetainerConfig.cs	46	translate	P0	Changed {0} retainers		已變更 {0} 名僱員	
-84ce187ca4	AutoRetainer/UI/MainWindow/MultiModeTab/RetainerConfig.cs	48	translate	P1	To all other retainers without entrust plan of this character		此角色所有沒有保管計畫的其他僱員	glossary: entrust=保管
+84ce187ca4	AutoRetainer/UI/MainWindow/MultiModeTab/RetainerConfig.cs	48	translate	P1	To all other retainers without entrust plan of this character	entrust=保管#glossary	此角色所有沒有保管計畫的其他僱員	glossary: entrust=保管
 1b2310e0c4	AutoRetainer/UI/MainWindow/MultiModeTab/RetainerConfig.cs	58	translate	P0	Changed {0} retainers		已變更 {0} 名僱員	
 6c4eea4dae	AutoRetainer/UI/MainWindow/MultiModeTab/RetainerConfig.cs	61	translate	P1	To all other retainers of ALL characters		所有角色的所有其他僱員	
 87b8eed496	AutoRetainer/UI/MainWindow/MultiModeTab/RetainerConfig.cs	72	translate	P0	Changed {0} retainers		已變更 {0} 名僱員	
-0ae60913eb	AutoRetainer/UI/MainWindow/MultiModeTab/RetainerConfig.cs	74	translate	P1	To all other retainers without entrust plan of ALL characters		所有角色所有沒有保管計畫的其他僱員	glossary: entrust=保管
+0ae60913eb	AutoRetainer/UI/MainWindow/MultiModeTab/RetainerConfig.cs	74	translate	P1	To all other retainers without entrust plan of ALL characters	entrust=保管#glossary	所有角色所有沒有保管計畫的其他僱員	glossary: entrust=保管
 570eec3899	AutoRetainer/UI/MainWindow/MultiModeTab/RetainerConfig.cs	89	translate	P0	Changed {0} retainers		已變更 {0} 名僱員	
 5567368fbd	AutoRetainer/UI/MainWindow/MultiModeTab/RetainerConfig.cs	93	translate	P1	Withdraw/Deposit Gil	Withdraw=讓搭檔離開#Addon:639:0;Withdraw=取出#Addon:922:0;Withdraw=取消參加#Addon:2506:0;Withdraw=辭退#Addon:2526:0;Withdraw=取消#Addon:2535:0;Withdraw=返回#Addon:9657:0;Withdraw=放棄#Addon:13825:0;Withdraw=撤回申請#Addon:13842:0;Deposit Gil=存放Gil#Addon:2960:0	取出/存放Gil	
 ad5b2321d8	AutoRetainer/UI/MainWindow/MultiModeTab/RetainerConfig.cs	96	translate	P1	Withdraw	Withdraw=讓搭檔離開#Addon:639:0;Withdraw=取出#Addon:922:0;Withdraw=取消參加#Addon:2506:0;Withdraw=辭退#Addon:2526:0;Withdraw=取消#Addon:2535:0;Withdraw=返回#Addon:9657:0;Withdraw=放棄#Addon:13825:0;Withdraw=撤回申請#Addon:13842:0	取出	
@@ -4347,10 +4347,10 @@ b55bb43229	AutoRetainer/UI/MainWindow/MultiModeTab/RetainerConfig.cs	109	transla
 0e25ee0602	AutoRetainer/UI/MainWindow/MultiModeTab/RetainerTable.cs	16	translate	P1	Venture	Venture=探險#Addon:2322:0	探險	
 d121b45f0f	AutoRetainer/UI/MainWindow/MultiModeTab/RetainerTable.cs	17	preserve	-				
 ebb3237e7a	AutoRetainer/UI/MainWindow/MultiModeTab/RetainerTable.cs	29	preserve	-	{0}			
-cebe1694dd	AutoRetainer/UI/MainWindow/MultiModeTab/RetainerTable.cs	49	translate	P1	"Entrust plan ""{0}"" is active."		保管計畫「{0}」已啟用。	glossary: entrust=保管
+cebe1694dd	AutoRetainer/UI/MainWindow/MultiModeTab/RetainerTable.cs	49	translate	P1	"Entrust plan ""{0}"" is active."	entrust=保管#glossary	保管計畫「{0}」已啟用。	glossary: entrust=保管
 c2cc93a6b0	AutoRetainer/UI/MainWindow/MultiModeTab/RetainerTable.cs	49	translate	P1	\nThis is manual processing plan		\n這是手動處理的計畫	
 ab3f3a9f21	AutoRetainer/UI/MainWindow/MultiModeTab/RetainerTable.cs	49	preserve	-				
-6b7459db51	AutoRetainer/UI/MainWindow/MultiModeTab/RetainerTable.cs	49	translate	P1	\nClick to Entrust.		\n點擊以保管。	glossary: entrust=保管
+6b7459db51	AutoRetainer/UI/MainWindow/MultiModeTab/RetainerTable.cs	49	translate	P1	\nClick to Entrust.	entrust=保管#glossary	\n點擊以保管。	glossary: entrust=保管
 c45b82ee73	AutoRetainer/UI/MainWindow/MultiModeTab/RetainerTable.cs	49	preserve	-				
 642fcbf2ee	AutoRetainer/UI/MainWindow/MultiModeTab/RetainerTable.cs	87	preserve	-	{0}{1}			
 e08999fa99	AutoRetainer/UI/MainWindow/MultiModeTab/RetainerTable.cs	102	preserve	-	{0}{1}			
@@ -4403,7 +4403,7 @@ fb37ddba3e	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	92	translate	P1	Your 
 bb04a26aeb	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	104	preserve	-	\n			
 4df9d2e8a4	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	110	translate	P1	Teleporting or entering house/apartment is disabled when character is next to retainer bell. Pay attention to house demolition timer.	retainer bell=傳喚鈴#glossary	角色在傳喚鈴旁時，會停用傳送或進入房屋/公寓。請留意房屋拆除計時。	
 900c172237	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	117	translate	P1	Simple Teleport option is enabled. It's less reliable than registering your houses with Lifestream. If you are experiencing issues with teleportation, consider disabling this option and registering your property with Lifestream.	Teleport=傳送#Addon:186:0	已啟用簡易傳送選項。它不如在 Lifestream 中登記房屋可靠。若傳送時遇到問題，請考慮停用此選項並在 Lifestream 中登記你的房產。	
-ff9f4e5fac	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	122	translate	P1	Entrust manager is globally disabled, while some retainers have their entrust plans assigned. Entrust plans will only be processed manually.		保管管理已全域停用，但部分僱員已指派保管計畫。保管計畫只會手動處理。	glossary: entrust=保管
+ff9f4e5fac	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	122	translate	P1	Entrust manager is globally disabled, while some retainers have their entrust plans assigned. Entrust plans will only be processed manually.	entrust=保管#glossary	保管管理已全域停用，但部分僱員已指派保管計畫。保管計畫只會手動處理。	glossary: entrust=保管
 0df61c81f4	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	127	translate	P1	Extra logging option active. It will spam your log. Only use it when collecting debug information.		額外日誌選項已啟用，會大量寫入日誌。請只在收集除錯資訊時使用。	
 629cf8cae7	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	132	translate	P1	Time Desynchronization Compensation is set too high (>-5). This may cause issues.		時間不同步補償設得過高（>-5）。這可能造成問題。	
 af8bfbaa7e	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	137	translate	P1	Your target frame rate when idling is set too low (<10). This may cause issues.	!Frame Rate=幀數限制#Addon:4032:0	你的閒置時目標幀數設得過低（<10）。這可能造成問題。	rejected Frame Rate: target frame rate, not the frame rate limit option
@@ -4429,9 +4429,9 @@ be897216d6	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	208	translate	P1	"Opt
 3b5767ecff	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	219	translate	P1	"Option ""Wait even when already logged in"" is enabled for retainers. This means that AutoRetainer will wait for all ventures from all retainers on a character to be completed before processing them even when you are logged in."		僱員的「已登入時也等待」選項已啟用。這表示即使你已登入，AutoRetainer 也會等角色所有僱員的所有探險完成後才處理。	
 18940d39b9	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	231	preserve	-	{0} - {1}			
 8e78720b90	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	232	preserve	-	{0} - {1}			
-e490e8ff90	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	237	translate	P1	Some of your retainers have manual entrust plans set. These plans won't be processed automatically after resending retainer for venture, but only manually upon clicking button in overlay. Hover to see the list.	overlay=覆蓋層#glossary	你部分僱員設有手動保管計畫。這些計畫在重新派遣僱員探險後不會自動處理，只會在點擊覆蓋層中的按鈕時手動處理。將游標移到上方查看清單。	glossary: entrust=保管
+e490e8ff90	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	237	translate	P1	Some of your retainers have manual entrust plans set. These plans won't be processed automatically after resending retainer for venture, but only manually upon clicking button in overlay. Hover to see the list.	overlay=覆蓋層#glossary;entrust=保管#glossary	你部分僱員設有手動保管計畫。這些計畫在重新派遣僱員探險後不會自動處理，只會在點擊覆蓋層中的按鈕時手動處理。將游標移到上方查看清單。	glossary: entrust=保管
 cf7d07318e	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	237	preserve	-	\n			
-0fddbd7f6d	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	241	translate	P1	Some of your retainers' entrust plans were deleted before. Retainers with deleted entrust plans will not entrust anything. Hover to see list.		你部分僱員的保管計畫之前已被刪除。保管計畫已刪除的僱員不會保管任何東西。將游標移到上方查看清單。	glossary: entrust=保管
+0fddbd7f6d	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	241	translate	P1	Some of your retainers' entrust plans were deleted before. Retainers with deleted entrust plans will not entrust anything. Hover to see list.	entrust=保管#glossary	你部分僱員的保管計畫之前已被刪除。保管計畫已刪除的僱員不會保管任何東西。將游標移到上方查看清單。	glossary: entrust=保管
 dc0cbfc218	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	241	preserve	-	\n			
 bd775fa4e4	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	247	translate	P1	"You have ""Do not warn about second game instance running from same directory"" option enabled, which will skip AutoRetainer's loading on 2nd instance of the game running with the same Dalamud directory automatically."	!instance=分線#glossary;!2nd=第2名#Addon:4583:0;Dalamud=Dalamud#glossary	你已啟用「不要警告從同一目錄執行的第二個遊戲程式」選項，在第二個使用相同 Dalamud 目錄的遊戲程式上會自動略過載入 AutoRetainer。	rejected instance: game process instance, not a zone instance; rejected 2nd: second process, not a ranking
 1901288f76	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	250	parser	-	SimpleTweaksPlugin			
@@ -4538,7 +4538,7 @@ fcea0c10a1	AutoRetainer/UI/MainWindow/WorkshopUI.cs	476	translate	P1	Voyage comp
 a7746e05c7	AutoRetainer/UI/MainWindow/WorkshopUI.cs	482	internal-id	-	{0} {1} settings			popup id
 c067a8e407	AutoRetainer/UI/MainWindow/WorkshopUI.cs	483	preserve	-	{0} {1}			
 0df27a22e5	AutoRetainer/UI/MainWindow/WorkshopUI.cs	489	translate	P1	{0} - {1} Configuration  		{0} - {1} 設定  	
-067febc8e7	AutoRetainer/UI/MainWindow/WorkshopUI.cs	490	translate	P1	Vessel behavior:		艦艇行為：	glossary: vessel=艦艇
+067febc8e7	AutoRetainer/UI/MainWindow/WorkshopUI.cs	490	translate	P1	Vessel behavior:	vessel=艦艇#glossary	艦艇行為：	glossary: vessel=艦艇
 aff0475b54	AutoRetainer/UI/MainWindow/WorkshopUI.cs	491	internal-id	-				
 6c0096baa0	AutoRetainer/UI/MainWindow/WorkshopUI.cs	494	translate	P1	Unlock mode:		解鎖模式：	
 c5422154f4	AutoRetainer/UI/MainWindow/WorkshopUI.cs	495	internal-id	-				
@@ -4557,10 +4557,10 @@ caf01b2b34	AutoRetainer/UI/MainWindow/WorkshopUI.cs	538	preserve	-	{0}
 531521f62d	AutoRetainer/UI/MainWindow/WorkshopUI.cs	548	translate	P1	Index override		索引覆寫	
 d6a82de570	AutoRetainer/UI/MainWindow/WorkshopUI.cs	548	translate	P1	Disabled		停用	
 88af4a3f0a	AutoRetainer/UI/MainWindow/WorkshopUI.cs	548	preserve	-	{0}			
-078571fa9b	AutoRetainer/UI/MainWindow/WorkshopUI.cs	549	translate	P1	If your vessel order in AutoRetainer is different than in voyage panel menu, you must use this feature to set correct index to incorrectly ordered vessels. Make sure that index is matching order in control panel.	!control panel=電梯控制盤#EObjName:2007580:0;!control panel=控制台#EObjName:2011492:0	若 AutoRetainer 中的艦艇順序與航行面板選單中的不同，你必須使用此功能為順序錯誤的艦艇設定正確索引。請確保索引與控制面板中的順序相符。	rejected control panel: voyage control panel menu, not an elevator; glossary: vessel=艦艇
-551b083c63	AutoRetainer/UI/MainWindow/WorkshopUI.cs	550	translate	P1	I have recently renamed this vessel		我最近重新命名了此艦艇	glossary: vessel=艦艇
+078571fa9b	AutoRetainer/UI/MainWindow/WorkshopUI.cs	549	translate	P1	If your vessel order in AutoRetainer is different than in voyage panel menu, you must use this feature to set correct index to incorrectly ordered vessels. Make sure that index is matching order in control panel.	!control panel=電梯控制盤#EObjName:2007580:0;!control panel=控制台#EObjName:2011492:0;vessel=艦艇#glossary	若 AutoRetainer 中的艦艇順序與航行面板選單中的不同，你必須使用此功能為順序錯誤的艦艇設定正確索引。請確保索引與控制面板中的順序相符。	rejected control panel: voyage control panel menu, not an elevator; glossary: vessel=艦艇
+551b083c63	AutoRetainer/UI/MainWindow/WorkshopUI.cs	550	translate	P1	I have recently renamed this vessel	vessel=艦艇#glossary	我最近重新命名了此艦艇	glossary: vessel=艦艇
 91631b85a7	AutoRetainer/UI/MainWindow/WorkshopUI.cs	552	internal-id	-				
-edd9eea4e2	AutoRetainer/UI/MainWindow/WorkshopUI.cs	552	translate	P1	Select previous vessel name		選擇艦艇的舊名稱	glossary: vessel=艦艇
+edd9eea4e2	AutoRetainer/UI/MainWindow/WorkshopUI.cs	552	translate	P1	Select previous vessel name	vessel=艦艇#glossary	選擇艦艇的舊名稱	glossary: vessel=艦艇
 18d0757375	AutoRetainer/UI/MainWindow/WorkshopUI.cs	564	preserve	-	{0}			
 9dbe0f9ffe	AutoRetainer/UI/MainWindow/WorkshopUI.cs	573	translate	P0	Moved data from {0} to {1}		已將資料從 {0} 移至 {1}	
 bb642533c8	AutoRetainer/UI/MainWindow/WorkshopUI.cs	583	translate	P2	Fake ready			
@@ -4742,13 +4742,13 @@ f791db1f6a	AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugMisc.cs	146	t
 5d58b551c2	AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugMisc.cs	147	translate	P2	Disable callback hook			
 b36d5f5c09	AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugMisc.cs	148	preserve	-	{0:X16}			
 92943a5c0b	AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugMisc.cs	149	translate	P2	Log opcodes			
-fb358056f6	AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugMisc.cs	150	translate	P2	CSFramework.Instance()->FrameCounter: {0}	instance=分線#glossary		
-cdc899e99b	AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugMisc.cs	151	translate	P2	Test entrust dup			
+fb358056f6	AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugMisc.cs	150	translate	P2	CSFramework.Instance()->FrameCounter: {0}			
+cdc899e99b	AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugMisc.cs	151	translate	P2	Test entrust dup	entrust=保管#glossary		
 d56e6b3cb7	AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugMisc.cs	153	preserve	-	RetainerItemTransferList			
 a44b549eb4	AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugMisc.cs	158	translate	P2	Lockon: {0}			
 18191a4f0f	AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugMisc.cs	159	translate	P2	Chill frames lock			
 20dfda2d87	AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugMisc.cs	163	translate	P2	Unlock frames lock			
-ce6f981662	AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugMisc.cs	168	translate	P2	CSFramework.Instance()->WindowInactive: {0}	instance=分線#glossary		
+ce6f981662	AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugMisc.cs	168	translate	P2	CSFramework.Instance()->WindowInactive: {0}			
 988b024abf	AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugMisc.cs	169	translate	P2	IsKeyPressed(C.TempCollectB): {0}			
 e81f7eae17	AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugMisc.cs	170	translate	P2	Bitmask.IsBitSet(User32.GetKeyState((int)C.TempCollectB), 15): {0}			
 bfa8a2b4d6	AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugMisc.cs	171	translate	P2	DontReassign: {0}, key {1}/{2}			
@@ -5024,7 +5024,7 @@ a606886ac0	AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugVoyage.cs	165
 9ad2d61a4e	AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugVoyage.cs	167	preserve	-	{0}			
 acf0c1b50d	AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugVoyage.cs	167	preserve	-	{0}			
 ee4e8ab09b	AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugVoyage.cs	169	translate	P2	Test task manager			
-aa6fdbdc42	AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugVoyage.cs	171	translate	P2	Test redeploy airship			
+aa6fdbdc42	AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/DebugVoyage.cs	171	translate	P2	Test redeploy airship	airship=飛空艇#glossary		
 e9556e9715	AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/RetainersOld.cs	13	translate	P2	Data Not Ready			
 ba1ddafdc9	AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/RetainersOld.cs	19	translate	P2	Inventory slots: 	Inventory=物品#Addon:520:0;Inventory=打開物品欄#Addon:1386:0;Inventory=所持數量#Addon:3472:0;Inventory=背包#Addon:12209:0;Inventory=持有數量#Addon:12564:0;Inventory=道具#Addon:12584:0		
 8259db6db2	AutoRetainer/UI/NeoUI/AdvancedEntries/DebugSection/RetainersOld.cs	22	preserve	-	{0}			
@@ -5100,7 +5100,7 @@ afe66ee048	AutoRetainer/UI/NeoUI/DeployablesTab.cs	33	translate	P1	Finalize all 
 03198a73fb	AutoRetainer/UI/NeoUI/DeployablesTab.cs	36	translate	P1	Plans	!Plans=設計圖#Addon:6660:0	計畫	rejected Plans: plugin plans, not blueprints
 e32770c5b2	AutoRetainer/UI/NeoUI/DeployablesTab.cs	46	translate	P1	Alert Settings		警示設定	
 5a00aab984	AutoRetainer/UI/NeoUI/DeployablesTab.cs	47	translate	P1	Less than possible vessels enabled		啟用的艦艇少於可用數量	glossary: vessel=艦艇
-e6351e5654	AutoRetainer/UI/NeoUI/DeployablesTab.cs	48	translate	P1	Enabled vessel isn't deployed		已啟用的艦艇未派遣	glossary: vessel=艦艇
+e6351e5654	AutoRetainer/UI/NeoUI/DeployablesTab.cs	48	translate	P1	Enabled vessel isn't deployed	vessel=艦艇#glossary	已啟用的艦艇未派遣	glossary: vessel=艦艇
 99b5c117ad	AutoRetainer/UI/NeoUI/DeployablesTab.cs	49	translate	P1	Unoptimal submersible configuration alerts:		潛水艇配置不理想警示：	
 36dcde3545	AutoRetainer/UI/NeoUI/DeployablesTab.cs	53	translate	P1	Rank {0}-{1}, {2} {3}		階級 {0}-{1}，{2} {3}	
 fcc0f152f8	AutoRetainer/UI/NeoUI/DeployablesTab.cs	53	translate	P1	NOT 		並非 	
@@ -5116,7 +5116,7 @@ c25e48b889	AutoRetainer/UI/NeoUI/DeployablesTab.cs	72	translate	P1	NOT		並非
 4f15f68a21	AutoRetainer/UI/NeoUI/DeployablesTab.cs	77	translate	P1	Add		新增	
 5eec3abaf8	AutoRetainer/UI/NeoUI/DeployablesTab.cs	81	preserve	-	,			
 1358c35495	AutoRetainer/UI/NeoUI/DeployablesTab.cs	88	translate	P1	Mass configuration change		大量變更設定	
-a829aab098	AutoRetainer/UI/NeoUI/DeployablesTab.cs	90	translate	P1	Registration, component and plan automation		登錄、組件與計畫自動化	
+a829aab098	AutoRetainer/UI/NeoUI/DeployablesTab.cs	90	translate	P1	Registration, component and plan automation	automation=自動化#glossary	登錄、組件與計畫自動化	
 3aefb40d64	AutoRetainer/UI/NeoUI/DeployablesTab.cs	92	translate	P1	Export character and submarine list to CSV		將角色與潛水艇清單匯出為 CSV	
 6f8334af72	AutoRetainer/UI/NeoUI/DeployablesTab.cs	95	translate	P1	Export only characters enabled for multi mode (otherwise - all)		僅匯出已啟用 Multi Mode 的角色（否則匯出全部）	
 c7911fd0a7	AutoRetainer/UI/NeoUI/DeployablesTab.cs	96	translate	P1	Export only enabled submarines (otherwise - all)		僅匯出已啟用的潛水艇（否則匯出全部）	
@@ -5252,9 +5252,9 @@ d292bd5c14	AutoRetainer/UI/NeoUI/Experiments/Notifications.cs	11	translate	P1	If
 be26224a8d	AutoRetainer/UI/NeoUI/Experiments/Notifications.cs	13	translate	P1	Flash taskbar	!Flash=閃光#Addon:722:0	閃爍工作列	rejected Flash: taskbar flash
 52f134ed93	AutoRetainer/UI/NeoUI/Experiments/Notifications.cs	14	translate	P1	Do not notify if AutoRetainer is enabled or MultiMode is running		若 AutoRetainer 已啟用或 MultiMode 正在執行，則不通知	
 f08b7b0dad	AutoRetainer/UI/NeoUI/InventoryManagementEntries/!InventoryManagemenrBase.cs	5	translate	P1	Inventory Management/{0}	Inventory=物品#Addon:520:0;Inventory=打開物品欄#Addon:1386:0;Inventory=所持數量#Addon:3472:0;Inventory=背包#Addon:12209:0;Inventory=持有數量#Addon:12564:0;Inventory=道具#Addon:12584:0	物品管理/{0}	
-630dbbbe4f	AutoRetainer/UI/NeoUI/InventoryManagementEntries/EntrustManager.cs	10	translate	P1	Entrust Manager		保管管理	glossary: entrust=保管
+630dbbbe4f	AutoRetainer/UI/NeoUI/InventoryManagementEntries/EntrustManager.cs	10	translate	P1	Entrust Manager	entrust=保管#glossary	保管管理	glossary: entrust=保管
 fa01823de1	AutoRetainer/UI/NeoUI/InventoryManagementEntries/EntrustManager.cs	12	preserve	-				
-b1eea15cf1	AutoRetainer/UI/NeoUI/InventoryManagementEntries/EntrustManager.cs	17	translate	P1	Use advanced entrust manager to entrust specific items to specific retainers. In this window you can configure specific plans; then, you can assign entrust plans to your retainers in retainer configuration window.		使用進階保管管理，將特定物品交給特定僱員保管。你可以在此視窗中設定特定計畫，然後在僱員設定視窗中為僱員指派保管計畫。	glossary: entrust=保管
+b1eea15cf1	AutoRetainer/UI/NeoUI/InventoryManagementEntries/EntrustManager.cs	17	translate	P1	Use advanced entrust manager to entrust specific items to specific retainers. In this window you can configure specific plans; then, you can assign entrust plans to your retainers in retainer configuration window.	entrust=保管#glossary	使用進階保管管理，將特定物品交給特定僱員保管。你可以在此視窗中設定特定計畫，然後在僱員設定視窗中為僱員指派保管計畫。	glossary: entrust=保管
 5dd2931c77	AutoRetainer/UI/NeoUI/InventoryManagementEntries/EntrustManager.cs	18	translate	P1	Enable		啟用	
 980eeaddcc	AutoRetainer/UI/NeoUI/InventoryManagementEntries/EntrustManager.cs	19	translate	P1	Output entrusted items into chat		將保管的物品輸出到聊天	glossary: entrust=保管
 90757c02c3	AutoRetainer/UI/NeoUI/InventoryManagementEntries/EntrustManager.cs	24	internal-id	-				
@@ -5272,9 +5272,9 @@ bebbb0e206	AutoRetainer/UI/NeoUI/InventoryManagementEntries/EntrustManager.cs	84
 4da5ac502e	AutoRetainer/UI/NeoUI/InventoryManagementEntries/EntrustManager.cs	85	translate	P1	Allows entrust duplicates to create new stacks of items that already exist in the selected retainer.	Entrust Duplicates=同類道具合併遞交#Addon:13522:0	允許同類道具合併遞交為選擇的僱員中已有的物品建立新的堆疊。	
 d24d452fa8	AutoRetainer/UI/NeoUI/InventoryManagementEntries/EntrustManager.cs	87	translate	P1	Allow entrusting from Armory Chest	!Chest=儲物櫃#Addon:776:0	允許從兵裝庫保管	rejected Chest: part of Armory Chest (兵裝庫); glossary: entrust=保管
 89ddc79425	AutoRetainer/UI/NeoUI/InventoryManagementEntries/EntrustManager.cs	88	translate	P1	Manual execution only		僅限手動執行	
-d077fd1649	AutoRetainer/UI/NeoUI/InventoryManagementEntries/EntrustManager.cs	89	translate	P1	"Mark this plan for manual execution only. This plan will only be processed upon manual ""Entrust Items"" button click and never automatically."	Items=道具訊息#Addon:1926:0;Items=其他#Addon:1966:0;Items=物品#Addon:3650:0;Items=特殊道具#Addon:10409:0	將此計畫標記為僅限手動執行。此計畫只會在手動點擊「保管物品」按鈕時處理，絕不會自動處理。	glossary: entrust=保管
+d077fd1649	AutoRetainer/UI/NeoUI/InventoryManagementEntries/EntrustManager.cs	89	translate	P1	"Mark this plan for manual execution only. This plan will only be processed upon manual ""Entrust Items"" button click and never automatically."	Items=道具訊息#Addon:1926:0;Items=其他#Addon:1966:0;Items=物品#Addon:3650:0;Items=特殊道具#Addon:10409:0;entrust=保管#glossary	將此計畫標記為僅限手動執行。此計畫只會在手動點擊「保管物品」按鈕時處理，絕不會自動處理。	glossary: entrust=保管
 7cc22a3caf	AutoRetainer/UI/NeoUI/InventoryManagementEntries/EntrustManager.cs	90	translate	P1	Exclude items present in protection list		排除在保護清單中的物品	
-eebf0e9689	AutoRetainer/UI/NeoUI/InventoryManagementEntries/EntrustManager.cs	92	translate	P1	Entrust categories ({0} selected)		保管分類（已選擇 {0} 個）	glossary: entrust=保管
+eebf0e9689	AutoRetainer/UI/NeoUI/InventoryManagementEntries/EntrustManager.cs	92	translate	P1	Entrust categories ({0} selected)	entrust=保管#glossary	保管分類（已選擇 {0} 個）	glossary: entrust=保管
 c5633a184c	AutoRetainer/UI/NeoUI/InventoryManagementEntries/EntrustManager.cs	94	translate	P1	Here you can select item categories that will be entrusted as a whole. Individual items that are selected below will be excluded from these rules.	!Individual Items=單件商品#Addon:14627:0	你可以在此選擇要整體保管的物品分類。下方選擇的個別物品將不受這些規則影響。	rejected Individual Items: individual items, not single shop goods; glossary: entrust=保管
 b73740c0d9	AutoRetainer/UI/NeoUI/InventoryManagementEntries/EntrustManager.cs	95	internal-id	-	EntrustTable			
 3da66cd4ca	AutoRetainer/UI/NeoUI/InventoryManagementEntries/EntrustManager.cs	97	internal-id	-				
@@ -5282,15 +5282,15 @@ b73740c0d9	AutoRetainer/UI/NeoUI/InventoryManagementEntries/EntrustManager.cs	95
 33344b24dd	AutoRetainer/UI/NeoUI/InventoryManagementEntries/EntrustManager.cs	99	translate	P1	Amount to keep		保留數量	
 d44e782167	AutoRetainer/UI/NeoUI/InventoryManagementEntries/EntrustManager.cs	103	parser	-				
 a9a1d08a6f	AutoRetainer/UI/NeoUI/InventoryManagementEntries/EntrustManager.cs	127	internal-id	-				
-79cc45b8f1	AutoRetainer/UI/NeoUI/InventoryManagementEntries/EntrustManager.cs	133	translate	P1	Entrust individual items ({0} selected)	!Individual Items=單件商品#Addon:14627:0	保管個別物品（已選擇 {0} 個）	rejected Individual Items: individual items, not single shop goods; glossary: entrust=保管
+79cc45b8f1	AutoRetainer/UI/NeoUI/InventoryManagementEntries/EntrustManager.cs	133	translate	P1	Entrust individual items ({0} selected)	!Individual Items=單件商品#Addon:14627:0;entrust=保管#glossary	保管個別物品（已選擇 {0} 個）	rejected Individual Items: individual items, not single shop goods; glossary: entrust=保管
 5cd24d9d96	AutoRetainer/UI/NeoUI/InventoryManagementEntries/EntrustManager.cs	143	internal-id	-				
 c861eb6120	AutoRetainer/UI/NeoUI/InventoryManagementEntries/EntrustManager.cs	147	translate	P1	Amount to keep in your inventory		在背包中保留的數量	
 027f256090	AutoRetainer/UI/NeoUI/InventoryManagementEntries/EntrustManager.cs	150	translate	P1	Fast addition/removal		快速新增/移除	
 dec9eab132	AutoRetainer/UI/NeoUI/InventoryManagementEntries/EntrustManager.cs	152	translate	P1	While this text is visible, hover over items while holding:		此文字顯示時，按住以下按鍵並將游標移到物品上：	
-604b8c8583	AutoRetainer/UI/NeoUI/InventoryManagementEntries/EntrustManager.cs	153	translate	P1	Shift - add to entrust plan		Shift - 加入保管計畫	glossary: entrust=保管
-530c6e8f54	AutoRetainer/UI/NeoUI/InventoryManagementEntries/EntrustManager.cs	154	translate	P1	Alt - delete from entrust plan		Alt - 從保管計畫刪除	glossary: entrust=保管
-7f0fed95a6	AutoRetainer/UI/NeoUI/InventoryManagementEntries/EntrustManager.cs	163	translate	P0	Added {0} to entrust plan {1}		已將 {0} 加入保管計畫 {1}	glossary: entrust=保管
-a617ac0ba2	AutoRetainer/UI/NeoUI/InventoryManagementEntries/EntrustManager.cs	171	translate	P0	Removed {0} from entrust plan {1}		已將 {0} 從保管計畫 {1} 移除	glossary: entrust=保管
+604b8c8583	AutoRetainer/UI/NeoUI/InventoryManagementEntries/EntrustManager.cs	153	translate	P1	Shift - add to entrust plan	entrust=保管#glossary	Shift - 加入保管計畫	glossary: entrust=保管
+530c6e8f54	AutoRetainer/UI/NeoUI/InventoryManagementEntries/EntrustManager.cs	154	translate	P1	Alt - delete from entrust plan	entrust=保管#glossary	Alt - 從保管計畫刪除	glossary: entrust=保管
+7f0fed95a6	AutoRetainer/UI/NeoUI/InventoryManagementEntries/EntrustManager.cs	163	translate	P0	Added {0} to entrust plan {1}	entrust=保管#glossary	已將 {0} 加入保管計畫 {1}	glossary: entrust=保管
+a617ac0ba2	AutoRetainer/UI/NeoUI/InventoryManagementEntries/EntrustManager.cs	171	translate	P0	Removed {0} from entrust plan {1}	entrust=保管#glossary	已將 {0} 從保管計畫 {1} 移除	glossary: entrust=保管
 000d83855c	AutoRetainer/UI/NeoUI/InventoryManagementEntries/GCDeliveryEntries/ExchangeLists.cs	13	internal-id	-	GCELDD			
 826a12c8d8	AutoRetainer/UI/NeoUI/InventoryManagementEntries/GCDeliveryEntries/ExchangeLists.cs	14	translate	P1	Grand Company Delivery/Exchange Lists	Grand Company=軍隊#Addon:337:0;Grand Company=大國防聯軍#ContentType:11:0;Grand Company=參加軍隊#CustomTalk:720942:64;Exchange=交換#Addon:4774:0;Exchange=交換商店#Addon:8951:0	軍隊籌備/交換清單	
 47931d854d	AutoRetainer/UI/NeoUI/InventoryManagementEntries/GCDeliveryEntries/ExchangeLists.cs	25	translate	P1	Select the items to be purchased automatically during Grand Company Expert Delivery operations.\nPurchase Logic:\n- The system will attempt to purchase the first available item from the list.\n- Purchases will continue until the quantity of that item in your inventory reaches the specified target amount.\nIf no listed items are available for purchase, or they cannot fit into your inventory:\n- The system will purchase Ventures instead.\n- Venture purchases will continue until your Venture count reaches 65,000.\nOnce the Venture cap is reached and no other purchases are possible:\n- Any excess Grand Company Seals will be discarded.	Grand Company=軍隊#Addon:337:0;Grand Company=大國防聯軍#ContentType:11:0;Grand Company=參加軍隊#CustomTalk:720942:64;Expert Delivery=籌備稀有品#Addon:4574:0;Purchase=購買#Addon:6956:0;Purchase=確定#Addon:6976:0;Purchase=用不了也要買#Addon:11512:0;Ventures=僱員探險#Addon:2330:0;Ventures=探險詳情#Addon:2343:0;Ventures=探險幣#Addon:5755:0;Venture=探險#Addon:2322:0;Seals=軍票#Addon:3284:0;Seals=軍票報酬#Addon:4579:0	選擇在軍隊籌備稀有品作業期間要自動購買的物品。\n購買邏輯：\n- 系統會嘗試購買清單中第一個可購買的物品。\n- 會持續購買，直到該物品在背包中的數量達到指定的目標數量。\n若清單中沒有可購買的物品，或背包放不下：\n- 系統會改為購買探險幣。\n- 會持續購買探險幣，直到探險幣數量達到 65,000。\n達到探險幣上限且無法再購買其他物品時：\n- 多餘的軍票將被捨棄。	
@@ -5548,7 +5548,7 @@ e59a391ef0	AutoRetainer/UI/NeoUI/Keybinds.cs	7	translate	P1	Access summoning bel
 d9de764689	AutoRetainer/UI/NeoUI/Keybinds.cs	12	translate	P1	Temporarily set the Collect Operation mode, preventing ventures from being assigned for the current cycle/Temporarily set Deployables mode to Finalize only	Collect=收藏品採集#Addon:1459:0;Collect=領取#Addon:14337:0;!Current Cycle=目前生產日#Addon:15156:0	暫時設為「領取」運作模式，防止本輪指派探險/暫時將飛空艇/潛水艇模式設為僅結算	rejected Current Cycle: plugin cycle, not workshop production day; glossary: deployables=飛空艇/潛水艇
 4e973c208f	AutoRetainer/UI/NeoUI/Keybinds.cs	17	translate	P1	Quick Retainer Action	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0	快速僱員動作	
 be052a9c12	AutoRetainer/UI/NeoUI/Keybinds.cs	18	translate	P1	Sell Item	Item=道具#Addon:355:0;Item=裝備#Addon:856:0;Item=道具名#Addon:2163:0;Item=物品#Addon:2167:0;Item=物品名#Addon:3403:0;Item=所需道具#Addon:4376:0;Item=籌備委託品#Addon:4576:0;Item=接受道具#Addon:4930:0;Item=搜尋範圍#Addon:12206:0	出售物品	
-7106ee7fea	AutoRetainer/UI/NeoUI/Keybinds.cs	19	translate	P1	Entrust Item	Item=道具#Addon:355:0;Item=裝備#Addon:856:0;Item=道具名#Addon:2163:0;Item=物品#Addon:2167:0;Item=物品名#Addon:3403:0;Item=所需道具#Addon:4376:0;Item=籌備委託品#Addon:4576:0;Item=接受道具#Addon:4930:0;Item=搜尋範圍#Addon:12206:0	保管物品	glossary: entrust=保管
+7106ee7fea	AutoRetainer/UI/NeoUI/Keybinds.cs	19	translate	P1	Entrust Item	Item=道具#Addon:355:0;Item=裝備#Addon:856:0;Item=道具名#Addon:2163:0;Item=物品#Addon:2167:0;Item=物品名#Addon:3403:0;Item=所需道具#Addon:4376:0;Item=籌備委託品#Addon:4576:0;Item=接受道具#Addon:4930:0;Item=搜尋範圍#Addon:12206:0;entrust=保管#glossary	保管物品	glossary: entrust=保管
 b7d14a9c14	AutoRetainer/UI/NeoUI/Keybinds.cs	20	translate	P1	Retrieve Item	!Retrieve=回收#Addon:640:0;Item=道具#Addon:355:0;Item=裝備#Addon:856:0;Item=道具名#Addon:2163:0;Item=物品#Addon:2167:0;Item=物品名#Addon:3403:0;Item=所需道具#Addon:4376:0;Item=籌備委託品#Addon:4576:0;Item=接受道具#Addon:4930:0;Item=搜尋範圍#Addon:12206:0	取回物品	rejected Retrieve: retrieve from retainer, not recall
 b037995ce1	AutoRetainer/UI/NeoUI/Keybinds.cs	21	translate	P1	Put up For Sale	Put Up for Sale=到市場出售#Addon:99:0;Put Up for Sale=出售#Addon:956:0	到市場出售	
 1f139cc721	AutoRetainer/UI/NeoUI/LoginOverlay.cs	4	translate	P1	Login Overlay	overlay=覆蓋層#glossary	登入覆蓋層	
@@ -5671,16 +5671,16 @@ b1e20a08bb	AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeCommon.cs	71	translat
 71239bf0e1	AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeCommon.cs	72	preserve	-	NoKillPlugin			
 ea6c452d5f	AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeContingency.cs	9	translate	P1	Halt all plugin operation	plugin=插件#glossary	停止所有插件運作	
 b488be58ca	AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeContingency.cs	10	translate	P1	Exclude deployable from operation		將飛空艇/潛水艇排除在運作之外	glossary: deployables=飛空艇/潛水艇
-1ee6fed697	AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeContingency.cs	11	translate	P1	Exclude captain from multi mode rotation		將艦長排除在 Multi Mode 輪替之外	glossary: captain=艦長
+1ee6fed697	AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeContingency.cs	11	translate	P1	Exclude captain from multi mode rotation	captain=艦長#glossary	將艦長排除在 Multi Mode 輪替之外	glossary: captain=艦長
 1a70294951	AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeContingency.cs	14	translate	P1	Multi Mode/Contingency		Multi Mode/應變措施	
 7e36532248	AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeContingency.cs	17	translate	P1	Contingency		應變措施	
 abc33cdb2e	AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeContingency.cs	18	translate	P1	Here you can apply various fallback actions to perform in the case of some common failure states or potential operation errors.		你可以在此設定在常見失敗狀態或可能的運作錯誤時要執行的各種備援動作。	
 d359ed1b0b	AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeContingency.cs	19	translate	P1	Ceruleum Tanks Expended	Ceruleum Tanks=桶裝青磷水#Addon:6613:0	桶裝青磷水耗盡	
-39800d658c	AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeContingency.cs	19	translate	P1	Applies selected fallback action in the case of insufficient Ceruleum Tanks to deploy vessel on a new voyage.	Ceruleum Tanks=桶裝青磷水#Addon:6613:0	當桶裝青磷水不足以讓艦艇展開新的探索時，套用選擇的備援動作。	glossary: vessel=艦艇
+39800d658c	AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeContingency.cs	19	translate	P1	Applies selected fallback action in the case of insufficient Ceruleum Tanks to deploy vessel on a new voyage.	Ceruleum Tanks=桶裝青磷水#Addon:6613:0;vessel=艦艇#glossary	當桶裝青磷水不足以讓艦艇展開新的探索時，套用選擇的備援動作。	glossary: vessel=艦艇
 b8add20c5b	AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeContingency.cs	20	translate	P1	Unable to Repair Deployable	Repair=裝備修理#Addon:107:0;Repair=修理#Addon:902:0;Repair=同意修理#Addon:14939:0	無法修理飛空艇/潛水艇	glossary: deployables=飛空艇/潛水艇
-00e7ef7f12	AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeContingency.cs	20	translate	P1	Applies selected fallback action in the case of insufficient Magitek Repair Materials to repair a vessel.	Magitek Repair Materials=魔導機械修理材料#Item:10373:9	當魔導機械修理材料不足以修理艦艇時，套用選擇的備援動作。	glossary: vessel=艦艇
+00e7ef7f12	AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeContingency.cs	20	translate	P1	Applies selected fallback action in the case of insufficient Magitek Repair Materials to repair a vessel.	Magitek Repair Materials=魔導機械修理材料#Item:10373:9;vessel=艦艇#glossary	當魔導機械修理材料不足以修理艦艇時，套用選擇的備援動作。	glossary: vessel=艦艇
 26910e36a2	AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeContingency.cs	21	translate	P1	Inventory at Capacity	Inventory=物品#Addon:520:0;Inventory=打開物品欄#Addon:1386:0;Inventory=所持數量#Addon:3472:0;Inventory=背包#Addon:12209:0;Inventory=持有數量#Addon:12564:0;Inventory=道具#Addon:12584:0;!Capacity=承載力#Addon:6573:0	背包已滿	rejected Capacity: inventory full, not carrying capacity
-17801ae52e	AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeContingency.cs	21	translate	P1	Applies selected fallback action in the case of the captain's inventory having insufficient space to receive voyage rewards.		當艦長的背包空間不足以接收探索報酬時，套用選擇的備援動作。	glossary: captain=艦長
+17801ae52e	AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeContingency.cs	21	translate	P1	Applies selected fallback action in the case of the captain's inventory having insufficient space to receive voyage rewards.	captain=艦長#glossary	當艦長的背包空間不足以接收探索報酬時，套用選擇的備援動作。	glossary: captain=艦長
 0879f64788	AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeContingency.cs	22	translate	P1	Critical Operation Failure	!CRITICAL=完美#Addon:11249:0;Failure=失敗#Addon:3204:0	嚴重運作失敗	rejected CRITICAL: critical failure, not a crafting condition
 c56443c0ef	AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeContingency.cs	22	translate	P1	Applies selected fallback action in the case of any unknown or miscellaneous error.		發生任何未知或其他錯誤時，套用選擇的備援動作。	
 f5aa86825f	AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeContingency.cs	23	translate	P1	Jailed by the GM		被遊戲管理員關禁閉	
@@ -5763,9 +5763,9 @@ ff4763715b	AutoRetainer/UI/NeoUI/RetainersTab.cs	122	translate	P0	Affected {0} r
 34cfa7a948	AutoRetainer/UI/NeoUI/RetainersTab.cs	128	internal-id	-				
 3a8391a321	AutoRetainer/UI/NeoUI/RetainersTab.cs	128	translate	P1	None selected		未選擇	
 833f0462e2	AutoRetainer/UI/NeoUI/RetainersTab.cs	132	preserve	-	{0}			
-dc978c33df	AutoRetainer/UI/NeoUI/RetainersTab.cs	140	translate	P1	Set entrust plan		設定保管計畫	glossary: entrust=保管
+dc978c33df	AutoRetainer/UI/NeoUI/RetainersTab.cs	140	translate	P1	Set entrust plan	entrust=保管#glossary	設定保管計畫	glossary: entrust=保管
 bd51e99f51	AutoRetainer/UI/NeoUI/RetainersTab.cs	153	translate	P0	Affected {0} retainers		影響了 {0} 名僱員	
-e322c9f3dd	AutoRetainer/UI/NeoUI/RetainersTab.cs	158	translate	P1	Remove entrust plan from selected retainers		從選擇的僱員移除保管計畫	glossary: entrust=保管
+e322c9f3dd	AutoRetainer/UI/NeoUI/RetainersTab.cs	158	translate	P1	Remove entrust plan from selected retainers	entrust=保管#glossary	從選擇的僱員移除保管計畫	glossary: entrust=保管
 5c59dd62fe	AutoRetainer/UI/NeoUI/RetainersTab.cs	171	translate	P0	Affected {0} retainers		影響了 {0} 名僱員	
 50b373e1f7	AutoRetainer/UI/NeoUI/RetainersTab.cs	176	translate	P1	Disable venture planner for selected retainers		為選擇的僱員停用探險規劃器	
 945a669a35	AutoRetainer/UI/NeoUI/RetainersTab.cs	189	translate	P0	Affected {0} retainers		影響了 {0} 名僱員	
@@ -5902,8 +5902,8 @@ c6b9c84935	AutoRetainer/UI/Overlays/RetainerListOverlay.cs	67	translate	P1	Pause
 8c9cb66c99	AutoRetainer/UI/Overlays/RetainerListOverlay.cs	88	preserve	-	/ays			
 20d572b3b6	AutoRetainer/UI/Overlays/RetainerListOverlay.cs	90	translate	P1	Open Plugin Settings	plugin=插件#glossary	開啟插件設定	
 d7a877fdf5	AutoRetainer/UI/Overlays/RetainerListOverlay.cs	94	internal-id	-	{0}			
-7fa9d64999	AutoRetainer/UI/Overlays/RetainerListOverlay.cs	115	translate	P0	No entrust plan found for retainer {0}		找不到僱員 {0} 的保管計畫	glossary: entrust=保管
-e9957058bc	AutoRetainer/UI/Overlays/RetainerListOverlay.cs	121	translate	P1	Quick Entrust		快速保管	glossary: entrust=保管
+7fa9d64999	AutoRetainer/UI/Overlays/RetainerListOverlay.cs	115	translate	P0	No entrust plan found for retainer {0}	entrust=保管#glossary	找不到僱員 {0} 的保管計畫	glossary: entrust=保管
+e9957058bc	AutoRetainer/UI/Overlays/RetainerListOverlay.cs	121	translate	P1	Quick Entrust	entrust=保管#glossary	快速保管	glossary: entrust=保管
 5554265efd	AutoRetainer/UI/Overlays/RetainerListOverlay.cs	124	internal-id	-	{0}			
 b85b777c80	AutoRetainer/UI/Overlays/RetainerListOverlay.cs	142	translate	P1	Quick Withdraw Gil	Withdraw=讓搭檔離開#Addon:639:0;Withdraw=取出#Addon:922:0;Withdraw=取消參加#Addon:2506:0;Withdraw=辭退#Addon:2526:0;Withdraw=取消#Addon:2535:0;Withdraw=返回#Addon:9657:0;Withdraw=放棄#Addon:13825:0;Withdraw=撤回申請#Addon:13842:0;Gil=Gil#Addon:830:0;Gil=費用#Addon:6871:0	快速取出 Gil	
 4a0b46baa0	AutoRetainer/UI/Overlays/RetainerListOverlay.cs	146	internal-id	-	{0}			
