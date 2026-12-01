@@ -3464,7 +3464,7 @@ bd4cc8c50f	AutoRetainer/Modules/GcHandin/AutoGCHandin.cs	96	log	-	Delivering Ite
 753e6c5e4b	AutoRetainer/Modules/GcHandin/AutoGCHandin.cs	122	log	-	Selecting yes			
 570cbce0f3	AutoRetainer/Modules/GcHandin/AutoGCHandin.cs	140	preserve	-	GrandCompanySupplyList			
 0d32248d7c	AutoRetainer/Modules/GcHandin/AutoGCHandin.cs	144	preserve	-	GcBusy			
-24ddaac3e5	AutoRetainer/Modules/GcHandin/AutoGCHandin.cs	147	translate	P0	Automatic handin has been completed		自動遞交已完成	
+24ddaac3e5	AutoRetainer/Modules/GcHandin/AutoGCHandin.cs	147	translate	P0	Automatic handin has been completed		自動繳交已完成	
 32f155dd9e	AutoRetainer/Modules/GcHandin/AutoGCHandin.cs	161	preserve	-	GcBusy			
 f03772101d	AutoRetainer/Modules/GcHandin/AutoGCHandin.cs	171	preserve	-	Handin.HandleConfirmation			
 abf98dc94b	AutoRetainer/Modules/GcHandin/AutoGCHandin.cs	184	log	-	Seals: {0}/{1}, for item {2} | {3}: {4}	Seals=軍票#Addon:3284:0;Seals=軍票報酬#Addon:4579:0		
@@ -3478,7 +3478,7 @@ fe319ba16b	AutoRetainer/Modules/GcHandin/AutoGCHandin.cs	214	log	-	{0}
 920436edaa	AutoRetainer/Modules/GcHandin/AutoGCHandin.cs	299	preserve	-	AutoGCHandinCallback			
 1f54d1d747	AutoRetainer/Modules/GcHandin/AutoGCHandin.cs	309	preserve	-	GrandCompanySupplyList			
 245db8ee07	AutoRetainer/Modules/GcHandin/AutoGCHandin.cs	344	preserve	-	GrandCompanySupplyList			
-f3bb7dcdf2	AutoRetainer/Modules/GcHandin/AutoGCHandinUI.cs	7	translate	P1	Tray notification upon handin completion (requires NotificationMaster)	tray notification=系統匣通知#glossary	遞交完成時發送系統匣通知（需要 NotificationMaster）	
+f3bb7dcdf2	AutoRetainer/Modules/GcHandin/AutoGCHandinUI.cs	7	translate	P1	Tray notification upon handin completion (requires NotificationMaster)	tray notification=系統匣通知#glossary	繳交完成時發送系統匣通知（需要 NotificationMaster）	
 b62fab40a4	AutoRetainer/Modules/GcHandin/GCContinuation.cs	27	preserve	-	Don't use it			Obsolete attribute
 a68315f7be	AutoRetainer/Modules/GcHandin/GCContinuation.cs	29	preserve	-	Don't use it			Obsolete attribute
 74cdfc8699	AutoRetainer/Modules/GcHandin/GCContinuation.cs	31	preserve	-	Don't use it			Obsolete attribute
@@ -5489,7 +5489,7 @@ af15887d14	AutoRetainer/UI/NeoUI/InventoryManagementEntries/InventoryCleanupEntr
 a837521221	AutoRetainer/UI/NeoUI/InventoryManagementEntries/InventoryCleanupEntries/InventoryCleanupCommon.cs	171	translate	P1	Combine Protection list		合併保護清單	
 d9e237d522	AutoRetainer/UI/NeoUI/InventoryManagementEntries/InventoryCleanupEntries/InventoryCleanupCommon.cs	172	translate	P1	Items included into both this plan and default plan will not be sold automatically or exchanged to Grand Company, even if included into any lists.	Items=道具訊息#Addon:1926:0;Items=其他#Addon:1966:0;Items=物品#Addon:3650:0;Items=特殊道具#Addon:10409:0;Grand Company=軍隊#Addon:337:0;Grand Company=大國防聯軍#ContentType:11:0;Grand Company=參加軍隊#CustomTalk:720942:64	同時包含在此計畫與預設計畫中的物品不會被自動出售或交給大國防聯軍，即使已包含在任何清單中。	
 08f22ad10e	AutoRetainer/UI/NeoUI/InventoryManagementEntries/InventoryCleanupEntries/ProtectionList.cs	4	translate	P1	Inventory Cleanup/Protection List	Inventory=物品#Addon:520:0;Inventory=打開物品欄#Addon:1386:0;Inventory=所持數量#Addon:3472:0;Inventory=背包#Addon:12209:0;Inventory=持有數量#Addon:12564:0;Inventory=道具#Addon:12584:0	背包清理/保護清單	
-2641758956	AutoRetainer/UI/NeoUI/InventoryManagementEntries/InventoryCleanupEntries/ProtectionList.cs	11	translate	P1	AutoRetainer won't sell, desynthese, discard or hand in to Grand Company these items, even if they are included in any other processing lists.	Grand Company=軍隊#Addon:337:0;Grand Company=大國防聯軍#ContentType:11:0;Grand Company=參加軍隊#CustomTalk:720942:64	即使這些物品包含在任何其他處理清單中，AutoRetainer 也不會出售、分解、捨棄或將其遞交給大國防聯軍。	
+2641758956	AutoRetainer/UI/NeoUI/InventoryManagementEntries/InventoryCleanupEntries/ProtectionList.cs	11	translate	P1	AutoRetainer won't sell, desynthese, discard or hand in to Grand Company these items, even if they are included in any other processing lists.	Grand Company=軍隊#Addon:337:0;Grand Company=大國防聯軍#ContentType:11:0;Grand Company=參加軍隊#CustomTalk:720942:64	即使這些物品包含在任何其他處理清單中，AutoRetainer 也不會出售、分解、捨棄或將其繳交給大國防聯軍。	
 7f27ede673	AutoRetainer/UI/NeoUI/InventoryManagementEntries/InventoryCleanupEntries/SoftList.cs	4	translate	P1	Inventory Cleanup/Quick Venture Sell List	Inventory=物品#Addon:520:0;Inventory=打開物品欄#Addon:1386:0;Inventory=所持數量#Addon:3472:0;Inventory=背包#Addon:12209:0;Inventory=持有數量#Addon:12564:0;Inventory=道具#Addon:12584:0;!Venture=探險#Addon:2322:0;Quick Venture=自由尋寶委託#RetainerTaskRandom:30053:0	背包清理/自由尋寶委託出售清單	rejected Venture: part of Quick Venture (自由尋寶委託)
 871dd5eba7	AutoRetainer/UI/NeoUI/InventoryManagementEntries/InventoryCleanupEntries/SoftList.cs	10	translate	P1	These items, when obtained from Quick Venture will be sold unless they have stacked with the same item.	!Venture=探險#Addon:2322:0;Quick Venture=自由尋寶委託#RetainerTaskRandom:30053:0	這些從自由尋寶委託取得的物品將被出售，除非它們已與相同物品堆疊。	rejected Venture: part of Quick Venture (自由尋寶委託)
 658ed3d309	AutoRetainer/UI/NeoUI/InventoryManagementEntries/InventoryManagementCommon.cs	17	preserve	-				
@@ -5581,7 +5581,7 @@ fbd06ab9c0	AutoRetainer/UI/NeoUI/MainSettings.cs	38	translate	P1	Activation Time
 d1487985df	AutoRetainer/UI/NeoUI/MiscTab.cs	7	translate	P1	Statistics		統計	
 b74135e1e4	AutoRetainer/UI/NeoUI/MiscTab.cs	8	translate	P1	Record Venture Statistics	Venture=探險#Addon:2322:0	記錄探險統計	
 c097ee17d1	AutoRetainer/UI/NeoUI/MiscTab.cs	10	translate	P1	Automatic Grand Company Expert Delivery	Grand Company=軍隊#Addon:337:0;Grand Company=大國防聯軍#ContentType:11:0;Grand Company=參加軍隊#CustomTalk:720942:64;Expert Delivery=籌備稀有品#Addon:4574:0	自動軍隊籌備稀有品	
-cca063df7f	AutoRetainer/UI/NeoUI/MiscTab.cs	11	translate	P1	Tray notification upon handin completion (requires NotificationMaster)	tray notification=系統匣通知#glossary	遞交完成時發送系統匣通知（需要 NotificationMaster）	
+cca063df7f	AutoRetainer/UI/NeoUI/MiscTab.cs	11	translate	P1	Tray notification upon handin completion (requires NotificationMaster)	tray notification=系統匣通知#glossary	繳交完成時發送系統匣通知（需要 NotificationMaster）	
 21c0ffea53	AutoRetainer/UI/NeoUI/MiscTab.cs	13	translate	P1	Performance	Performance=性能#Addon:6567:0;Performance=樂器演奏#Addon:8590:0	性能	
 bb6b7b1d3f	AutoRetainer/UI/NeoUI/MiscTab.cs	16	preserve	-				
 4163138bef	AutoRetainer/UI/NeoUI/MiscTab.cs	19	translate	P1	Remove minimized FPS restrictions while plugin is operating	plugin=插件#glossary	插件運作時移除最小化時的 FPS 限制	
@@ -5804,7 +5804,7 @@ aedd9684c3	AutoRetainer/UI/Overlays/AutoBuyFuelOverlay.cs	9	translate	P0	AutoRet
 7a7ea99e06	AutoRetainer/UI/Overlays/AutoBuyFuelOverlay.cs	18	preserve	-	FreeCompanyCreditShop			
 678a4bf9df	AutoRetainer/UI/Overlays/AutoBuyFuelOverlay.cs	24	translate	P1	Recursively purchase Ceruleum Tanks	Ceruleum Tanks=桶裝青磷水#Addon:6613:0	遞迴購買桶裝青磷水	
 8af676acdc	AutoRetainer/UI/Overlays/AutoBuyFuelOverlay.cs	31	preserve	-	FreeCompanyCreditShop			
-a662eeb778	AutoRetainer/UI/Overlays/AutoGCHandinOverlay.cs	14	translate	P0	AutoRetainer GC Handin overlay	GC=軍隊#Addon:295:0;overlay=覆蓋層#glossary	AutoRetainer 軍隊遞交覆蓋層	
+a662eeb778	AutoRetainer/UI/Overlays/AutoGCHandinOverlay.cs	14	translate	P0	AutoRetainer GC Handin overlay	GC=軍隊#Addon:295:0;overlay=覆蓋層#glossary	AutoRetainer 軍隊繳交覆蓋層	
 07b43b37d9	AutoRetainer/UI/Overlays/AutoGCHandinOverlay.cs	24	translate	P1	Enable Automatic Expert Delivery	Expert Delivery=籌備稀有品#Addon:4574:0	啟用自動籌備稀有品	
 43dcf4bd54	AutoRetainer/UI/Overlays/AutoGCHandinOverlay.cs	30	internal-id	-				
 76594286fc	AutoRetainer/UI/Overlays/AutoGCHandinOverlay.cs	42	preserve	-	{0}{1}{2}			
