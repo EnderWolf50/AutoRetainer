@@ -4244,7 +4244,7 @@ f123808d0a	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	116	translate	P1	4. 
 622e43bc89	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	119	translate	P1	You may not use AutoRetainer for Real Money Trading or other commercial purposes. No support will be provided if you are using it for these purposes.		你不得將 AutoRetainer 用於現實貨幣交易或其他商業目的。若用於這些目的，將不提供任何支援。	
 61c773700e	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	122	translate	P1	Accept and continue		接受並繼續	
 f82a44fedf	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	138	translate	P1	Enable {0}		啟用 {0}	
-ee6d067977	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	153	translate	P1	Deployables		飛空艇/潛水艇	glossary: deployables=飛空艇/潛水艇
+ee6d067977	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	153	translate	P1	Deployables		飛空艇與潛水艇	glossary: deployables=飛空艇/潛水艇
 9f7a26c715	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	158	translate	P1	MultiMode controls this option. Hold CTRL to override.	Hold=按住#Addon:7793:0;Hold=保留#Addon:8136:0	此選項由多角色模式控制。按住 CTRL 可覆寫。	
 336eca6d40	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	164	translate	P1	Paused		已暫停	
 8005a4f3c3	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	168	translate	P1	Multi		多角色模式	
@@ -4256,7 +4256,7 @@ f83723a174	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	176	translate	P1	Nig
 000ba74d51	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	211	translate	P1	Abort {0} tasks		中止 {0} 項工作	
 88d8111de2	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	218	internal-id	-	tabbar			
 cb516eacc5	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	219	translate	P1	Retainers		僱員	
-f33fd02ca9	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	220	translate	P1	Deployables		飛空艇/潛水艇	glossary: deployables=飛空艇/潛水艇
+f33fd02ca9	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	220	translate	P1	Deployables		飛空艇與潛水艇	glossary: deployables=飛空艇/潛水艇
 7114807f9a	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	221	translate	P1	Troubleshooting		疑難排解	
 d330cefdac	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	222	translate	P1	Statistics		統計	
 fc7ac90bef	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	223	translate	P1	About		關於	
@@ -4268,7 +4268,7 @@ a685376781	AutoRetainer/UI/MainWindow/MultiModeTab/CharaConfig.cs	22	translate	P
 a8e67244c5	AutoRetainer/UI/MainWindow/MultiModeTab/CharaConfig.cs	24	translate	P1	Automatic Grand Company Expert Delivery:	Grand Company=軍隊#Addon:337:0;Grand Company=大國防聯軍#ContentType:11:0;Grand Company=參加軍隊#CustomTalk:720942:64;Expert Delivery=籌備稀有品#Addon:4574:0	自動軍隊籌備稀有品：	
 902255084a	AutoRetainer/UI/MainWindow/MultiModeTab/CharaConfig.cs	28	internal-id	-				
 10e582b595	AutoRetainer/UI/MainWindow/MultiModeTab/CharaConfig.cs	32	translate	P1	Can't change this now		現在無法變更	
-adcf861d15	AutoRetainer/UI/MainWindow/MultiModeTab/CharaConfig.cs	38	translate	P1	Deployables		飛空艇/潛水艇	glossary: deployables=飛空艇/潛水艇
+adcf861d15	AutoRetainer/UI/MainWindow/MultiModeTab/CharaConfig.cs	38	translate	P1	Deployables		飛空艇與潛水艇	glossary: deployables=飛空艇/潛水艇
 273fb582a5	AutoRetainer/UI/MainWindow/MultiModeTab/CharaConfig.cs	40	translate	P1	Wait For Voyage Completion		等待探險完成	
 36ed1814d5	AutoRetainer/UI/MainWindow/MultiModeTab/CharaConfig.cs	41	translate	P1	"This setting works like the global option but applies to individual characters. When enabled, AutoRetainer will wait for all deployables to return before logging into the character. If you're already logged in for another reason, it will still resend completed submarines—unless the global setting ""Wait even when already logged in"" is also turned on."		此設定與全域選項相同，但套用於個別角色。啟用時，AutoRetainer 會等待所有飛空艇/潛水艇返回後才登入該角色。若你因其他原因已經登入，它仍會重新派出已完成的潛水艇——除非全域設定「已登入時也等待」也已開啟。	glossary: deployables=飛空艇/潛水艇
 5d8f84c9c6	AutoRetainer/UI/MainWindow/MultiModeTab/CharaConfig.cs	44	translate	P1	Teleport overrides	Teleport=傳送#Addon:186:0	傳送覆寫	
@@ -5090,7 +5090,7 @@ ac7b871714	AutoRetainer/UI/NeoUI/AdvancedEntries/ExpertTab.cs	78	preserve	-
 928240813d	AutoRetainer/UI/NeoUI/AdvancedEntries/ExpertTab.cs	81	translate	P1	Import and merge with character data		匯入並與角色資料合併	
 f5168dcde9	AutoRetainer/UI/NeoUI/AdvancedEntries/ExpertTab.cs	93	preserve	-	Backup_{0}.json			
 9aff7ca812	AutoRetainer/UI/NeoUI/AdvancedEntries/LogTab.cs	4	translate	P1	Advanced/Log		進階/日誌	
-af3e100110	AutoRetainer/UI/NeoUI/DeployablesTab.cs	19	translate	P1	Deployables		飛空艇/潛水艇	glossary: deployables=飛空艇/潛水艇
+af3e100110	AutoRetainer/UI/NeoUI/DeployablesTab.cs	19	translate	P1	Deployables		飛空艇與潛水艇	glossary: deployables=飛空艇/潛水艇
 f6f8841d32	AutoRetainer/UI/NeoUI/DeployablesTab.cs	23	preserve	-				
 ed2145db1e	AutoRetainer/UI/NeoUI/DeployablesTab.cs	31	translate	P1	General		一般	
 7b5bb088db	AutoRetainer/UI/NeoUI/DeployablesTab.cs	32	translate	P1	Resend vessels when accessing the Voyage Control Panel	voyage control panel=航行管制視窗#EObjName:2005274:0	使用航行管制視窗時重新派遣艦艇	glossary: vessel=艦艇
@@ -5686,7 +5686,7 @@ f5aa86825f	AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeContingency.cs	23	tra
 0390b06e36	AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeContingency.cs	27	internal-id	-				
 85074b24f4	AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeContingency.cs	27	translate	P1	Terminate the game		終止遊戲	
 b800385c99	AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeContingency.cs	29	translate	P1	Applies selected fallback action in the case if you got jailed by the GM while plugin is running. Good luck!	plugin=插件#glossary;!Good=高品質#Addon:227:0;!Good=不錯#Addon:11251:0	插件執行時若你被遊戲管理員關禁閉，套用選擇的備援動作。祝你好運！	rejected Good: prose: good luck
-9387426e65	AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeDeployables.cs	6	translate	P1	Multi Mode/Deployables		多角色模式/飛空艇/潛水艇	glossary: deployables=飛空艇/潛水艇
+9387426e65	AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeDeployables.cs	6	translate	P1	Multi Mode/Deployables		多角色模式/飛空艇與潛水艇	glossary: deployables=飛空艇/潛水艇
 e0f13f9eac	AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeDeployables.cs	9	translate	P1	Multi Mode - Deployables		多角色模式 - 飛空艇/潛水艇	glossary: deployables=飛空艇/潛水艇
 d7287025f0	AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeDeployables.cs	10	translate	P1	Wait For Voyage Completion		等待探險完成	
 34dcf6c4f2	AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeDeployables.cs	10	translate	P1	"When enabled, AutoRetainer will wait for all deployables to return before logging into the character. If you're already logged in for another reason, it will still resend completed submarines—unless the global setting ""Wait even when already logged in"" is also turned on."		啟用時，AutoRetainer 會等所有飛空艇/潛水艇返回後才登入該角色。若你因其他原因已經登入，它仍會重新派出已完成的潛水艇——除非全域設定「已登入時也等待」也已開啟。	glossary: deployables=飛空艇/潛水艇

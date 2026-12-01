@@ -15,6 +15,7 @@
 - Localize the Multi Mode region lock duration field, session expiry in the window title and the status overlay's image-loading messages with the existing `tw` catalog. The remaining P2 display rows are diagnostic UI.
 - Traditional Chinese kept-English decisions (2026-12-01): replaced `Bailout` (`應急處理`), `Discard Helper` (`丟棄助手`), `Voyage` (`探險`), `Multi Mode` (`多角色模式`), `Night Mode` (`夜間模式`) and `World` (`伺服器`) across `AutoRetainer/Localization/zh-TW.json` and wrapped the previously preserved `Multi Mode`, `Multi`, `MultiMode`, `Night Mode`, `Night` and `Night mode {0}` labels in `AutoRetainer.cs`, `MultiMode.cs`, `AutoRetainerWindow.cs`, `NightMode.cs`, `LoginOverlay.cs`, `RetainerListOverlay.cs` and `UIUtils.cs` (`Loc.Label` where the label is an ImGui ID).
 - Translate the sort-order names (`RetainersVisualOrder`, `DeployablesVisualOrder`) drawn by `UIUtils.DrawSortableEnumList` in Settings → User Interface: `UIUtils.OrderName` maps each value to a `Loc.T` literal (`Ventures` 僱員探險, `Inventory Slots` 背包格數, `World` 伺服器, `DataCenter` DC, `Ceruleum` 青磷水量, `Repair Kits` 魔導機械修理材料), and the add-entry selectable keeps the English as its ImGui ID. Outside `tw` the text is exactly `ToStringEx()`; the saved order lists stay English.
+- Translation breakage fix (2026-12-01, item 7): changed the settings-tree translations for `Multi Mode/Deployables` (`多角色模式/飛空艇與潛水艇`) and `Deployables` (`飛空艇與潛水艇`) in `docs/zh-TW-inventory.tsv` and `AutoRetainer/Localization/zh-TW.json` so neither adds an extra `/` folder level in the settings tree.
 
 - `Loc.Label` (from the shared template) gives the Region Lock `hours...` field its upstream English label and ID; the earlier unconditional `###hours...` suffix had changed the English ID.
 
@@ -55,6 +56,7 @@ Signature scan of the checkout against the Taiwan `ffxiv_dx11.exe`: 1966 pattern
 - Interface gap check: with Dalamud set to `tw`, open Multi Mode → Region Lock and check the duration label and main window session expiry. Check the status overlay's loading label if it appears. Switch to English and check the same labels.
 - Kept-English decisions check: with Dalamud set to `tw`, verify the main window, login overlay, retainer list overlay, Night Mode experiment tab, Troubleshooting tab, and Bailout/Voyage notifications show 多角色模式, 夜間模式, 應急處理, 丟棄助手, 探險 and 伺服器; switch to English and verify the original English returns.
 - Sort-order names check: with Dalamud set to `tw`, open Settings → User Interface, open the retainer and deployable sort-order "Add Entries..." combos and add an entry: the combo items and the list rows show Chinese, and the saved order still applies. Switch to English: both show `Inventory Slots`, `Region JP` and so on as upstream.
+- Breakage fix check: with Dalamud set to `tw`, open AutoRetainer settings and confirm `飛空艇與潛水艇` is a top-level entry (not a `飛空艇` folder) and `多角色模式` → `飛空艇與潛水艇` is a direct child of `多角色模式` matching the English tree depth.
 
 Confirmed in game: none.
 
