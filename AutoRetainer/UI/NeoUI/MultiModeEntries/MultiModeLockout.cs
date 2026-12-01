@@ -12,7 +12,7 @@ public class MultiModeLockout : NeoUIEntry
         ImGuiEx.TextV(Loc.T("For"));
         ImGui.SameLine();
         ImGui.SetNextItemWidth(150f);
-        ImGui.InputInt(Loc.T("hours...") + "###hours...", ref Num.ValidateRange(1, 10000));
+        ImGui.InputInt(Loc.Label("hours..."), ref Num.ValidateRange(1, 10000));
         foreach(var x in Enum.GetValues<ExcelWorldHelper.Region>())
         {
             if(ImGuiEx.IconButtonWithText(FontAwesomeIcon.Lock, Loc.F("...do not log into {0} region", x)))

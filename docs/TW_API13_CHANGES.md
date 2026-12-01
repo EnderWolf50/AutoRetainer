@@ -14,6 +14,8 @@
 
 - Localize the Multi Mode region lock duration field, session expiry in the window title and the status overlay's image-loading messages with the existing `tw` catalog. The remaining P2 display rows are diagnostic UI.
 
+- `Loc.Label` (from the shared template) gives the Region Lock `hours...` field its upstream English label and ID; the earlier unconditional `###hours...` suffix had changed the English ID.
+
 Each Taiwan entry was checked against the Taiwan client's sheets, read with the Taiwan Dalamud's Lumina from the installed game data (game version 2026.11.05.0000.0000).
 
 - `AutoRetainer/Lang.cs`: `QuickExploration` gains `自由尋寶委託（需要2枚探險幣）` (custom/000/CmnDefRetainerCall_00010 row 402). Without it the quick venture is never selected on the Taiwan client. From the reference fork, commit `0747a7f`.

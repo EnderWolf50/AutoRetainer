@@ -4432,7 +4432,7 @@ e490e8ff90	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	237	translate	P1	Some
 cf7d07318e	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	237	preserve	-	\n			
 0fddbd7f6d	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	241	translate	P1	Some of your retainers' entrust plans were deleted before. Retainers with deleted entrust plans will not entrust anything. Hover to see list.	entrust=保管#glossary	你部分僱員的保管計畫之前已被刪除。保管計畫已刪除的僱員不會保管任何東西。將游標移到上方查看清單。	glossary: entrust=保管
 dc0cbfc218	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	241	preserve	-	\n			
-bd775fa4e4	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	247	translate	P1	"You have ""Do not warn about second game instance running from same directory"" option enabled, which will skip AutoRetainer's loading on 2nd instance of the game running with the same Dalamud directory automatically."	!instance=分線#glossary;!2nd=第2名#Addon:4583:0;Dalamud=Dalamud#glossary	你已啟用「不要警告從同一目錄執行的第二個遊戲程式」選項，在第二個使用相同 Dalamud 目錄的遊戲程式上會自動略過載入 AutoRetainer。	rejected instance: game process instance, not a zone instance; rejected 2nd: second process, not a ranking
+bd775fa4e4	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	247	translate	P1	"You have ""Do not warn about second game instance running from same directory"" option enabled, which will skip AutoRetainer's loading on 2nd instance of the game running with the same Dalamud directory automatically."	!instance=分流#glossary;!2nd=第2名#Addon:4583:0;Dalamud=Dalamud#glossary	你已啟用「不要警告從同一目錄執行的第二個遊戲程式」選項，在第二個使用相同 Dalamud 目錄的遊戲程式上會自動略過載入 AutoRetainer。	rejected instance: game process instance, not a zone instance; rejected 2nd: second process, not a ranking
 1901288f76	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	250	parser	-	SimpleTweaksPlugin			
 eda571ed14	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	252	translate	P1	Simple Tweaks plugin detected. Any tweaks related to retainers or submarines may affect AutoRetainer functions negatively. Please ensure that tweaks are configured in a way to not interfere with AutoRetainer functions.	plugin=插件#glossary	偵測到 Simple Tweaks 插件。任何與僱員或潛水艇相關的調整都可能對 AutoRetainer 的功能造成負面影響。請確保調整的設定不會干擾 AutoRetainer 的功能。	
 17212ec643	AutoRetainer/UI/MainWindow/TroubleshootingUI.cs	255	parser	-	PandorasBox			
@@ -5722,7 +5722,6 @@ a8624f937b	AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeFPSLimiter.cs	20	tran
 794b906bd4	AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeLockout.cs	6	translate	P1	Multi Mode/Region Lock	Region=區域#Addon:870:0	Multi Mode/區域鎖定	
 b3af86dd55	AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeLockout.cs	12	translate	P1	For		持續	
 c391bcba7c	AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeLockout.cs	15	translate	P1	hours...		小時…	
-99835029b0	AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeLockout.cs	15	internal-id	-				
 421dec2e0b	AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeLockout.cs	18	translate	P1	...do not log into {0} region		……不要登入 {0} 區域	
 009a6b51cc	AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeLockout.cs	23	translate	P1	Remove all locks		移除所有鎖定	
 15f6bc2e35	AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeRetainers.cs	4	translate	P1	Multi Mode/Retainers		Multi Mode/僱員	
@@ -5791,8 +5790,8 @@ b236642ff5	AutoRetainer/UI/NeoUI/UserInterface.cs	23	translate	P1	Status bar ico
 fc09bedfa7	AutoRetainer/UI/NeoUI/UserInterface.cs	26	translate	P1	Enable title screen button (requires plugin restart)	plugin=插件#glossary	啟用標題畫面按鈕（需要重新啟動插件）	
 ce648acd16	AutoRetainer/UI/NeoUI/UserInterface.cs	27	translate	P1	Hide character search		隱藏角色搜尋	
 76cca87194	AutoRetainer/UI/NeoUI/UserInterface.cs	28	translate	P1	Don't flash background of characters that are complete		已完成的角色不閃爍背景	
-8d1d278401	AutoRetainer/UI/NeoUI/UserInterface.cs	29	translate	P1	Do not warn about second game instance running from same directory	!instance=分線#glossary	不要警告從同一目錄執行的第二個遊戲程式	rejected instance: game process instance, not a zone instance
-9b0c8065ae	AutoRetainer/UI/NeoUI/UserInterface.cs	29	translate	P1	This will automatically skip AutoRetainer's loading on second instance of the game and you will have no way of loading it until you disable this option in primary instance	!instance=分線#glossary	這會在第二個遊戲程式上自動略過載入 AutoRetainer，在你於主要遊戲程式中停用此選項前，將無法載入它	rejected instance: game process instance, not a zone instance
+8d1d278401	AutoRetainer/UI/NeoUI/UserInterface.cs	29	translate	P1	Do not warn about second game instance running from same directory	!instance=分流#glossary	不要警告從同一目錄執行的第二個遊戲程式	rejected instance: game process instance, not a zone instance
+9b0c8065ae	AutoRetainer/UI/NeoUI/UserInterface.cs	29	translate	P1	This will automatically skip AutoRetainer's loading on second instance of the game and you will have no way of loading it until you disable this option in primary instance	!instance=分流#glossary	這會在第二個遊戲程式上自動略過載入 AutoRetainer，在你於主要遊戲程式中停用此選項前，將無法載入它	rejected instance: game process instance, not a zone instance
 1e0f2ea9e3	AutoRetainer/UI/NeoUI/UserInterface.cs	31	translate	P1	Character sorting in Retainer tab	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0;Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0	僱員分頁中的角色排序	
 96e80c5ffd	AutoRetainer/UI/NeoUI/UserInterface.cs	32	translate	P1	Enable		啟用	
 8e324703c0	AutoRetainer/UI/NeoUI/UserInterface.cs	33	translate	P1	This is purely visual order and does not affects character processing in any way.		這純粹是視覺上的順序，完全不影響角色的處理。	
@@ -6021,7 +6020,7 @@ a330b7512e	AutoRetainer/UI/UIUtils.cs	259	translate	P1	Auto-detect new key		自�
 037a818f60	AutoRetainer/UI/UIUtils.cs	265	internal-id	-				
 84592414f2	AutoRetainer/UI/Windows/LogWindow.cs	5	translate	P0	AutoRetainer log		AutoRetainer 日誌	
 ab3f59c522	AutoRetainer/UI/Windows/SingletonNotifyWindow.cs	6	translate	P0	AutoRetainer - warning!		AutoRetainer - 警告！	
-c18a94d457	AutoRetainer/UI/Windows/SingletonNotifyWindow.cs	21	translate	P1	AutoRetainer has detected that another instance of the plugin is running \nwith the same data path configuration.	!instance=分線#glossary;plugin=插件#glossary	AutoRetainer 偵測到另一個使用相同資料路徑設定的插件程式\n正在執行。	rejected instance: game process instance, not a zone instance
+c18a94d457	AutoRetainer/UI/Windows/SingletonNotifyWindow.cs	21	translate	P1	AutoRetainer has detected that another instance of the plugin is running \nwith the same data path configuration.	!instance=分流#glossary;plugin=插件#glossary	AutoRetainer 偵測到另一個使用相同資料路徑設定的插件程式\n正在執行。	rejected instance: game process instance, not a zone instance
 e0a64ba241	AutoRetainer/UI/Windows/SingletonNotifyWindow.cs	22	translate	P1	Plugin load has been halted in order to prevent data loss.	plugin=插件#glossary	已停止載入插件，以防止資料遺失。	
 75981cd51e	AutoRetainer/UI/Windows/SingletonNotifyWindow.cs	23	translate	P1	Close this window without loading AutoRetainer		關閉此視窗，不載入 AutoRetainer	
 1e688cb441	AutoRetainer/UI/Windows/SingletonNotifyWindow.cs	27	translate	P1	Learn how to properly run 2 or more game instances		了解如何正確執行 2 個以上的遊戲程式	
