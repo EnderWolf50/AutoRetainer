@@ -71,7 +71,16 @@ internal unsafe class AutoRetainerWindow : Window
         {
             if(time.Days > 0)
             {
-                return $"Session expires in {time.Days} day{(time.Days == 1 ? "" : "s")}" + (time.Hours > 0 ? $" {time.Hours} hours" : "");
+                if(time.Hours > 0)
+                {
+                    return time.Days == 1
+                        ? Loc.F("Session expires in {0} day {1} hours", time.Days, time.Hours)
+                        : Loc.F("Session expires in {0} days {1} hours", time.Days, time.Hours);
+                }
+
+                return time.Days == 1
+                    ? Loc.F("Session expires in {0} day", time.Days)
+                    : Loc.F("Session expires in {0} days", time.Days);
             }
             else
             {

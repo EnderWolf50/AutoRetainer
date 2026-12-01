@@ -50,7 +50,7 @@ internal class MultiModeOverlay : Window
             }
             else
             {
-                ImGuiEx.Text($"loading bailoutTitleRestart.png");
+                ImGuiEx.Text(Loc.F("loading {0}", "bailoutTitleRestart.png"));
             }
             ImGui.SameLine();
         }
@@ -77,7 +77,7 @@ internal class MultiModeOverlay : Window
             }
             else
             {
-                ImGuiEx.Text($"loading timer.png");
+                ImGuiEx.Text(Loc.F("loading {0}", "timer.png"));
             }
             ImGui.SameLine();
         }
@@ -103,7 +103,7 @@ internal class MultiModeOverlay : Window
             }
             else
             {
-                ImGuiEx.Text($"loading multi.png");
+                ImGuiEx.Text(Loc.F("loading {0}", "multi.png"));
             }
             ImGui.SameLine();
         }
@@ -129,7 +129,7 @@ internal class MultiModeOverlay : Window
             }
             else
             {
-                ImGuiEx.Text($"loading multi.png");
+                ImGuiEx.Text(Loc.F("loading {0}", "multi.png"));
             }
             ImGui.SameLine();
         }
@@ -153,7 +153,7 @@ internal class MultiModeOverlay : Window
             }
             else
             {
-                ImGuiEx.Text($"loading bellalert.png");
+                ImGuiEx.Text(Loc.F("loading {0}", "bellalert.png"));
             }
             ImGui.SameLine();
         }
@@ -179,7 +179,7 @@ internal class MultiModeOverlay : Window
             }
             else
             {
-                ImGuiEx.Text($"loading multi.png");
+                ImGuiEx.Text(Loc.F("loading {0}", "multi.png"));
             }
             ImGui.SameLine();
         }
@@ -206,7 +206,7 @@ internal class MultiModeOverlay : Window
             }
             else
             {
-                ImGuiEx.Text($"loading Night.png");
+                ImGuiEx.Text(Loc.F("loading {0}", "Night.png"));
             }
             ImGui.SameLine();
         }
@@ -232,7 +232,7 @@ internal class MultiModeOverlay : Window
             }
             else
             {
-                ImGuiEx.Text($"loading submarine.png");
+                ImGuiEx.Text(Loc.F("loading {0}", "submarine.png"));
             }
             ImGui.SameLine();
         }
@@ -258,7 +258,7 @@ internal class MultiModeOverlay : Window
             }
             else
             {
-                ImGuiEx.Text($"loading bell.png");
+                ImGuiEx.Text(Loc.F("loading {0}", "bell.png"));
             }
             ImGui.SameLine();
         }
@@ -285,7 +285,7 @@ internal class MultiModeOverlay : Window
             }
             else
             {
-                ImGuiEx.Text($"loading notify.png");
+                ImGuiEx.Text(Loc.F("loading {0}", "notify.png"));
             }
             ImGui.SameLine();
         }
@@ -303,7 +303,7 @@ internal class MultiModeOverlay : Window
                     }
                     else
                     {
-                        ImGuiEx.Text($"loading wait.png");
+                        ImGuiEx.Text(Loc.F("loading {0}", "wait.png"));
                     }
                     ImGui.SameLine();
                 }
@@ -316,7 +316,7 @@ internal class MultiModeOverlay : Window
                     }
                     else
                     {
-                        ImGuiEx.Text($"loading wait.png");
+                        ImGuiEx.Text(Loc.F("loading {0}", "wait.png"));
                     }
                     ImGui.SameLine();
                 }

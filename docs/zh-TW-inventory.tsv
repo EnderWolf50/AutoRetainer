@@ -92,17 +92,17 @@ f965fb7241	AutoRetainer/AutoRetainer.cs	450	log	-	External removal from soft ven
 19853e8ddd	AutoRetainer/AutoRetainer.cs	475	preserve	-	set			
 2fa1f173ae	AutoRetainer/AutoRetainer.cs	479	preserve	-	 			
 1a2efa3715	AutoRetainer/AutoRetainer.cs	480	preserve	-	 			
-582039e932	AutoRetainer/AutoRetainer.cs	481	translate	P2	Attempting to set {0}={1}			
-d6fdce8e9b	AutoRetainer/AutoRetainer.cs	485	translate	P2	Set bool {0}={1}			
-f14945bf9c	AutoRetainer/AutoRetainer.cs	490	translate	P2	Set int {0}={1}			
-dc62d7d575	AutoRetainer/AutoRetainer.cs	495	translate	P2	Set uint {0}={1}			
-1db4ccfa1f	AutoRetainer/AutoRetainer.cs	500	translate	P2	Set float {0}={1}			
-ea02a98c61	AutoRetainer/AutoRetainer.cs	505	translate	P2	Set double {0}={1}			
-1aa71f0804	AutoRetainer/AutoRetainer.cs	510	translate	P2	Set nint {0}={1}			
-d1df5e1b4f	AutoRetainer/AutoRetainer.cs	515	translate	P2	Set long {0}={1}			
-72bd291ed9	AutoRetainer/AutoRetainer.cs	520	translate	P2	Set ulong {0}={1}			
-a682cf63c0	AutoRetainer/AutoRetainer.cs	525	translate	P2	Set string {0}={1}			
-459d134859	AutoRetainer/AutoRetainer.cs	530	translate	P2	Set enum {0}={1}			
+582039e932	AutoRetainer/AutoRetainer.cs	481	log	-	Attempting to set {0}={1}			DuoLog.Information diagnostic.
+d6fdce8e9b	AutoRetainer/AutoRetainer.cs	485	log	-	Set bool {0}={1}			DuoLog.Information diagnostic.
+f14945bf9c	AutoRetainer/AutoRetainer.cs	490	log	-	Set int {0}={1}			DuoLog.Information diagnostic.
+dc62d7d575	AutoRetainer/AutoRetainer.cs	495	log	-	Set uint {0}={1}			DuoLog.Information diagnostic.
+1db4ccfa1f	AutoRetainer/AutoRetainer.cs	500	log	-	Set float {0}={1}			DuoLog.Information diagnostic.
+ea02a98c61	AutoRetainer/AutoRetainer.cs	505	log	-	Set double {0}={1}			DuoLog.Information diagnostic.
+1aa71f0804	AutoRetainer/AutoRetainer.cs	510	log	-	Set nint {0}={1}			DuoLog.Information diagnostic.
+d1df5e1b4f	AutoRetainer/AutoRetainer.cs	515	log	-	Set long {0}={1}			DuoLog.Information diagnostic.
+72bd291ed9	AutoRetainer/AutoRetainer.cs	520	log	-	Set ulong {0}={1}			DuoLog.Information diagnostic.
+a682cf63c0	AutoRetainer/AutoRetainer.cs	525	log	-	Set string {0}={1}			DuoLog.Information diagnostic.
+459d134859	AutoRetainer/AutoRetainer.cs	530	log	-	Set enum {0}={1}			DuoLog.Information diagnostic.
 6c69c32476	AutoRetainer/AutoRetainer.cs	574	log	-	Retainer {0} current venture={1}	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0		
 348323c6c5	AutoRetainer/AutoRetainer.cs	582	log	-	Last venture ID reset	ID=編號#Addon:1897:0		
 d438dc48df	AutoRetainer/AutoRetainer.cs	588	preserve	-	CheckHTweaks			
@@ -3846,7 +3846,7 @@ b4c6248ded	AutoRetainer/Modules/Voyage/VoyageCalculator/Build.cs	354	preserve	-	
 3314a5d56b	AutoRetainer/Modules/Voyage/VoyageCalculator/Build.cs	356	translate	P1	Unknown		未知	
 f241d991d8	AutoRetainer/Modules/Voyage/VoyageCalculator/Calculator.cs	31	log	-	Starting to get best path for map {0}			
 89b6ff105a	AutoRetainer/Modules/Voyage/VoyageCalculator/Calculator.cs	119	log	-	Error calculating best path			
-cf517f7a75	AutoRetainer/Modules/Voyage/VoyageCalculator/CurrentSubmarine.cs	59	translate	P2	Map {0}: {1}, {2}, {3} / 	Map=地圖#Addon:467:0;Map=伽馬修正#Addon:4039:0;Map=航海圖#Addon:7018:0;Map=打開地圖#Addon:16932:0		
+cf517f7a75	AutoRetainer/Modules/Voyage/VoyageCalculator/CurrentSubmarine.cs	59	log	-	Map {0}: {1}, {2}, {3} / 	Map=地圖#Addon:467:0;Map=伽馬修正#Addon:4039:0;Map=航海圖#Addon:7018:0;Map=打開地圖#Addon:16932:0		DuoLog.Information diagnostic.
 f454659a88	AutoRetainer/Modules/Voyage/VoyageCalculator/CurrentSubmarine.cs	59	preserve	-	{0}/{1}			
 b60bf2fed0	AutoRetainer/Modules/Voyage/VoyageCalculator/SubmarineExplorationPretty.cs	39	preserve	-	[{0}] 			
 8a7ff42d23	AutoRetainer/Modules/Voyage/VoyageCalculator/WaitOverlay.cs	5	preserve	-	WaitOverlay			
@@ -4225,45 +4225,44 @@ c1e5f4065c	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	38	translate	P1	Open
 90b20f3346	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	58	preserve	-	 [{0}]			
 1eb91d7cf3	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	58	preserve	-				
 0da0033c49	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	60	preserve	-	{0} {1}{2} | {3}			
-811b4a2cc9	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	74	translate	P1	Session expires in {0} day{1}			not wrapped: the {1} hole is an English plural suffix
-b5b30b2f05	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	74	preserve	-				
-98fae0bf8f	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	74	preserve	-	s			
-f5d50885a9	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	74	translate	P1	 {0} hours			not wrapped: appended to the plural-suffix message above
-f4ca85272e	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	74	preserve	-				
-896aabaaaf	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	80	translate	P1	Session expires in {0} hours		工作階段將於 {0} 小時後到期	glossary: session=工作階段
-bbe893d288	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	84	translate	P1	Session expires in less than an hour		工作階段將於一小時內到期	glossary: session=工作階段
-2177ff9593	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	90	translate	P1	Session expired		工作階段已到期	glossary: session=工作階段
-60c60d3f94	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	101	translate	P1	Disclaimer		免責聲明	
-2a0ce1e14b	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	102	translate	P1	Please note that using AutoRetainer for RMT purposes is strictly prohibited. 		請注意，嚴禁將 AutoRetainer 用於 RMT 目的。	
-3cc467e007	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	103	translate	P1	To avoid unnecessary consequences please follow these rules when using AutoRetainer:		為避免不必要的後果，使用 AutoRetainer 時請遵守以下規則：	
-0f6a3c1a7a	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	104	translate	P1	1. Do not acknowledge your use of AutoRetainer in game chat;		1. 不要在遊戲聊天中承認你使用 AutoRetainer；	
-5147fbbb1d	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	105	translate	P1	2. Do not leave AutoRetainer unattended for prolonged period of time;		2. 不要長時間放著 AutoRetainer 無人看管；	
-cc402b4f94	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	106	translate	P1	3. Ensure that your total playing+AutoRetainer usage time does not exceeds 16 hours per day; ensure that periods of inactivity exist between your retainer/submersible checking routine;		3. 確保你每天的遊玩加上 AutoRetainer 使用時間總計不超過 16 小時；確保你檢查僱員/潛水艇的例行流程之間有閒置時段；	
-f123808d0a	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	107	translate	P1	4. Never reply back to players that are trying to do so-called bot checks by trading or chatting with you; instead, blacklist these players immediately;		4. 永遠不要回覆試圖透過交易或聊天進行所謂機器人檢查的玩家；應立即將這些玩家加入黑名單；	
-1f9907c759	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	108	translate	P1	5. If questioned by game master, always claim that you are doing all actions manually and never admit plugin usage.	Game Master=遊戲管理員#OnlineStatus:2:6;plugin=插件#glossary	5. 若被遊戲管理員詢問，請一律表示所有動作都是手動進行，絕不承認使用插件。	
-5d802bf6e6	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	109	translate	P1	Failure to follow these guidelines may put your account at risk.	!Failure=失敗#Addon:3204:0	未遵守這些準則可能使你的帳號面臨風險。	rejected Failure: prose
-622e43bc89	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	110	translate	P1	You may not use AutoRetainer for Real Money Trading or other commercial purposes. No support will be provided if you are using it for these purposes.		你不得將 AutoRetainer 用於現實貨幣交易或其他商業目的。若用於這些目的，將不提供任何支援。	
-61c773700e	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	113	translate	P1	Accept and continue		接受並繼續	
-f82a44fedf	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	129	translate	P1	Enable {0}		啟用 {0}	
-ee6d067977	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	144	translate	P1	Deployables		飛空艇/潛水艇	glossary: deployables=飛空艇/潛水艇
-9f7a26c715	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	149	translate	P1	MultiMode controls this option. Hold CTRL to override.	Hold=按住#Addon:7793:0;Hold=保留#Addon:8136:0	此選項由 MultiMode 控制。按住 CTRL 可覆寫。	
-336eca6d40	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	155	translate	P1	Paused		已暫停	
-8005a4f3c3	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	159	preserve	-	Multi			
-f83723a174	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	167	preserve	-	Night			
-1a48a54a7a	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	176	internal-id	-				
-9f8d7aec2b	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	181	translate	P1	Reset counters		重設計數器	
-3e8537db42	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	191	translate	P1	Plugin operation is suppressed by other plugin.	plugin=插件#glossary	其他插件已阻止此插件運作。	
-14325b79cc	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	193	translate	P1	Cancel		取消	
-000ba74d51	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	202	translate	P1	Abort {0} tasks		中止 {0} 項工作	
-88d8111de2	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	209	internal-id	-	tabbar			
-cb516eacc5	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	210	translate	P1	Retainers		僱員	
-f33fd02ca9	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	211	translate	P1	Deployables		飛空艇/潛水艇	glossary: deployables=飛空艇/潛水艇
-7114807f9a	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	212	translate	P1	Troubleshooting		疑難排解	
-d330cefdac	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	213	translate	P1	Statistics		統計	
-fc7ac90bef	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	214	translate	P1	About		關於	
-a6169a0f99	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	230	translate	P1	Ventures	Ventures=僱員探險#Addon:2330:0;Ventures=探險詳情#Addon:2343:0;Ventures=探險幣#Addon:5755:0	僱員探險	
-1070377d8b	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	230	preserve	-	Gil	Gil=Gil#Addon:830:0;Gil=費用#Addon:6871:0		
-ecd689549e	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	230	translate	P1	FC Data		公會資料	
+f7b9a3e1d3	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	77	translate	P0	Session expires in {0} day {1} hours		工作階段將在 {0} 天 {1} 小時後到期	
+1506b9f780	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	78	translate	P0	Session expires in {0} days {1} hours		工作階段將在 {0} 天 {1} 小時後到期	
+8d5fc77ac3	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	82	translate	P0	Session expires in {0} day		工作階段將在 {0} 天後到期	
+3a2296c220	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	83	translate	P0	Session expires in {0} days		工作階段將在 {0} 天後到期	
+896aabaaaf	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	89	translate	P1	Session expires in {0} hours		工作階段將於 {0} 小時後到期	glossary: session=工作階段
+bbe893d288	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	93	translate	P1	Session expires in less than an hour		工作階段將於一小時內到期	glossary: session=工作階段
+2177ff9593	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	99	translate	P1	Session expired		工作階段已到期	glossary: session=工作階段
+60c60d3f94	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	110	translate	P1	Disclaimer		免責聲明	
+2a0ce1e14b	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	111	translate	P1	Please note that using AutoRetainer for RMT purposes is strictly prohibited. 		請注意，嚴禁將 AutoRetainer 用於 RMT 目的。	
+3cc467e007	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	112	translate	P1	To avoid unnecessary consequences please follow these rules when using AutoRetainer:		為避免不必要的後果，使用 AutoRetainer 時請遵守以下規則：	
+0f6a3c1a7a	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	113	translate	P1	1. Do not acknowledge your use of AutoRetainer in game chat;		1. 不要在遊戲聊天中承認你使用 AutoRetainer；	
+5147fbbb1d	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	114	translate	P1	2. Do not leave AutoRetainer unattended for prolonged period of time;		2. 不要長時間放著 AutoRetainer 無人看管；	
+cc402b4f94	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	115	translate	P1	3. Ensure that your total playing+AutoRetainer usage time does not exceeds 16 hours per day; ensure that periods of inactivity exist between your retainer/submersible checking routine;		3. 確保你每天的遊玩加上 AutoRetainer 使用時間總計不超過 16 小時；確保你檢查僱員/潛水艇的例行流程之間有閒置時段；	
+f123808d0a	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	116	translate	P1	4. Never reply back to players that are trying to do so-called bot checks by trading or chatting with you; instead, blacklist these players immediately;		4. 永遠不要回覆試圖透過交易或聊天進行所謂機器人檢查的玩家；應立即將這些玩家加入黑名單；	
+1f9907c759	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	117	translate	P1	5. If questioned by game master, always claim that you are doing all actions manually and never admit plugin usage.	Game Master=遊戲管理員#OnlineStatus:2:6;plugin=插件#glossary	5. 若被遊戲管理員詢問，請一律表示所有動作都是手動進行，絕不承認使用插件。	
+5d802bf6e6	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	118	translate	P1	Failure to follow these guidelines may put your account at risk.	!Failure=失敗#Addon:3204:0	未遵守這些準則可能使你的帳號面臨風險。	rejected Failure: prose
+622e43bc89	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	119	translate	P1	You may not use AutoRetainer for Real Money Trading or other commercial purposes. No support will be provided if you are using it for these purposes.		你不得將 AutoRetainer 用於現實貨幣交易或其他商業目的。若用於這些目的，將不提供任何支援。	
+61c773700e	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	122	translate	P1	Accept and continue		接受並繼續	
+f82a44fedf	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	138	translate	P1	Enable {0}		啟用 {0}	
+ee6d067977	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	153	translate	P1	Deployables		飛空艇/潛水艇	glossary: deployables=飛空艇/潛水艇
+9f7a26c715	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	158	translate	P1	MultiMode controls this option. Hold CTRL to override.	Hold=按住#Addon:7793:0;Hold=保留#Addon:8136:0	此選項由 MultiMode 控制。按住 CTRL 可覆寫。	
+336eca6d40	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	164	translate	P1	Paused		已暫停	
+8005a4f3c3	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	168	preserve	-	Multi			
+f83723a174	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	176	preserve	-	Night			
+1a48a54a7a	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	185	internal-id	-				
+9f8d7aec2b	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	190	translate	P1	Reset counters		重設計數器	
+3e8537db42	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	200	translate	P1	Plugin operation is suppressed by other plugin.	plugin=插件#glossary	其他插件已阻止此插件運作。	
+14325b79cc	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	202	translate	P1	Cancel		取消	
+000ba74d51	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	211	translate	P1	Abort {0} tasks		中止 {0} 項工作	
+88d8111de2	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	218	internal-id	-	tabbar			
+cb516eacc5	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	219	translate	P1	Retainers		僱員	
+f33fd02ca9	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	220	translate	P1	Deployables		飛空艇/潛水艇	glossary: deployables=飛空艇/潛水艇
+7114807f9a	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	221	translate	P1	Troubleshooting		疑難排解	
+d330cefdac	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	222	translate	P1	Statistics		統計	
+fc7ac90bef	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	223	translate	P1	About		關於	
+a6169a0f99	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	239	translate	P1	Ventures	Ventures=僱員探險#Addon:2330:0;Ventures=探險詳情#Addon:2343:0;Ventures=探險幣#Addon:5755:0	僱員探險	
+1070377d8b	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	239	preserve	-	Gil	Gil=Gil#Addon:830:0;Gil=費用#Addon:6871:0		
+ecd689549e	AutoRetainer/UI/MainWindow/AutoRetainerWindow.cs	239	translate	P1	FC Data		公會資料	
 66989bb133	AutoRetainer/UI/MainWindow/MultiModeTab/CharaConfig.cs	14	translate	P1	General Character Specific Settings	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0	角色專屬一般設定	
 a685376781	AutoRetainer/UI/MainWindow/MultiModeTab/CharaConfig.cs	22	translate	P1	Retainers		僱員	
 a8e67244c5	AutoRetainer/UI/MainWindow/MultiModeTab/CharaConfig.cs	24	translate	P1	Automatic Grand Company Expert Delivery:	Grand Company=軍隊#Addon:337:0;Grand Company=大國防聯軍#ContentType:11:0;Grand Company=參加軍隊#CustomTalk:720942:64;Expert Delivery=籌備稀有品#Addon:4574:0	自動軍隊籌備稀有品：	
@@ -5722,7 +5721,8 @@ a8624f937b	AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeFPSLimiter.cs	20	tran
 42baf1a596	AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeFPSLimiter.cs	21	translate	P1	Limiter active only when shutdown timer is set		僅在設定關閉計時器時啟用限制器	
 794b906bd4	AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeLockout.cs	6	translate	P1	Multi Mode/Region Lock	Region=區域#Addon:870:0	Multi Mode/區域鎖定	
 b3af86dd55	AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeLockout.cs	12	translate	P1	For		持續	
-c391bcba7c	AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeLockout.cs	15	translate	P2	hours...			
+c391bcba7c	AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeLockout.cs	15	translate	P1	hours...		小時…	
+99835029b0	AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeLockout.cs	15	internal-id	-				
 421dec2e0b	AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeLockout.cs	18	translate	P1	...do not log into {0} region		……不要登入 {0} 區域	
 009a6b51cc	AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeLockout.cs	23	translate	P1	Remove all locks		移除所有鎖定	
 15f6bc2e35	AutoRetainer/UI/NeoUI/MultiModeEntries/MultiModeRetainers.cs	4	translate	P1	Multi Mode/Retainers		Multi Mode/僱員	
@@ -5835,63 +5835,75 @@ dd2403b2bc	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	34	preserve	-	res
 f88a3ba2b0	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	34	preserve	-	bailoutTitleRestart.png			
 ee636b8043	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	42	preserve	-	/ays			
 6b8cdf34fc	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	48	translate	P1	AutoRetainer was requested to temporarily wait for valid character on login screen. \nLeft click - open AutoRetainer. \nRight click - abort.		AutoRetainer 已被要求在登入畫面暫時等待有效的角色。\n左鍵點擊 - 開啟 AutoRetainer。\n右鍵點擊 - 中止。	
-cb29253f54	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	53	preserve	-	loading bailoutTitleRestart.png			
+68dd789e98	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	53	translate	P1	loading {0}		正在載入 {0}	
+467eccc5a2	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	53	preserve	-	bailoutTitleRestart.png			
 9fbc979ddb	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	60	preserve	-	res			
 3e5bd9c3f7	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	60	preserve	-	timer.png			
 897ef48f0e	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	68	preserve	-	/ays			
 ea283cd5fa	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	75	translate	P1	A shutdown timer is set.\nShutting down in {0}\nForce shutdown in {1} \nLeft click - open AutoRetainer. \nRight click - clear timer.		已設定關閉計時器。\n將於 {0} 後關閉\n將於 {1} 後強制關閉\n左鍵點擊 - 開啟 AutoRetainer。\n右鍵點擊 - 清除計時器。	
-c39dc1a81a	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	80	preserve	-	loading timer.png			
+38cd6801fc	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	80	translate	P1	loading {0}		正在載入 {0}	
+24f4a1b90b	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	80	preserve	-	timer.png			
 c7cab13f7c	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	87	preserve	-	res			
 6cf89cf1a5	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	87	preserve	-	processing.png			
 70562d1da5	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	95	preserve	-	/ays			
 172b70dd6b	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	101	translate	P1	AutoRetainer is in postprocessing. \nLeft click - open AutoRetainer. \nRight click - abort.		AutoRetainer 正在進行後續處理。\n左鍵點擊 - 開啟 AutoRetainer。\n右鍵點擊 - 中止。	
-ff331eab8a	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	106	preserve	-	loading multi.png			
+8672d0dc64	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	106	translate	P1	loading {0}		正在載入 {0}	
+33755d6265	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	106	preserve	-	multi.png			
 3cf8bead91	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	113	preserve	-	res			
 5bc7f4b8dc	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	113	preserve	-	processing.png			
 65a9589deb	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	121	preserve	-	/ays			
 3bf0a1abb5	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	127	translate	P1	AutoRetainer is processing tasks. \nLeft click - open AutoRetainer. \nRight click - abort.		AutoRetainer 正在處理工作。\n左鍵點擊 - 開啟 AutoRetainer。\n右鍵點擊 - 中止。	
-1355f37c05	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	132	preserve	-	loading multi.png			
+501442b9ea	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	132	translate	P1	loading {0}		正在載入 {0}	
+dacf5944a6	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	132	preserve	-	multi.png			
 858c04463c	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	139	preserve	-	res			
 40af15cb3c	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	139	preserve	-	bellalert.png			
 7cd3d85c20	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	147	preserve	-	/ays			
 8074a10cb1	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	149	translate	P1	RetainerSense is active. \nLeft click - open AutoRetainer.		RetainerSense 已啟用。\n左鍵點擊 - 開啟 AutoRetainer。	
 26bb443daa	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	152	preserve	-				
-fd1003abfb	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	156	preserve	-	loading bellalert.png			
+25a7be21b0	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	156	translate	P1	loading {0}		正在載入 {0}	
+fc771a7337	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	156	preserve	-	bellalert.png			
 3b3739fa17	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	163	preserve	-	res			
-33755d6265	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	163	preserve	-	multi.png			
+96ab735e99	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	163	preserve	-	multi.png			
 573299233d	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	171	preserve	-	/ays			
 40a5f6a4b5	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	177	translate	P1	MultiMode enabled. \nLeft click - open AutoRetainer. \nRight click - disable Multi Mode.		MultiMode 已啟用。\n左鍵點擊 - 開啟 AutoRetainer。\n右鍵點擊 - 停用 Multi Mode。	
-4bb69ee58c	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	182	preserve	-	loading multi.png			
+1d0edb887b	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	182	translate	P1	loading {0}		正在載入 {0}	
+607f2c21d0	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	182	preserve	-	multi.png			
 53434d19ab	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	189	preserve	-	res			
 d99a567d85	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	189	preserve	-	Night.png			
 b0510d253c	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	197	preserve	-	/ays			
 eddb9a1f14	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	204	translate	P1	Night mode enabled. \nLeft click - open AutoRetainer. \nRight click - disable.		Night mode 已啟用。\n左鍵點擊 - 開啟 AutoRetainer。\n右鍵點擊 - 停用。	
-1d873d355d	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	209	preserve	-	loading Night.png			
+6ad7b07c81	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	209	translate	P1	loading {0}		正在載入 {0}	
+c2d003c9a7	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	209	preserve	-	Night.png			
 985171c311	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	216	preserve	-	res			
 7fbbaa99a6	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	216	preserve	-	submarine.png			
 4d973c70ac	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	224	preserve	-	/ays			
 5c5702ef71	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	230	translate	P1	Submarine module enabled. \nLeft click - open AutoRetainer. \nRight click - disable submarine module.		潛水艇模組已啟用。\n左鍵點擊 - 開啟 AutoRetainer。\n右鍵點擊 - 停用潛水艇模組。	
-9f36433f33	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	235	preserve	-	loading submarine.png			
+a762754788	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	235	translate	P1	loading {0}		正在載入 {0}	
+50cba79707	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	235	preserve	-	submarine.png			
 13da29297e	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	242	preserve	-	res			
 29c13ec900	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	242	preserve	-	bellcrossed.png			
 46002ebf66	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	242	preserve	-	bell.png			
 8a3b92fd03	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	250	preserve	-	/ays			
 a7e135e5b0	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	256	translate	P1	AutoRetainer enabled. \nLeft click - open AutoRetainer. \nRight click - disable AutoRetainer.		AutoRetainer 已啟用。\n左鍵點擊 - 開啟 AutoRetainer。\n右鍵點擊 - 停用 AutoRetainer。	
-5ad8bc60b4	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	261	preserve	-	loading bell.png			
+d6376120c9	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	261	translate	P1	loading {0}		正在載入 {0}	
+47402e6c67	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	261	preserve	-	bell.png			
 8682bb493c	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	268	preserve	-	res			
 bb4ed0f0bd	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	268	preserve	-	notify.png			
 641cf6c48a	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	277	preserve	-	/ays			
 aae9e74b63	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	283	translate	P1	Some retainers completed their ventures. \nLeft click - open AutoRetainer;\nRight click - dismiss.		部分僱員已完成探險。\n左鍵點擊 - 開啟 AutoRetainer；\n右鍵點擊 - 關閉通知。	
-5563718a9a	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	288	preserve	-	loading notify.png			
+70dc74d3f4	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	288	translate	P1	loading {0}		正在載入 {0}	
+7d2e86b36b	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	288	preserve	-	notify.png			
 065c5971ed	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	295	internal-id	-	Status			
 7c886482f6	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	299	preserve	-	res			
 235388b560	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	299	preserve	-	wait.png			
 e878779257	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	302	translate	P1	Wait for all deployables is globally enabled.		已全域啟用等待所有飛空艇/潛水艇。	glossary: deployables=飛空艇/潛水艇
-4cb6666316	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	306	preserve	-	loading wait.png			
+9e3fb39b1e	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	306	translate	P1	loading {0}		正在載入 {0}	
+f67a58a8bd	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	306	preserve	-	wait.png			
 cfc96b5647	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	312	preserve	-	res			
-f67a58a8bd	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	312	preserve	-	wait.png			
+0e609d8e26	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	312	preserve	-	wait.png			
 5c249369be	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	315	translate	P1	Wait for all deployables is enabled for this character.		已為此角色啟用等待所有飛空艇/潛水艇。	glossary: deployables=飛空艇/潛水艇
-30e68ff6be	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	319	preserve	-	loading wait.png			
+a938377f5d	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	319	translate	P1	loading {0}		正在載入 {0}	
+9a763d0c74	AutoRetainer/UI/Overlays/MultiModeOverlay.cs	319	preserve	-	wait.png			
 c8d76d9be3	AutoRetainer/UI/Overlays/RetainerListOverlay.cs	16	translate	P0	AutoRetainer retainerlist overlay	overlay=覆蓋層#glossary	AutoRetainer 僱員清單覆蓋層	
 9f7e90e8e8	AutoRetainer/UI/Overlays/RetainerListOverlay.cs	26	preserve	-	RetainerList			
 8695ed6952	AutoRetainer/UI/Overlays/RetainerListOverlay.cs	47	translate	P1	Enable AutoRetainer		啟用 AutoRetainer	
@@ -6197,5 +6209,5 @@ ac7ec7d97e	AutoRetainer/UiHelpers/FreeCompanyCreditShop.cs	15	preserve	-
 210319ddcf	AutoRetainer/UiHelpers/ReaderFreeCompanyCreditShop.cs	40	preserve	-	, 			
 ab93b02bfd	VentureOverrideTest.cs	19	preserve	-	AutoRetainer.OnSendRetainerToVenture			
 57d6aaabc5	VentureOverrideTest.cs	24	preserve	-	AutoRetainer.OnSendRetainerToVenture			
-c417ca51c6	VentureOverrideTest.cs	29	translate	P2	{0} is about to be sent to venture!			
+c417ca51c6	VentureOverrideTest.cs	29	log	-	{0} is about to be sent to venture!			DuoLog.Information diagnostic.
 61e8cfbeb2	VentureOverrideTest.cs	31	preserve	-	AutoRetainer.SetVenture			
