@@ -5986,38 +5986,58 @@ d3924126b7	AutoRetainer/UI/UIUtils.cs	13	preserve	-	dsel{0}
 6236a80e3b	AutoRetainer/UI/UIUtils.cs	13	preserve	-	dsel{0}			
 ea598d3251	AutoRetainer/UI/UIUtils.cs	15	internal-id	-				
 706b33aa07	AutoRetainer/UI/UIUtils.cs	15	translate	P1	Add Entries...		新增項目……	
-ba7c6904f5	AutoRetainer/UI/UIUtils.cs	74	translate	P1	Multi Mode		多角色模式	
-1a05c9a251	AutoRetainer/UI/UIUtils.cs	80	internal-id	-				
-cc8e55a1dc	AutoRetainer/UI/UIUtils.cs	80	translate	P1	Search characters...		搜尋角色……	
-9bc6e19b36	AutoRetainer/UI/UIUtils.cs	80	preserve	-	SearchChara			
-ba44773516	AutoRetainer/UI/UIUtils.cs	89	preserve	-				
-ba5ae2c204	AutoRetainer/UI/UIUtils.cs	91	translate	P1	Visiting another data center. Right click to clear this status.	Data Center=全部#Addon:10890:0;Data Center=DC#Lobby:802:3	正在拜訪其他 DC。右鍵點擊以清除此狀態。	
-002caeb0fc	AutoRetainer/UI/UIUtils.cs	109	translate	P1	Free company house is not registered in Lifestream	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0	公會房屋未在 Lifestream 中登記	
-b520a026f3	AutoRetainer/UI/UIUtils.cs	113	translate	P1	Free company house is registered in Lifestream but path to entrance is not set	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0	公會房屋已在 Lifestream 中登記，但未設定通往入口的路徑	
-7360c6d09e	AutoRetainer/UI/UIUtils.cs	116	preserve	-				
-3ec4150eb8	AutoRetainer/UI/UIUtils.cs	118	translate	P1	Free company house is registered in Lifestream and path is set. You will be teleported to Free company house for resending Deployables. If enabled, you will be teleported to Free company house for resending retainers as well.\nAddress: {0}, ward {1}, plot {2}	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0	公會房屋已在 Lifestream 中登記且已設定路徑。你會被傳送至公會房屋以重新派出飛空艇/潛水艇。若已啟用，也會被傳送至公會房屋以重新派遣僱員。\n地址：{0}，{1} 區，{2} 號	glossary: deployables=飛空艇/潛水艇
-24e8783306	AutoRetainer/UI/UIUtils.cs	126	translate	P1	Private house is not registered in Lifestream.		個人房屋未在 Lifestream 中登記。	
-e7d7b523ca	AutoRetainer/UI/UIUtils.cs	130	translate	P1	Private house is registered in Lifestream but path to entrance is not set.		個人房屋已在 Lifestream 中登記，但未設定通往入口的路徑。	
-6d78a7f6a9	AutoRetainer/UI/UIUtils.cs	133	preserve	-				
-9f4220be65	AutoRetainer/UI/UIUtils.cs	135	translate	P1	Private house is registered in Lifestream and path is set. You will be teleported to Private house for resending Retainers.\nAddress: {0}, ward {1}, plot {2}		個人房屋已在 Lifestream 中登記且已設定路徑。你會被傳送至個人房屋以重新派遣僱員。\n地址：{0}，{1} 區，{2} 號	
-7b2df1d5c3	AutoRetainer/UI/UIUtils.cs	147	translate	P1	Shared estate is not registered in Lifestream.	shared estate=共用房屋#glossary	共用房屋未在 Lifestream 中登記。	
-8d9583932c	AutoRetainer/UI/UIUtils.cs	151	translate	P1	Shared estate is registered in Lifestream but path to entrance is not set.	shared estate=共用房屋#glossary	共用房屋已在 Lifestream 中登記，但未設定通往入口的路徑。	
-d45cebac7c	AutoRetainer/UI/UIUtils.cs	156	translate	P1	Can only display shared estate information while player is logged in	shared estate=共用房屋#glossary	只有在玩家已登入時才能顯示共用房屋資訊	
-d11c185b17	AutoRetainer/UI/UIUtils.cs	160	preserve	-				
-b64546af36	AutoRetainer/UI/UIUtils.cs	160	preserve	-				
-5a7ef525e1	AutoRetainer/UI/UIUtils.cs	162	translate	P1	Shared estate is registered in Lifestream and path is set. You will be teleported to Shared estate for resending Retainers.\nAddress: {0}, ward {1}, plot {2}	shared estate=共用房屋#glossary	共用房屋已在 Lifestream 中登記且已設定路徑。你會被傳送至共用房屋以重新派遣僱員。\n地址：{0}，{1} 區，{2} 號	
-d499e938e3	AutoRetainer/UI/UIUtils.cs	181	preserve	-	      			
-0dc138817d	AutoRetainer/UI/UIUtils.cs	191	preserve	-	▲...			
-5e19490a33	AutoRetainer/UI/UIUtils.cs	202	preserve	-	...			
-7f1333797a	AutoRetainer/UI/UIUtils.cs	213	translate	P1	Unlimited	Unlimited=無限制#Addon:8240:0	無限制	
-add68ad035	AutoRetainer/UI/UIUtils.cs	229	translate	P1	+ right click		+ 右鍵點擊	
-93487e41d8	AutoRetainer/UI/UIUtils.cs	237	preserve	-	{0}:			
-93d96d724b	AutoRetainer/UI/UIUtils.cs	241	internal-id	-				
-68d62cedf8	AutoRetainer/UI/UIUtils.cs	241	preserve	-	{0}			
-1b15a8a1f1	AutoRetainer/UI/UIUtils.cs	245	translate	P1	Now press new key...		請按下新按鍵……	
-a330b7512e	AutoRetainer/UI/UIUtils.cs	259	translate	P1	Auto-detect new key		自動偵測新按鍵	
-5677dd9a3b	AutoRetainer/UI/UIUtils.cs	263	translate	P1	Select key manually:		手動選擇按鍵：	
-037a818f60	AutoRetainer/UI/UIUtils.cs	265	internal-id	-				
+572f097a6a	AutoRetainer/UI/UIUtils.cs	54	translate	P1	Ventures	Ventures=僱員探險#Addon:2330:0;Ventures=探險詳情#Addon:2343:0;Ventures=探險幣#Addon:5755:0	僱員探險	
+2fddd8f5df	AutoRetainer/UI/UIUtils.cs	55	translate	P1	Inventory Slots	Inventory=物品#Addon:520:0;Inventory=打開物品欄#Addon:1386:0;Inventory=所持數量#Addon:3472:0;Inventory=背包#Addon:12209:0;Inventory=持有數量#Addon:12564:0;Inventory=道具#Addon:12584:0	背包格數	
+0221676127	AutoRetainer/UI/UIUtils.cs	56	translate	P1	Region JP	Region=區域#Addon:870:0	區域 JP	
+9806d0a5ff	AutoRetainer/UI/UIUtils.cs	57	translate	P1	Region NA	Region=區域#Addon:870:0	區域 NA	
+298f673f55	AutoRetainer/UI/UIUtils.cs	58	translate	P1	Region EU	Region=區域#Addon:870:0	區域 EU	
+564af28731	AutoRetainer/UI/UIUtils.cs	59	translate	P1	Region OC	Region=區域#Addon:870:0	區域 OC	
+85abccf881	AutoRetainer/UI/UIUtils.cs	60	translate	P1	World	World=伺服器#glossary	伺服器	
+1b19f96a40	AutoRetainer/UI/UIUtils.cs	61	translate	P1	DataCenter		DC	
+2005510288	AutoRetainer/UI/UIUtils.cs	62	translate	P1	Name		名稱	
+6ae15dd1a7	AutoRetainer/UI/UIUtils.cs	67	translate	P1	Ceruleum	Ceruleum=青磷水量#Addon:11358:0	青磷水量	
+a7c3d276f1	AutoRetainer/UI/UIUtils.cs	68	translate	P1	Repair Kits	Repair=裝備修理#Addon:107:0;Repair=修理#Addon:902:0;Repair=同意修理#Addon:14939:0;!Kits=啟用道具包#Addon:14433:0	魔導機械修理材料	
+10c39bb0e6	AutoRetainer/UI/UIUtils.cs	69	translate	P1	Inventory Slots	Inventory=物品#Addon:520:0;Inventory=打開物品欄#Addon:1386:0;Inventory=所持數量#Addon:3472:0;Inventory=背包#Addon:12209:0;Inventory=持有數量#Addon:12564:0;Inventory=道具#Addon:12584:0	背包格數	
+1cf746e192	AutoRetainer/UI/UIUtils.cs	70	translate	P1	Region JP	Region=區域#Addon:870:0	區域 JP	
+03f2256a95	AutoRetainer/UI/UIUtils.cs	71	translate	P1	Region NA	Region=區域#Addon:870:0	區域 NA	
+50df722588	AutoRetainer/UI/UIUtils.cs	72	translate	P1	Region EU	Region=區域#Addon:870:0	區域 EU	
+86a7752f37	AutoRetainer/UI/UIUtils.cs	73	translate	P1	Region OC	Region=區域#Addon:870:0	區域 OC	
+b7c7255bcf	AutoRetainer/UI/UIUtils.cs	74	translate	P1	World	World=伺服器#glossary	伺服器	
+ad3868d2a3	AutoRetainer/UI/UIUtils.cs	75	translate	P1	DataCenter		DC	
+a0a824f2dc	AutoRetainer/UI/UIUtils.cs	76	translate	P1	Name		名稱	
+88fc0e1269	AutoRetainer/UI/UIUtils.cs	87	internal-id	-	###			
+ba7c6904f5	AutoRetainer/UI/UIUtils.cs	116	translate	P1	Multi Mode		多角色模式	
+1a05c9a251	AutoRetainer/UI/UIUtils.cs	122	internal-id	-				
+cc8e55a1dc	AutoRetainer/UI/UIUtils.cs	122	translate	P1	Search characters...		搜尋角色……	
+9bc6e19b36	AutoRetainer/UI/UIUtils.cs	122	preserve	-	SearchChara			
+ba44773516	AutoRetainer/UI/UIUtils.cs	131	preserve	-				
+ba5ae2c204	AutoRetainer/UI/UIUtils.cs	133	translate	P1	Visiting another data center. Right click to clear this status.	Data Center=全部#Addon:10890:0;Data Center=DC#Lobby:802:3	正在拜訪其他 DC。右鍵點擊以清除此狀態。	
+002caeb0fc	AutoRetainer/UI/UIUtils.cs	151	translate	P1	Free company house is not registered in Lifestream	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0	公會房屋未在 Lifestream 中登記	
+b520a026f3	AutoRetainer/UI/UIUtils.cs	155	translate	P1	Free company house is registered in Lifestream but path to entrance is not set	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0	公會房屋已在 Lifestream 中登記，但未設定通往入口的路徑	
+7360c6d09e	AutoRetainer/UI/UIUtils.cs	158	preserve	-				
+3ec4150eb8	AutoRetainer/UI/UIUtils.cs	160	translate	P1	Free company house is registered in Lifestream and path is set. You will be teleported to Free company house for resending Deployables. If enabled, you will be teleported to Free company house for resending retainers as well.\nAddress: {0}, ward {1}, plot {2}	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0	公會房屋已在 Lifestream 中登記且已設定路徑。你會被傳送至公會房屋以重新派出飛空艇/潛水艇。若已啟用，也會被傳送至公會房屋以重新派遣僱員。\n地址：{0}，{1} 區，{2} 號	glossary: deployables=飛空艇/潛水艇
+24e8783306	AutoRetainer/UI/UIUtils.cs	168	translate	P1	Private house is not registered in Lifestream.		個人房屋未在 Lifestream 中登記。	
+e7d7b523ca	AutoRetainer/UI/UIUtils.cs	172	translate	P1	Private house is registered in Lifestream but path to entrance is not set.		個人房屋已在 Lifestream 中登記，但未設定通往入口的路徑。	
+6d78a7f6a9	AutoRetainer/UI/UIUtils.cs	175	preserve	-				
+9f4220be65	AutoRetainer/UI/UIUtils.cs	177	translate	P1	Private house is registered in Lifestream and path is set. You will be teleported to Private house for resending Retainers.\nAddress: {0}, ward {1}, plot {2}		個人房屋已在 Lifestream 中登記且已設定路徑。你會被傳送至個人房屋以重新派遣僱員。\n地址：{0}，{1} 區，{2} 號	
+7b2df1d5c3	AutoRetainer/UI/UIUtils.cs	189	translate	P1	Shared estate is not registered in Lifestream.	shared estate=共用房屋#glossary	共用房屋未在 Lifestream 中登記。	
+8d9583932c	AutoRetainer/UI/UIUtils.cs	193	translate	P1	Shared estate is registered in Lifestream but path to entrance is not set.	shared estate=共用房屋#glossary	共用房屋已在 Lifestream 中登記，但未設定通往入口的路徑。	
+d45cebac7c	AutoRetainer/UI/UIUtils.cs	198	translate	P1	Can only display shared estate information while player is logged in	shared estate=共用房屋#glossary	只有在玩家已登入時才能顯示共用房屋資訊	
+d11c185b17	AutoRetainer/UI/UIUtils.cs	202	preserve	-				
+b64546af36	AutoRetainer/UI/UIUtils.cs	202	preserve	-				
+5a7ef525e1	AutoRetainer/UI/UIUtils.cs	204	translate	P1	Shared estate is registered in Lifestream and path is set. You will be teleported to Shared estate for resending Retainers.\nAddress: {0}, ward {1}, plot {2}	shared estate=共用房屋#glossary	共用房屋已在 Lifestream 中登記且已設定路徑。你會被傳送至共用房屋以重新派遣僱員。\n地址：{0}，{1} 區，{2} 號	
+d499e938e3	AutoRetainer/UI/UIUtils.cs	223	preserve	-	      			
+0dc138817d	AutoRetainer/UI/UIUtils.cs	233	preserve	-	▲...			
+5e19490a33	AutoRetainer/UI/UIUtils.cs	244	preserve	-	...			
+7f1333797a	AutoRetainer/UI/UIUtils.cs	255	translate	P1	Unlimited	Unlimited=無限制#Addon:8240:0	無限制	
+add68ad035	AutoRetainer/UI/UIUtils.cs	271	translate	P1	+ right click		+ 右鍵點擊	
+93487e41d8	AutoRetainer/UI/UIUtils.cs	279	preserve	-	{0}:			
+93d96d724b	AutoRetainer/UI/UIUtils.cs	283	internal-id	-				
+68d62cedf8	AutoRetainer/UI/UIUtils.cs	283	preserve	-	{0}			
+1b15a8a1f1	AutoRetainer/UI/UIUtils.cs	287	translate	P1	Now press new key...		請按下新按鍵……	
+a330b7512e	AutoRetainer/UI/UIUtils.cs	301	translate	P1	Auto-detect new key		自動偵測新按鍵	
+5677dd9a3b	AutoRetainer/UI/UIUtils.cs	305	translate	P1	Select key manually:		手動選擇按鍵：	
+037a818f60	AutoRetainer/UI/UIUtils.cs	307	internal-id	-				
 84592414f2	AutoRetainer/UI/Windows/LogWindow.cs	5	translate	P0	AutoRetainer log		AutoRetainer 日誌	
 ab3f59c522	AutoRetainer/UI/Windows/SingletonNotifyWindow.cs	6	translate	P0	AutoRetainer - warning!		AutoRetainer - 警告！	
 c18a94d457	AutoRetainer/UI/Windows/SingletonNotifyWindow.cs	21	translate	P1	AutoRetainer has detected that another instance of the plugin is running \nwith the same data path configuration.	!instance=分流#glossary;plugin=插件#glossary	AutoRetainer 偵測到另一個使用相同資料路徑設定的插件程式\n正在執行。	rejected instance: game process instance, not a zone instance

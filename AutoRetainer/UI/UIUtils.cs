@@ -18,7 +18,7 @@ internal static class UIUtils
             {
                 if(!list.Contains(x))
                 {
-                    if(ImGui.Selectable(x.ToStringEx(), false, ImGuiSelectableFlags.DontClosePopups))
+                    if(ImGui.Selectable(OrderLabel(x), false, ImGuiSelectableFlags.DontClosePopups))
                     {
                         list.Add(x);
                     }
@@ -38,11 +38,53 @@ internal static class UIUtils
                 new TickScheduler(() => list.Remove(x));
             }
             ImGui.SameLine();
-            ImGuiEx.Text(x.ToStringEx());
+            ImGuiEx.Text(OrderName(x));
             ImGui.PopID();
         }
         dragDrop.End();
         ImGui.PopID();
+    }
+
+    // Display text for the sort-order values drawn above. Outside tw it is exactly ToStringEx(); the
+    // saved order list itself stays English.
+    private static string OrderName<T>(T value) where T : struct, Enum => value switch
+    {
+        RetainersVisualOrder v => v switch
+        {
+            RetainersVisualOrder.Ventures => Loc.T("Ventures"),
+            RetainersVisualOrder.Inventory_Slots => Loc.T("Inventory Slots"),
+            RetainersVisualOrder.Region_JP => Loc.T("Region JP"),
+            RetainersVisualOrder.Region_NA => Loc.T("Region NA"),
+            RetainersVisualOrder.Region_EU => Loc.T("Region EU"),
+            RetainersVisualOrder.Region_OC => Loc.T("Region OC"),
+            RetainersVisualOrder.World => Loc.T("World"),
+            RetainersVisualOrder.DataCenter => Loc.T("DataCenter"),
+            RetainersVisualOrder.Name => Loc.T("Name"),
+            _ => value.ToStringEx()
+        },
+        DeployablesVisualOrder v => v switch
+        {
+            DeployablesVisualOrder.Ceruleum => Loc.T("Ceruleum"),
+            DeployablesVisualOrder.Repair_Kits => Loc.T("Repair Kits"),
+            DeployablesVisualOrder.Inventory_Slots => Loc.T("Inventory Slots"),
+            DeployablesVisualOrder.Region_JP => Loc.T("Region JP"),
+            DeployablesVisualOrder.Region_NA => Loc.T("Region NA"),
+            DeployablesVisualOrder.Region_EU => Loc.T("Region EU"),
+            DeployablesVisualOrder.Region_OC => Loc.T("Region OC"),
+            DeployablesVisualOrder.World => Loc.T("World"),
+            DeployablesVisualOrder.DataCenter => Loc.T("DataCenter"),
+            DeployablesVisualOrder.Name => Loc.T("Name"),
+            _ => value.ToStringEx()
+        },
+        _ => value.ToStringEx()
+    };
+
+    // The same text for a selectable, whose text is also its ImGui ID: the English ID stays unchanged.
+    private static string OrderLabel<T>(T value) where T : struct, Enum
+    {
+        var english = value.ToStringEx();
+        var text = OrderName(value);
+        return text == english ? english : text + "###" + english;
     }
 
     public static string ToStringEx<T>(this T obj) where T : Enum
