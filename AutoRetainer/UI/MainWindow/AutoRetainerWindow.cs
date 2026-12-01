@@ -165,7 +165,7 @@ internal unsafe class AutoRetainerWindow : Window
             }
 
             ImGui.SameLine();
-            if(ImGui.Checkbox("Multi", ref MultiMode.Enabled))
+            if(ImGui.Checkbox(Loc.Label("Multi"), ref MultiMode.Enabled))
             {
                 MultiMode.OnMultiModeEnabled();
             }
@@ -173,7 +173,7 @@ internal unsafe class AutoRetainerWindow : Window
             if(C.ShowNightMode)
             {
                 ImGui.SameLine();
-                if(ImGui.Checkbox("Night", ref C.NightMode))
+                if(ImGui.Checkbox(Loc.Label("Night"), ref C.NightMode))
                 {
                     MultiMode.BailoutNightMode();
                 }

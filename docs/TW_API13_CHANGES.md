@@ -13,6 +13,7 @@
 ## Changes
 
 - Localize the Multi Mode region lock duration field, session expiry in the window title and the status overlay's image-loading messages with the existing `tw` catalog. The remaining P2 display rows are diagnostic UI.
+- Traditional Chinese kept-English decisions (2026-12-01): replaced `Bailout` (`應急處理`), `Discard Helper` (`丟棄助手`), `Voyage` (`探險`), `Multi Mode` (`多角色模式`), `Night Mode` (`夜間模式`) and `World` (`伺服器`) across `AutoRetainer/Localization/zh-TW.json` and wrapped the previously preserved `Multi Mode`, `Multi`, `MultiMode`, `Night Mode`, `Night` and `Night mode {0}` labels in `AutoRetainer.cs`, `MultiMode.cs`, `AutoRetainerWindow.cs`, `NightMode.cs`, `LoginOverlay.cs`, `RetainerListOverlay.cs` and `UIUtils.cs` (`Loc.Label` where the label is an ImGui ID).
 
 - `Loc.Label` (from the shared template) gives the Region Lock `hours...` field its upstream English label and ID; the earlier unconditional `###hours...` suffix had changed the English ID.
 
@@ -51,6 +52,7 @@ Signature scan of the checkout against the Taiwan `ffxiv_dx11.exe`: 1966 pattern
 ## Runtime verification
 
 - Interface gap check: with Dalamud set to `tw`, open Multi Mode → Region Lock and check the duration label and main window session expiry. Check the status overlay's loading label if it appears. Switch to English and check the same labels.
+- Kept-English decisions check: with Dalamud set to `tw`, verify the main window, login overlay, retainer list overlay, Night Mode experiment tab, Troubleshooting tab, and Bailout/Voyage notifications show 多角色模式, 夜間模式, 應急處理, 丟棄助手, 探險 and 伺服器; switch to English and verify the original English returns.
 
 Confirmed in game: none.
 

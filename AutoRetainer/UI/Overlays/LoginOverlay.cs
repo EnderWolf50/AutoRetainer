@@ -28,7 +28,7 @@ internal unsafe class LoginOverlay : Window
         };
         if(!Utils.IsLifestreamInstalled())
         {
-            Utils.DrawLifestreamWarning("Multi Mode");
+            Utils.DrawLifestreamWarning(Loc.T("Multi Mode"));
         }
         var num = 1;
         ref var sacc = ref Ref<int>.Get("ServAcc", -1);
@@ -72,7 +72,7 @@ internal unsafe class LoginOverlay : Window
             //ImGui.PopFont();
             ImGuiEx.LineCentered("LoginCenter", delegate
         {
-            if(ImGui.Checkbox("Multi Mode", ref MultiMode.Enabled))
+            if(ImGui.Checkbox(Loc.Label("Multi Mode"), ref MultiMode.Enabled))
             {
                 MultiMode.OnMultiModeEnabled();
             }

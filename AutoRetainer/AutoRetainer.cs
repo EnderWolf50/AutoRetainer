@@ -310,7 +310,7 @@ public unsafe class AutoRetainer : IDalamudPlugin
         else if(arguments.EqualsIgnoreCaseAny("n", "night"))
         {
             C.NightMode = !C.NightMode;
-            DuoLog.Information($"Night mode {(C.NightMode ? Loc.T("enabled") : Loc.T("disabled"))}");
+            DuoLog.Information(Loc.F("Night mode {0}", (C.NightMode ? Loc.T("enabled") : Loc.T("disabled"))));
             if(C.NightMode)
             {
                 if(!MultiMode.Enabled)
@@ -340,7 +340,7 @@ public unsafe class AutoRetainer : IDalamudPlugin
             {
                 C.NightMode = true;
             }
-            DuoLog.Information($"Night mode {(C.NightMode ? Loc.T("enabled") : Loc.T("disabled"))}");
+            DuoLog.Information(Loc.F("Night mode {0}", (C.NightMode ? Loc.T("enabled") : Loc.T("disabled"))));
         }
         else if(arguments.EqualsIgnoreCaseAny("s", "settings"))
         {

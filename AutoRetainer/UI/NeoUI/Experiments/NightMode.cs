@@ -2,7 +2,7 @@
 
 internal class NightMode : ExperimentUIEntry
 {
-    public override string Name => "Night Mode";
+    public override string Name => Loc.T("Night Mode");
     public override void Draw()
     {
         ImGuiEx.TextWrapped(Loc.T("Night mode:\n") +

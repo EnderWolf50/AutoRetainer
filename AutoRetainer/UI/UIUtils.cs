@@ -71,7 +71,7 @@ internal static class UIUtils
         {
             if(!Utils.IsLifestreamInstalled())
             {
-                Utils.DrawLifestreamWarning("Multi Mode");
+                Utils.DrawLifestreamWarning(Loc.T("Multi Mode"));
             }
         }
         if(!C.NoCharaSearch)
